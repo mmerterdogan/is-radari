@@ -1,22 +1,6 @@
 {
-  "updated": "2026-11-24",
-  "kuyruk": [
-    {
-      "sirket": "Kale Pratt & Whitney",
-      "neden": "Uçak motoru parça üretimi",
-      "sehir": ""
-    },
-    {
-      "sirket": "Hitachi Energy Türkiye",
-      "neden": "Enerji ekipmanı tasarımı",
-      "sehir": ""
-    },
-    {
-      "sirket": "Nurol Teknoloji",
-      "neden": "Savunma malzemeleri",
-      "sehir": "Ankara"
-    }
-  ],
+  "updated": "2026-12-01",
+  "kuyruk": [],
   "companies": [
     {
       "id": "beko",
@@ -880,6 +864,105 @@
           "eklendi": "2026-11-24"
         }
       ]
+    },
+    {
+      "id": "kale-pw",
+      "sirket": "Kale Pratt & Whitney",
+      "ara": "Kale Pratt & Whitney",
+      "match": "^Kale Pratt",
+      "neden": "Uçak motoru parça üretimi",
+      "sehir": "",
+      "not": "Web aramasında işe alım kişisi bulunamadı; hesabınla elle ara.",
+      "kisiler": [
+        {
+          "ad": "Mustafa Oğuz Devir",
+          "unvan": "Mechanical Design Engineer",
+          "rol": "Mühendis",
+          "derece": "",
+          "linkedin": "https://www.linkedin.com/in/mustafa-o%C4%9Fuz-devir-725189a6/",
+          "not": "",
+          "dogrulandi": false,
+          "kaynak": "web",
+          "eklendi": "2026-12-01"
+        },
+        {
+          "ad": "Semih Pilatin",
+          "unvan": "General Manager",
+          "rol": "Yönetici",
+          "derece": "",
+          "linkedin": "https://www.linkedin.com/in/semih-pilatin/",
+          "not": "",
+          "dogrulandi": false,
+          "kaynak": "web",
+          "eklendi": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "hitachi-energy",
+      "sirket": "Hitachi Energy Türkiye",
+      "ara": "Hitachi Energy",
+      "match": "^Hitachi Energy",
+      "neden": "Enerji ekipmanı tasarımı",
+      "sehir": "",
+      "not": "Web aramasında işe alım kişisi bulunamadı; hesabınla elle ara.",
+      "kisiler": [
+        {
+          "ad": "Bedirhan Ertatlıgül",
+          "unvan": "Mechanical Design Engineer",
+          "rol": "Mühendis",
+          "derece": "",
+          "linkedin": "https://www.linkedin.com/in/bedirhan-ertatligul/",
+          "not": "",
+          "dogrulandi": false,
+          "kaynak": "web",
+          "eklendi": "2026-12-01"
+        },
+        {
+          "ad": "Emre Türer",
+          "unvan": "Mechanical Engineering Manager",
+          "rol": "Yönetici",
+          "derece": "",
+          "linkedin": "https://www.linkedin.com/in/emre-t%C3%BCrer-166404110/",
+          "not": "",
+          "dogrulandi": false,
+          "kaynak": "web",
+          "eklendi": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "nurol-teknoloji",
+      "sirket": "Nurol Teknoloji",
+      "ara": "Nurol Teknoloji",
+      "match": "^Nurol Teknoloji",
+      "neden": "Savunma malzemeleri",
+      "sehir": "Ankara",
+      "not": "Web aramasında işe alım kişisi bulunamadı; hesabınla elle ara.",
+      "kisiler": [
+        {
+          "ad": "Haktan Bayram Koyuncu",
+          "unvan": "Proje Mühendisi",
+          "rol": "Mühendis",
+          "derece": "",
+          "linkedin": "https://www.linkedin.com/in/haktan-bayram-koyuncu-b0297824b/",
+          "not": "",
+          "dogrulandi": false,
+          "kaynak": "web",
+          "eklendi": "2026-12-01"
+        },
+        {
+          "ad": "Burak Mert",
+          "unvan": "Ballistic Protection Systems Production Director",
+          "rol": "Yönetici",
+          "derece": "",
+          "linkedin": "https://www.linkedin.com/in/burak-mert-23081b95/",
+          "not": "",
+          "dogrulandi": false,
+          "kaynak": "web",
+          "eklendi": "2026-12-01"
+        }
+      ]
     }
   ],
   "mentorlar": [
@@ -1016,6 +1099,15 @@
       "link": "https://www.tudelft.nl/staff/m.langelaar/",
       "neden": "Eklemeli imalat kısıtlı topoloji optimizasyonu; yurt dışı PhD hedefi için",
       "ulke": "Yurt dışı"
+    },
+    {
+      "ad": "Recep Muhammet Görgülüarslan",
+      "unvan": "Doç. Dr.",
+      "kurum": "TOBB Ekonomi ve Teknoloji Üniversitesi",
+      "alan": "Eklemeli imalat için tasarım, topoloji optimizasyonu, belirsizlik karakterizasyonu, yapay zeka",
+      "link": "https://www.etu.edu.tr/tr/bolum/makine-muhendisligi/arastirma-konulari",
+      "neden": "Topoloji optimizasyonu ve yapay zeka birlikte çalışıyor, parametrik tasarım ve ML tez fikriyle örtüşüyor.",
+      "ulke": "Türkiye"
     }
   ]
 }
