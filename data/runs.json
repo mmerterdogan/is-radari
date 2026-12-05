@@ -2531,5 +2531,41 @@
   "rechecked": 120,
   "closed_found": 15,
   "seconds": 3625
+ },
+ {
+  "date": "2026-12-05",
+  "fetched": 358,
+  "new": 77,
+  "relevant": 53,
+  "dropped": 24,
+  "enriched": 44,
+  "scored": 0,
+  "letters": 0,
+  "by_category": {
+   "dogrudan": 1,
+   "uygun": 6,
+   "stretch": 4,
+   "belirsiz": 6,
+   "dusuk": 36
+  },
+  "sources": {
+   "linkedin": 137,
+   "greenhouse": 66,
+   "smartrecruiters": 35,
+   "workday": 14,
+   "hrpeak": 22,
+   "baykar": 40,
+   "youthall": 44
+  },
+  "failed_sources": [],
+  "cost_usd": 0.0,
+  "health": [],
+  "returned": 116,
+  "closed_unlisted": 3,
+  "enrich_blocked": true,
+  "backfilled": 0,
+  "rechecked": 120,
+  "closed_found": 0,
+  "seconds": 3280
  }
 ]

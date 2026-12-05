@@ -1,6 +1,6 @@
 {
  "makine mühendisi @ Turkey": {
-  "total": 1579,
+  "total": 1585,
   "good": 453,
   "yield": 0.29
  },
@@ -10,37 +10,37 @@
   "yield": 0.23
  },
  "mechanical design engineer @ Denmark": {
-  "total": 432,
-  "good": 101,
+  "total": 440,
+  "good": 103,
   "yield": 0.23
  },
  "mechanical design engineer @ Sweden": {
-  "total": 432,
+  "total": 439,
   "good": 78,
   "yield": 0.18
  },
  "yeni mezun mühendis @ Turkey": {
-  "total": 389,
+  "total": 392,
   "good": 31,
   "yield": 0.08
  },
  "mechanical design engineer @ Ireland": {
-  "total": 352,
+  "total": 353,
   "good": 136,
   "yield": 0.39
  },
  "FEA engineer @ United Kingdom": {
-  "total": 344,
-  "good": 136,
-  "yield": 0.4
+  "total": 347,
+  "good": 137,
+  "yield": 0.39
  },
  "mechanical design engineer @ United Kingdom": {
-  "total": 342,
-  "good": 168,
+  "total": 347,
+  "good": 169,
   "yield": 0.49
  },
  "tasarım mühendisi @ Turkey": {
-  "total": 339,
+  "total": 342,
   "good": 31,
   "yield": 0.09
  },
@@ -60,18 +60,18 @@
   "yield": 0.13
  },
  "FEA engineer @ Netherlands": {
-  "total": 244,
+  "total": 248,
   "good": 57,
   "yield": 0.23
  },
  "manufacturing engineer @ United Kingdom": {
-  "total": 243,
-  "good": 134,
-  "yield": 0.55
+  "total": 248,
+  "good": 135,
+  "yield": 0.54
  },
  "analiz mühendisi @ Turkey": {
-  "total": 226,
-  "good": 16,
+  "total": 229,
+  "good": 17,
   "yield": 0.07
  },
  "Ar-Ge mühendisi @ Turkey": {
@@ -85,8 +85,8 @@
   "yield": 0.04
  },
  "FEA engineer @ Ireland": {
-  "total": 203,
-  "good": 40,
+  "total": 208,
+  "good": 41,
   "yield": 0.2
  },
  "additive manufacturing engineer @ European Union": {
@@ -95,14 +95,14 @@
   "yield": 0.2
  },
  "proses mühendisi @ Turkey": {
-  "total": 194,
+  "total": 199,
   "good": 10,
   "yield": 0.05
  },
  "graduate design engineer @ United Kingdom": {
-  "total": 185,
-  "good": 79,
-  "yield": 0.43
+  "total": 190,
+  "good": 80,
+  "yield": 0.42
  },
  "stajyer mühendis @ Turkey": {
   "total": 173,
@@ -130,8 +130,8 @@
   "yield": 0.09
  },
  "Ar-Ge mühendisi yeni mezun @ Turkey": {
-  "total": 135,
-  "good": 16,
+  "total": 137,
+  "good": 17,
   "yield": 0.12
  },
  "FEA @ Turkey": {
@@ -145,19 +145,19 @@
   "yield": 0.02
  },
  "üretim mühendisi @ Turkey": {
-  "total": 92,
-  "good": 15,
-  "yield": 0.16
+  "total": 95,
+  "good": 16,
+  "yield": 0.17
  },
  "otomotiv mühendis @ Turkey": {
-  "total": 87,
+  "total": 88,
   "good": 4,
   "yield": 0.05
  },
  "üretim mühendisi yeni mezun @ Turkey": {
-  "total": 85,
+  "total": 86,
   "good": 26,
-  "yield": 0.31
+  "yield": 0.3
  },
  "mühendis adayı @ Turkey": {
   "total": 82,
@@ -175,7 +175,7 @@
   "yield": 0.12
  },
  "CAE engineer @ Turkey": {
-  "total": 37,
+  "total": 38,
   "good": 4,
   "yield": 0.11
  },
@@ -184,15 +184,15 @@
   "good": 3,
   "yield": 0.09
  },
+ "tasarım mühendisi SolidWorks @ Turkey": {
+  "total": 32,
+  "good": 13,
+  "yield": 0.41
+ },
  "junior engineer @ Istanbul": {
   "total": 31,
   "good": 0,
   "yield": 0.0
- },
- "tasarım mühendisi SolidWorks @ Turkey": {
-  "total": 31,
-  "good": 13,
-  "yield": 0.42
  },
  "simulation engineer @ Turkey": {
   "total": 25,
@@ -205,13 +205,18 @@
   "yield": 0.36
  },
  "manufacturing engineer @ Turkey": {
-  "total": 9,
+  "total": 10,
   "good": 0,
   "yield": 0.0
  },
  "product development engineer @ Turkey": {
-  "total": 2,
+  "total": 3,
   "good": 0,
   "yield": 0.0
+ },
+ "mechanical design engineer @ Turkey": {
+  "total": 1,
+  "good": 1,
+  "yield": 1.0
  }
 }
