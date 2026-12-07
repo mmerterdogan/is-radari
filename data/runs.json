@@ -2605,5 +2605,43 @@
   "rechecked": 120,
   "closed_found": 0,
   "seconds": 3071
+ },
+ {
+  "date": "2026-12-07",
+  "fetched": 419,
+  "new": 103,
+  "relevant": 65,
+  "dropped": 39,
+  "enriched": 14,
+  "scored": 0,
+  "letters": 0,
+  "by_category": {
+   "dogrudan": 0,
+   "uygun": 2,
+   "stretch": 1,
+   "belirsiz": 52,
+   "dusuk": 10
+  },
+  "sources": {
+   "linkedin": 205,
+   "greenhouse": 64,
+   "smartrecruiters": 35,
+   "workday": 8,
+   "hrpeak": 21,
+   "baykar": 40,
+   "youthall": 46
+  },
+  "failed_sources": [],
+  "cost_usd": 0.0,
+  "health": [
+   "workday: ilanların çoğunun metni okunamadı (detay sayfası yapısı değişmiş olabilir)"
+  ],
+  "returned": 116,
+  "closed_unlisted": 4,
+  "enrich_blocked": true,
+  "backfilled": 0,
+  "rechecked": 120,
+  "closed_found": 0,
+  "seconds": 2229
  }
 ]
