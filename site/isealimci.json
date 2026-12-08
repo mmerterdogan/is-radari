@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "kuyruk": [],
   "companies": [
     {
@@ -963,6 +963,60 @@
           "eklendi": "2026-12-01"
         }
       ]
+    },
+    {
+      "id": "avery-dennison",
+      "sirket": "Avery Dennison",
+      "ara": "Avery Dennison",
+      "match": "^Avery Dennison",
+      "neden": "Taramada 3 açık uygun ilan",
+      "sehir": "",
+      "not": "",
+      "kisiler": [
+        {
+          "ad": "Defne Doyranlı",
+          "unvan": "Talent Acquisition & Employer Branding",
+          "rol": "İşe alım",
+          "derece": "",
+          "linkedin": "https://www.linkedin.com/in/defne-doyranli/",
+          "not": "",
+          "dogrulandi": false,
+          "kaynak": "web",
+          "eklendi": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "mubea",
+      "sirket": "Mubea",
+      "ara": "Mubea",
+      "match": "^Mubea",
+      "neden": "Taramada 2 açık uygun ilan",
+      "sehir": "",
+      "not": "",
+      "kisiler": [
+        {
+          "ad": "Anıl G.",
+          "unvan": "Project Engineer",
+          "rol": "Mühendis",
+          "derece": "",
+          "linkedin": "https://www.linkedin.com/in/anıl-g-550122189/",
+          "not": "",
+          "dogrulandi": false,
+          "kaynak": "web",
+          "eklendi": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "milshel",
+      "sirket": "MILSHEL Savunma Sanayi",
+      "ara": "MILSHEL",
+      "match": "^MILSHEL",
+      "neden": "Taramada 2 açık uygun ilan",
+      "sehir": "",
+      "not": "Web aramasında kişi bulunamadı; hesabınla elle ara.",
+      "kisiler": []
     }
   ],
   "mentorlar": [
@@ -1108,6 +1162,15 @@
       "link": "https://www.etu.edu.tr/tr/bolum/makine-muhendisligi/arastirma-konulari",
       "neden": "Topoloji optimizasyonu ve yapay zeka birlikte çalışıyor, parametrik tasarım ve ML tez fikriyle örtüşüyor.",
       "ulke": "Türkiye"
+    },
+    {
+      "ad": "Albert C. To",
+      "unvan": "William Kepler Whiteford Professor",
+      "kurum": "University of Pittsburgh",
+      "alan": "Eklemeli imalat için tasarım optimizasyonu, topoloji optimizasyonu, çok ölçekli yöntemler, hesaplamalı mekanik",
+      "link": "https://www.engineering.pitt.edu/people/faculty/albert-to/",
+      "neden": "Eklemeli imalat için topoloji optimizasyonu ve yapay zeka destekli tasarım, tez fikrin ve yurt dışı PhD hedefinle örtüşüyor, MOST-AM konsorsiyumuyla sanayi bağlantısı güçlü.",
+      "ulke": "Yurt dışı"
     }
   ]
 }
