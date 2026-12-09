@@ -1,247 +1,303 @@
 [
  {
-  "title": "Agentic AI Engineer",
-  "company": "Muse İstanbul",
-  "location": "İstanbul",
-  "url": "https://tr.linkedin.com/jobs/view/agentic-a%C4%B1-engineer-at-muse-istanbul-4496880376",
+  "title": "Çevre Mühendisi",
+  "company": "GESU Çevre Teknolojileri",
+  "location": "Bursa",
+  "url": "https://tr.linkedin.com/jobs/view/%C3%A7evre-m%C3%BChendisi-at-gesu-environmental-technologies-4499844959",
   "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
  },
  {
-  "title": "Senior AI Engineer",
-  "company": "OREDATA",
+  "title": "Donanım Tasarım Mühendisi",
+  "company": "DC Defence",
   "location": "İstanbul, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/senior-a%C4%B1-engineer-at-oredata-4495036054",
+  "url": "https://tr.linkedin.com/jobs/view/donan%C4%B1m-tasar%C4%B1m-m%C3%BChendisi-at-dc-defence-4499892765",
   "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
  },
  {
-  "title": "Donanım Tasarım Takım Lideri",
-  "company": "Kale Grubu",
-  "location": "Ankara, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/donan%C4%B1m-tasar%C4%B1m-tak%C4%B1m-lideri-at-kale-grubu-4496481777",
+  "title": "Elektrik Proje Mühendisi",
+  "company": "Elkom Elektrik",
+  "location": "İzmir, Türkiye",
+  "url": "https://tr.linkedin.com/jobs/view/elektrik-proje-m%C3%BChendisi-at-elkom-elektrik-4497926309",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Management Trainee (AI Engineer)",
+  "company": "Hayat",
+  "location": "İstanbul, Türkiye",
+  "url": "https://tr.linkedin.com/jobs/view/management-trainee-a%C4%B1-engineer-at-hayat-4497920541",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "JUNIOR AI ENGINEER / JUNIOR AI AGENT DEVELOPER",
+  "company": "QNB Türkiye",
+  "location": "İstanbul, Türkiye",
+  "url": "https://tr.linkedin.com/jobs/view/jun%C4%B1or-a%C4%B1-eng%C4%B1neer-jun%C4%B1or-a%C4%B1-agent-developer-at-qnb-t%C3%BCrkiye-4497964330",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "AI Engineer",
+  "company": "Vertigo Games",
+  "location": "İstanbul",
+  "url": "https://tr.linkedin.com/jobs/view/a%C4%B1-engineer-at-vertigo-games-4495796506",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Gömülü Sistem Mühendisi",
+  "company": "DC Defence",
+  "location": "İstanbul, Türkiye",
+  "url": "https://tr.linkedin.com/jobs/view/g%C3%B6m%C3%BCl%C3%BC-sistem-m%C3%BChendisi-at-dc-defence-4500014855",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Pricing Operations Research & Data Analyst",
+  "company": "Castrol",
+  "location": "İstanbul",
+  "url": "https://tr.linkedin.com/jobs/view/pricing-operations-research-data-analyst-at-castrol-4499368625",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Data Analyst",
+  "company": "YILPORT Holding Inc.",
+  "location": "Gebze",
+  "url": "https://tr.linkedin.com/jobs/view/data-analyst-at-y%C4%B1lport-holding-%C4%B1nc-4500294405",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Expert Data Analyst (Domain Experience in Customs, Logistics & Supply Chain)",
+  "company": "Customs Tech",
+  "location": "Çekmeköy",
+  "url": "https://tr.linkedin.com/jobs/view/expert-data-analyst-domain-experience-in-customs-logistics-supply-chain-at-customs-tech-4500279425",
   "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
  },
  {
   "title": "Gıda Mühendisi",
-  "company": "Mim And More",
-  "location": "Kağıthane",
-  "url": "https://tr.linkedin.com/jobs/view/g%C4%B1da-m%C3%BChendisi-at-mim-and-more-4497445429",
+  "company": "Aroha | Bean to Bar Chocolate",
+  "location": "Nilüfer",
+  "url": "https://tr.linkedin.com/jobs/view/g%C4%B1da-m%C3%BChendisi-at-aroha-bean-to-bar-chocolate-4500238100",
   "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
  },
  {
-  "title": "Maden Mühendisi - Açık Ocak Üretim",
-  "company": "Marmara Metal Mamulleri Tic. A.Ş.",
-  "location": "Karaman",
-  "url": "https://tr.linkedin.com/jobs/view/maden-m%C3%BChendisi-a%C3%A7%C4%B1k-ocak-%C3%BCretim-at-marmara-metal-mamulleri-tic-a-%C5%9F-4496845070",
+  "title": "Tekstil Mühendisi",
+  "company": "ALTUN TEXTİLE",
+  "location": "Bursa",
+  "url": "https://tr.linkedin.com/jobs/view/tekstil-m%C3%BChendisi-at-altun-text%C4%B1le-fully-%C4%B1ntegrated-textile-manufacturer-from-yarn-to-fabric-4500289574",
   "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
  },
  {
-  "title": "Data Architect (Aksaray)",
-  "company": "Mercedes-Benz Türk A.Ş.",
-  "location": "Aksaray",
-  "url": "https://tr.linkedin.com/jobs/view/data-architect-aksaray-at-mercedes-benz-t%C3%BCrk-a-%C5%9F-4499815840",
+  "title": "Çevre Mühendisi",
+  "company": "Proçevre",
+  "location": "Bakırköy",
+  "url": "https://tr.linkedin.com/jobs/view/%C3%A7evre-m%C3%BChendisi-at-pro%C3%A7evre-4496458115",
   "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
  },
  {
-  "title": "Full-Stack Developer (Junior-Mid)",
-  "company": "Indie Souls Studio",
+  "title": "Python Test Automation Architect",
+  "company": "EPAM Systems",
+  "location": "Türkiye",
+  "url": "https://tr.linkedin.com/jobs/view/python-test-automation-architect-at-epam-systems-4499022250",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Yazılım Test ve Uygulama Uzmanı",
+  "company": "DEVSİSTEM",
   "location": "İstanbul, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/full-stack-developer-junior-mid-at-%C4%B1ndie-souls-studio-4499403934",
+  "url": "https://tr.linkedin.com/jobs/view/yaz%C4%B1l%C4%B1m-test-ve-uygulama-uzman%C4%B1-at-devsistem-4497498024",
   "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
  },
  {
-  "title": "AI-Native Software Developer",
-  "company": "OREDATA",
-  "location": "İstanbul",
-  "url": "https://tr.linkedin.com/jobs/view/a%C4%B1-native-software-developer-at-oredata-4498694508",
+  "title": "Harita Mühendisi",
+  "company": "ETC Çevre Teknolojileri",
+  "location": "Ankara, Türkiye",
+  "url": "https://tr.linkedin.com/jobs/view/harita-m%C3%BChendisi-at-etc-%C3%A7evre-teknolojileri-4497920419",
   "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
  },
  {
-  "title": "Platform / DevOps Yazılım Mühendisi (Mid-Level)",
-  "company": "ASB Yazılım",
-  "location": "Gebze",
-  "url": "https://tr.linkedin.com/jobs/view/platform-devops-yaz%C4%B1l%C4%B1m-m%C3%BChendisi-mid-level-at-asb-yaz%C4%B1l%C4%B1m-4499819858",
+  "title": "Elektrik-Otomasyon Bakım Teknikeri / Mühendisi",
+  "company": "Kayes Ofis Mobilyaları",
+  "location": "Nizip",
+  "url": "https://tr.linkedin.com/jobs/view/elektrik-otomasyon-bak%C4%B1m-teknikeri-m%C3%BChendisi-at-kayes-ofis-mobilyalar%C4%B1-4497442690",
   "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
  },
  {
-  "title": "Android Developer Intern",
-  "company": "DFDS",
-  "location": "Ataşehir",
-  "url": "https://tr.linkedin.com/jobs/view/android-developer-%C4%B1ntern-at-dfds-4499845317",
+  "title": "Cloud Solution Architect",
+  "company": "DT Cloud",
+  "location": "Beykoz",
+  "url": "https://tr.linkedin.com/jobs/view/cloud-solution-architect-at-dt-cloud-4500294563",
   "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
  },
  {
-  "title": "AI Engineer (Student, Part-time, İstanbul)",
-  "company": "vaha",
-  "location": "İstanbul, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/a%C4%B1-engineer-student-part-time-istanbul-at-vaha-4499416915",
+  "title": "Artificial Intelligence Intern",
+  "company": "Ottovate",
+  "location": "Üsküdar",
+  "url": "https://tr.linkedin.com/jobs/view/artificial-%C4%B1ntelligence-%C4%B1ntern-at-otto-4497985118",
   "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
  },
  {
-  "title": "2027 Graduate Electrical Engineer - Building Services",
-  "company": "BakerHicks",
-  "location": "Derby, İngiltere, Birleşik Krallık",
-  "url": "https://uk.linkedin.com/jobs/view/2027-graduate-electrical-engineer-building-services-at-bakerhicks-4457370975",
+  "title": "Teamleder Hardware & Digital - DTU Skylab",
+  "company": "DTU - Technical University of Denmark",
+  "location": "Kongens Lyngby, Danimarka Başkent Bölgesi, Danimarka",
+  "url": "https://dk.linkedin.com/jobs/view/teamleder-hardware-digital-dtu-skylab-at-dtu-technical-university-of-denmark-4500411794",
   "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
  },
  {
-  "title": "Electrical Design Engineer",
-  "company": "Set2Recruit",
-  "location": "Southampton, İngiltere, Birleşik Krallık",
-  "url": "https://uk.linkedin.com/jobs/view/electrical-design-engineer-at-set2recruit-4497424151",
+  "title": "Research Engineer RF IC design",
+  "company": "Tyndall National Institute",
+  "location": "Cork, Cork Kontluğu, İrlanda",
+  "url": "https://ie.linkedin.com/jobs/view/research-engineer-rf-%C4%B1c-design-at-tyndall-national-%C4%B1nstitute-4497989444",
   "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
  },
  {
-  "title": "Boru Hatları Teklif Mühendisi",
-  "company": "Tekfen Construction",
-  "location": "İstanbul, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/boru-hatlar%C4%B1-teklif-m%C3%BChendisi-at-tekfen-construction-4498677677",
+  "title": "Graduate Electrical Engineer London",
+  "company": "targetjobs UK",
+  "location": "Londra, Birleşik Krallık",
+  "url": "https://uk.linkedin.com/jobs/view/graduate-electrical-engineer-london-at-targetjobs-uk-4499361690",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Teknik Bakım Müdürü",
+  "company": "UNO - UNMAŞ AŞ",
+  "location": "Ankara, Türkiye",
+  "url": "https://tr.linkedin.com/jobs/view/teknik-bak%C4%B1m-m%C3%BCd%C3%BCr%C3%BC-at-uno-unma%C5%9F-a%C5%9F-4499326562",
   "reason": "Genel başlık, ilan metni alınamadı (tam metinden)"
  },
  {
-  "title": "Araştırmacı",
-  "company": "Sistem Group Stant ve Yapı Donanımları Sanayi Ticaret Limited Şirketi",
-  "location": "Karatay",
-  "url": "https://tr.linkedin.com/jobs/view/ara%C5%9Ft%C4%B1rmac%C4%B1-at-sistem-group-stant-ve-yap%C4%B1-donan%C4%B1mlar%C4%B1-sanayi-ticaret-limited-%C5%9Firketi-4497415900",
+  "title": "Jeoloji veya Hidrojeoloji mühendisi",
+  "company": "ANTAŞ PROJE MÜHENDİSLİK İNŞAAT MADENCİLİK SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+  "location": "Ankara",
+  "url": "https://tr.linkedin.com/jobs/view/jeoloji-veya-hidrojeoloji-m%C3%BChendisi-at-anta%C5%9F-proje-m%C3%BChendislik-in%C5%9Faat-madencilik-sanayi-ve-ticaret-anonim-%C5%9Firketi-4499811518",
   "reason": "Genel başlık, ilan metni alınamadı (tam metinden)"
- },
- {
-  "title": "Teknik Ofis Mühendisi",
-  "company": "IC İÇTAŞ İNŞAAT / IC ICTAS CONSTRUCTION",
-  "location": "İstanbul, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/teknik-ofis-m%C3%BChendisi-at-%C4%B1c-i%C3%A7ta%C5%9F-in%C5%9Faat-%C4%B1c-%C4%B1ctas-construct%C4%B1on-4476017418",
-  "reason": "Genel başlık, ilan metni alınamadı (tam metinden)"
- },
- {
-  "title": "Kalite Kontrol Uzmanı",
-  "company": "BEEO Arı Ürünleri",
-  "location": "Sancaktepe",
-  "url": "https://tr.linkedin.com/jobs/view/kalite-kontrol-uzman%C4%B1-at-beeo-ar%C4%B1-%C3%BCr%C3%BCnleri-4497442325",
-  "reason": "Makine mühendisliği alanıyla bağlantı bulunamadı (tam metinden)"
  },
  {
   "title": "Senior Sales Solutions Consultant",
-  "company": "VeriPark",
+  "company": "PreSales Collective",
+  "location": "Greater Istanbul",
+  "url": "https://tr.linkedin.com/jobs/view/senior-sales-solutions-consultant-at-presales-collective-4497961218",
+  "reason": "Genel başlık, ilan metni alınamadı (tam metinden)"
+ },
+ {
+  "title": "Lead - Quality",
+  "company": "UGR – United Global RoRo",
+  "location": "İzmir, Türkiye",
+  "url": "https://tr.linkedin.com/jobs/view/lead-quality-at-ugr-%E2%80%93-united-global-roro-4500284658",
+  "reason": "Genel başlık, ilan metni alınamadı (tam metinden)"
+ },
+ {
+  "title": "Quality Control Specialist",
+  "company": "ABB",
+  "location": "İzmit",
+  "url": "https://tr.linkedin.com/jobs/view/quality-control-specialist-at-abb-4500267236",
+  "reason": "Makine mühendisliği alanıyla bağlantı bulunamadı (tam metinden)"
+ },
+ {
+  "title": "Analitik Model Proje ve Koordinasyon Uzmanı",
+  "company": "Yapı Kredi",
   "location": "İstanbul, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/senior-sales-solutions-consultant-at-veripark-4498681791",
-  "reason": "Makine mühendisliği alanıyla bağlantı bulunamadı (tam metinden)"
- },
- {
-  "title": "Kalite Güvence ve Kontrol Mühendisi (E&I)",
-  "company": "Rönesans Endüstri Tesisleri",
-  "location": "Ceyhan",
-  "url": "https://tr.linkedin.com/jobs/view/kalite-g%C3%BCvence-ve-kontrol-m%C3%BChendisi-e-%C4%B1-at-ronesans-endustri-tesisleri-4499846803",
-  "reason": "Makine mühendisliği alanıyla bağlantı bulunamadı (tam metinden)"
- },
- {
-  "title": "Satış Sonrası Destek Mühendisi",
-  "company": "Berrmak",
-  "location": "Gebze",
-  "url": "https://tr.linkedin.com/jobs/view/sat%C4%B1%C5%9F-sonras%C4%B1-destek-m%C3%BChendisi-at-berrmak-4499863365",
-  "reason": "Makine mühendisliği alanıyla bağlantı bulunamadı (tam metinden)"
- },
- {
-  "title": "Technical Sales Support",
-  "company": "Johnson Controls",
-  "location": "Aarhus Municipality, Orta Danimarka, Danimarka",
-  "url": "https://dk.linkedin.com/jobs/view/technical-sales-support-at-johnson-controls-4496853996",
-  "reason": "Makine mühendisliği alanıyla bağlantı bulunamadı (tam metinden)"
- },
- {
-  "title": "Ingénieur recherche/développement/Ingénieure recherche/développement",
-  "company": "JBL CONSEIL",
-  "location": "Vendée, Pays de la Loire, Fransa",
-  "url": "https://fr.linkedin.com/jobs/view/%C4%B1ng%C3%A9nieur-recherche-d%C3%A9veloppement-%C4%B1ng%C3%A9nieure-recherche-d%C3%A9veloppement-at-jbl-conse%C4%B1l-4497439561",
-  "reason": "Makine mühendisliği alanıyla bağlantı bulunamadı (tam metinden)"
- },
- {
-  "title": "Teknisk Chef til Boe-Therm",
-  "company": "Curia",
-  "location": "Assens Municipality, Güney Danimarka Bölgesi, Danimarka",
-  "url": "https://dk.linkedin.com/jobs/view/teknisk-chef-til-boe-therm-at-curia-4499811956",
+  "url": "https://tr.linkedin.com/jobs/view/analitik-model-proje-ve-koordinasyon-uzman%C4%B1-at-yap%C4%B1-kredi-4499332242",
   "reason": "Mühendislik dışı pozisyon"
  },
  {
-  "title": "Genç Yetenek Programı: Mağaza Satış Danışmanı (Öğrenci…",
-  "company": "Marka Park Mağazacılık ve Paz A.ş.",
-  "location": "İstanbul, Türkiye",
-  "url": "https://www.youthall.com/tr/MARKAPARK/genc-yetenek-programi-magaza-satis-danismani-ogrenci-yeni-mezun_20/",
+  "title": "Grafik Tasarımcısı",
+  "company": "OMSA Automotive",
+  "location": "Osmangazi",
+  "url": "https://tr.linkedin.com/jobs/view/grafik-tasar%C4%B1mc%C4%B1s%C4%B1-at-omsa-automotive-4497940728",
   "reason": "Mühendislik dışı pozisyon"
  },
  {
-  "title": "Product Center Non-active Medical Devices Specialist",
-  "company": "Fresenius Medical Care",
-  "location": "Antalya",
-  "url": "https://tr.linkedin.com/jobs/view/product-center-non-active-medical-devices-specialist-at-fresenius-medical-care-4499414421",
+  "title": "Lamination and Coating Senior Specialist",
+  "company": "İspak Ambalaj",
+  "location": "İzmit",
+  "url": "https://tr.linkedin.com/jobs/view/lamination-and-coating-senior-specialist-at-ispak-ambalaj-4500264755",
   "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
  },
  {
-  "title": "Product Owner",
-  "company": "HiCCUP",
-  "location": "İstanbul",
-  "url": "https://tr.linkedin.com/jobs/view/product-owner-at-hiccup-4497408457",
-  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
- },
- {
-  "title": "Garment Tech (Denim)",
-  "company": "Mavi",
+  "title": "Veri Analisti",
+  "company": "Anadolu Hayat Emeklilik",
   "location": "İstanbul, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/garment-tech-denim-at-mavi-4497431992",
+  "url": "https://tr.linkedin.com/jobs/view/veri-analisti-at-anadolu-hayat-emeklilik-4500288479",
   "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
  },
  {
-  "title": "MOLEKÜLER BİYOLOG",
-  "company": "Sia Gıda ve Sağlık Test&Analiz Laboratuvar Hizmetleri",
-  "location": "Bornova",
-  "url": "https://tr.linkedin.com/jobs/view/molek%C3%BCler-biyolog-at-sia-g%C4%B1da-ve-sa%C4%9Fl%C4%B1k-test-analiz-laboratuvar-hizmetleri-4496863617",
+  "title": "İş Zekâsı Uzmanı",
+  "company": "Tiryaki Agro",
+  "location": "Ataşehir",
+  "url": "https://tr.linkedin.com/jobs/view/i%C5%9F-zek%C3%A2s%C4%B1-uzman%C4%B1-at-tiryaki-agro-4500236470",
   "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
  },
  {
-  "title": "Teknik Personel",
-  "company": "JAN MÜHENDİSLİK",
-  "location": "Kayseri, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/teknik-personel-at-jan-m%C3%BChendislik-4498887874",
+  "title": "APLİKASYON UZMANI",
+  "company": "MEDITEL HEALTHCARE",
+  "location": "Fatih",
+  "url": "https://tr.linkedin.com/jobs/view/aplikasyon-uzman%C4%B1-at-med%C4%B1tel-healthcare-4497946507",
   "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
  },
  {
-  "title": "NOC Specialist",
-  "company": "Devotel",
-  "location": "Maltepe",
-  "url": "https://tr.linkedin.com/jobs/view/noc-specialist-at-devotel-4497409317",
+  "title": "Geri Çağırma Uzmanı",
+  "company": "TOFAŞ Türk Otomobil Fabrikası A.Ş.",
+  "location": "İstanbul, Türkiye",
+  "url": "https://tr.linkedin.com/jobs/view/geri-%C3%A7a%C4%9F%C4%B1rma-uzman%C4%B1-at-tofas-4497938995",
   "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
  },
  {
-  "title": "Bilgi İşlem Sorumlusu",
-  "company": "Sönmez Global Yapı ve Ticaret A.Ş.",
-  "location": "Yumurtalık",
-  "url": "https://tr.linkedin.com/jobs/view/bilgi-i%C5%9Flem-sorumlusu-at-s%C3%B6nmez-global-yap%C4%B1-ve-ticaret-a-%C5%9F-4494240568",
+  "title": "Akıllı Ev ve Otel Otomasyonu Teknik Servis Personeli",
+  "company": "No-bel Bilişim Teknolojileri",
+  "location": "Antalya, Türkiye",
+  "url": "https://www.linkedin.com/jobs/view/4350919849",
   "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
  },
  {
-  "title": "Erfaren HVAC fagingeniør/fagleder til projektering og rådgivning",
-  "company": "Artelia Denmark",
-  "location": "Kopenhag, Danimarka Başkent Bölgesi, Danimarka",
-  "url": "https://dk.linkedin.com/jobs/view/erfaren-hvac-fagingeni%C3%B8r-fagleder-til-projektering-og-r%C3%A5dgivning-at-artelia-denmark-4498487603",
+  "title": "TMGD (Tehlikeli Madde Güvenlik Danışmanlığı)",
+  "company": "4G KURUMSAL",
+  "location": "Eskişehir, Türkiye",
+  "url": "https://tr.linkedin.com/jobs/view/tmgd-tehlikeli-madde-g%C3%BCvenlik-dan%C4%B1%C5%9Fmanl%C4%B1%C4%9F%C4%B1-at-4g-kurumsal-4361808273",
   "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
  },
  {
-  "title": "Excluded from IPE.",
-  "company": "Danfoss",
-  "location": "Nordborg, Güney Danimarka Bölgesi, Danimarka",
-  "url": "https://dk.linkedin.com/jobs/view/excluded-from-%C4%B1pe-at-danfoss-4496811006",
+  "title": "Technical Drafter",
+  "company": "ISKAR Muhendislik Ltd.",
+  "location": "Kartal",
+  "url": "https://tr.linkedin.com/jobs/view/technical-drafter-at-%C4%B1skar-muhendislik-ltd-4422278197",
   "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
  },
  {
-  "title": "Mekaniikkasuunnittelija",
-  "company": "Etteplan",
-  "location": "Hyvinkää, Uusimaa, Finlandiya",
-  "url": "https://fi.linkedin.com/jobs/view/mekaniikkasuunnittelija-at-etteplan-4490918398",
+  "title": "HVAC specialist",
+  "company": "NIRAS",
+  "location": "Aalborg, Kuzey Danimarka, Danimarka",
+  "url": "https://dk.linkedin.com/jobs/view/hvac-specialist-at-n%C4%B1ras-4497975868",
   "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
  },
  {
-  "title": "Senior Category Specialist (f/m/d)",
-  "company": "Hitachi Energy",
-  "location": "Remote - England, United Kingdom",
-  "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Remote---England-United-Kingdom/Senior-category-Specialist_R0124906-1",
+  "title": "Fagleder inden for HVAC",
+  "company": "NIRAS",
+  "location": "Aalborg, Kuzey Danimarka, Danimarka",
+  "url": "https://dk.linkedin.com/jobs/view/fagleder-inden-for-hvac-at-n%C4%B1ras-4497977762",
   "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Technical Expert – Protected Underground Infrastructure",
+  "company": "NTU International A/S",
+  "location": "Dublin, County Dublin, İrlanda",
+  "url": "https://ie.linkedin.com/jobs/view/technical-expert-%E2%80%93-protected-underground-%C4%B1nfrastructure-at-ntu-%C4%B1nternational-a-s-4500279277",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Foreign Trade and Logistics Responsible",
+  "company": "Bosch Group",
+  "location": "Bursa, Türkiye",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166151099",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Nevada Kampüs Elçiliği Programı",
+  "company": "Nevada Coffee",
+  "location": "Adana, Adıyaman, Afyonkarahisar, Ağrı, Aksaray, Amasya, Ankara, Antalya, Ardahan, Artvin, Aydın, Balıkesir, Bartın, Batman, Bayburt, Bilecik, Bingöl, Bitlis, Bolu, Burdur, Bursa, Çanakkale, Çankırı, Çerkezköy, Çorum, Denizli, Diyarbakır, Düzce, Edirne, Elazığ, Erzincan, Erzurum, Eskişehir, Gaziantep, Giresun, Gümüşhane, Hakkari, Hatay, Iğdır, Isparta, İstanbul, İzmir, Kahramanmaraş, Karabük, Karaman, Kars, Kastamonu, Kayseri, Kırıkkale, Kırıklareli, Kırklareli, Kırşehir, Kilis, Kocaeli, Konya, Kütahya, Malatya, Manisa, Mardin, Mersin, Muğla, Muş, Nevşehir, Niğde, Ordu, Osmaniye, Rize, Sakarya, Samsun, Siirt, Sinop, Sivas, Şanlıurfa, Şırnak, Tekirdağ, Tokat, Trabzon, Tunceli, Uşak, Van, Yalova, Yozgat, Zonguldak, Online, Türkiye",
+  "url": "https://www.youthall.com/tr/nevadacoffee/nevada-kampus-elciligi-programi_1/",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Postdoctoral Research Assistant in Turbine Thermomechanical Fatigue Closing date: Jan 06, 2027",
+  "company": "University of Oxford, Department of Engineering Science",
+  "location": "Oxford, İngiltere, Birleşik Krallık",
+  "url": "https://uk.linkedin.com/jobs/view/postdoctoral-research-assistant-in-turbine-thermomechanical-fatigue-closing-date-jan-06-2027-at-university-of-oxford-department-of-engineering-science-4499369533",
+  "reason": "Öğretim üyesi / postdoc kadrosu (doktora derecesi gerekir)"
  }
 ]
