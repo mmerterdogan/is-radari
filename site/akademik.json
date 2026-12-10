@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-10",
   "items": [
     {
       "id": "3b2b2cfc03a7",
@@ -73,9 +73,9 @@
       "zamanlama": "Şimdi (YL sırasında)",
       "alan": "Robotik, robot öğrenmesi",
       "son_basvuru": "",
-      "son_basvuru_metin": "Başvuru Kasım/Aralık, kesin gün belirtilmemiş. rig-internships.de 2027 yaz dönemi başvurusunu kapalı gösteriyor, yeni döngü sayfada duyurulacak",
+      "son_basvuru_metin": "Başvurular 11 Kasım 2026'da açılacağı duyuruldu, kesin son tarih sayfada yok. rig-internships.de başvuru sayfasını kontrol et",
       "link": "https://robotics-institute-germany.de/rig-internship-program-2027-applications-opening-soon/",
-      "sartlar": "Lisans ve yüksek lisans öğrencileri, başvuru ücretsiz ve RIGI portalından, CV ve transkript gerekli, İngilizce, staj ücretli ve temmuzda yerinde bulunmak şart, 90 güne kadar (rig-internships.de)",
+      "sartlar": "Dünya genelinden lisans ve yüksek lisans öğrencileri. Başvuru ücretsiz, RIGI portalından, İngilizce. Staj ücretli, 90 güne kadar. Program, kişisel, toplumsal veya mali engeller yaşayan öğrencilere yönelik.",
       "uygunluk": "Çok uygun",
       "gerekce": "YL öğrencisi olarak doğrudan başvurulabilir ve Almanya'daki robotik laboratuvarlarıyla tanışma fırsatı veriyor. Kontrol, robotik ve ML ilgisiyle örtüşüyor.",
       "id": "0ab9737ed5cc",
@@ -128,6 +128,22 @@
       "uygunluk": "Stretch",
       "gerekce": "Doğrusal olmayan sistemlerin deneysel tanımlanması ve model güncelleme, yapısal dinamik ve FEA ilgisiyle örtüşüyor. Doktora seviyesi olduğundan zor ama online katılım ve hibe mümkün.",
       "eklendi": "2026-11-12"
+    },
+    {
+      "id": "9687c892193b",
+      "baslik": "CISM Advanced Course C2703: Data-Driven Modelling for Fluid Dynamics",
+      "kurum": "CISM (International Centre for Mechanical Sciences)",
+      "ulke": "İtalya",
+      "tur": "Yaz okulu",
+      "zamanlama": "Şimdi (YL sırasında)",
+      "alan": "Akışkanlar, hesaplamalı modelleme, indirgenmiş modeller",
+      "son_basvuru": "",
+      "son_basvuru_metin": "Kayıt ve son başvuru sayfada yok, Admission bölümünden takip et",
+      "link": "https://www.cism.it/event/data-driven-modelling-for-fluid-dynamics-8462",
+      "sartlar": "10-14 Mayıs 2027, Udine. Yüksek lisans ve doktora öğrencileri ile araştırmacılar hedefleniyor. Ücret ve hibe bilgisi sayfada yok.",
+      "uygunluk": "Uygun",
+      "gerekce": "Termal-akışkan alanını keşfetmek ve veri odaklı modelleme ile ML becerisini birleştirmek için iyi bir kurs.",
+      "eklendi": "2026-12-10"
     }
   ]
 }
