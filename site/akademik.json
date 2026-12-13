@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-13",
   "items": [
     {
       "id": "3b2b2cfc03a7",
@@ -15,7 +15,9 @@
       "sartlar": "17-21 Mayıs 2027, Udine. Hocalar: David Morin (NTNU) ve Cihan Tekoğlu (TOBB ETÜ). Kayıt, ücret ve burs bilgisi kurs sayfası hazır olunca açıklanacak. Kayıt açılınca burs durumunu CISM'den sor.",
       "uygunluk": "Uygun",
       "gerekce": "Elastoplastik ve sünek hasar konusu basınçlı kap elastoplastik analiz çalışmanla doğrudan ilişkili. Hocalardan biri Türkiye'de, ağ kurmak için fırsat.",
-      "eklendi": "2026-10-24"
+      "eklendi": "2026-10-24",
+      "kategori": "Eğitim ve sertifika",
+      "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon"
     },
     {
       "id": "66cb975fd37c",
@@ -31,7 +33,9 @@
       "sartlar": "24-28 Mayıs 2027, Udine. Koordinatörler: Laura De Lorenzis (ETH Zürich) ve Corrado Maurini (Sorbonne). Kayıt, ücret ve burs bilgisi henüz yok.",
       "uygunluk": "Uygun",
       "gerekce": "Hesaplamalı mekanik ve hasar modelleme altyapını güçlendirir. Doğrudan AM veya TO olmadığı için Uygun.",
-      "eklendi": "2026-10-24"
+      "eklendi": "2026-10-24",
+      "kategori": "Eğitim ve sertifika",
+      "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon"
     },
     {
       "id": "eea852e0f1a2",
@@ -47,7 +51,9 @@
       "sartlar": "8-10 Eylül 2027, Torino. Öğrenciler ve genç araştırmacılar için, özellikle doktora öğrencileri hedefleniyor. Önemli tarihler ve kayıt ücretleri sayfadaki ilgili bölümlerden takip edilmeli.",
       "uygunluk": "Uygun",
       "gerekce": "Genç araştırmacılara yönelik hesaplamalı mekanik konferansı. Basınçlı kap makalesini sunmak için ilk uluslararası sahne olabilir.",
-      "eklendi": "2026-10-24"
+      "eklendi": "2026-10-24",
+      "kategori": "Yayın ve bildiri",
+      "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon"
     },
     {
       "id": "12ca36efc960",
@@ -63,7 +69,9 @@
       "sartlar": "3,5 ECTS, tek tam hafta, DTU Lyngby. Doktora ve son sınıf yüksek lisans öğrencileri için tasarlanmış. FEM ve Matlab bilgisi beklenir. Ücret 12.350 DKK. Katılımcılar poster sunar. En fazla 50 kontenjan.",
       "uygunluk": "Çok uygun",
       "gerekce": "Topoloji optimizasyonuna doğrudan odaklanan kurs. Ücretli olduğu için burs veya destek kaynağı araştırılmalı.",
-      "eklendi": "2026-10-24"
+      "eklendi": "2026-10-24",
+      "kategori": "Eğitim ve sertifika",
+      "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon"
     },
     {
       "baslik": "RIG Internship Program 2027",
@@ -79,7 +87,9 @@
       "uygunluk": "Çok uygun",
       "gerekce": "YL öğrencisi olarak doğrudan başvurulabilir ve Almanya'daki robotik laboratuvarlarıyla tanışma fırsatı veriyor. Kontrol, robotik ve ML ilgisiyle örtüşüyor.",
       "id": "0ab9737ed5cc",
-      "eklendi": "2026-10-29"
+      "eklendi": "2026-10-29",
+      "kategori": "Araştırma ve bursiyer",
+      "alan_grubu": "Robotik, mekatronik ve kontrol"
     },
     {
       "baslik": "ETH Robotics Summer School 2027",
@@ -95,7 +105,9 @@
       "uygunluk": "Uygun",
       "gerekce": "Robotik odaklı, YL öğrencisine uygun görünüyor ama ücret ve burs durumu belirsiz.",
       "id": "86aa6ab6c82a",
-      "eklendi": "2026-10-29"
+      "eklendi": "2026-10-29",
+      "kategori": "Eğitim ve sertifika",
+      "alan_grubu": "Robotik, mekatronik ve kontrol"
     },
     {
       "baslik": "IEEE ICRA 2027 Travel Support",
@@ -111,7 +123,9 @@
       "uygunluk": "Stretch",
       "gerekce": "Bildiri kabulü gerektiriyor, bu yüzden YL araştırmasından çıkacak bir bildiriyle hedeflenebilir. RAS öğrenci üyeliği şimdiden açılabilir.",
       "id": "166642b7efed",
-      "eklendi": "2026-10-29"
+      "eklendi": "2026-10-29",
+      "kategori": "Yayın ve bildiri",
+      "alan_grubu": "Robotik, mekatronik ve kontrol"
     },
     {
       "id": "690a47f90005",
@@ -127,7 +141,9 @@
       "sartlar": "26-30 Nisan 2027, Udine, hibrit. Erken kayıt 650 euro (26 Şubat), online 250 euro (14 Nisan). Ücretten muaf hibe için 26 Şubat'a kadar CV ve danışman referans mektubu ile başvuru gerekir. Kurs doktora öğrencilerine yönelik.",
       "uygunluk": "Stretch",
       "gerekce": "Doğrusal olmayan sistemlerin deneysel tanımlanması ve model güncelleme, yapısal dinamik ve FEA ilgisiyle örtüşüyor. Doktora seviyesi olduğundan zor ama online katılım ve hibe mümkün.",
-      "eklendi": "2026-11-12"
+      "eklendi": "2026-11-12",
+      "kategori": "Eğitim ve sertifika",
+      "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon"
     },
     {
       "id": "9687c892193b",
@@ -143,7 +159,171 @@
       "sartlar": "10-14 Mayıs 2027, Udine. Yüksek lisans ve doktora öğrencileri ile araştırmacılar hedefleniyor. Ücret ve hibe bilgisi sayfada yok.",
       "uygunluk": "Uygun",
       "gerekce": "Termal-akışkan alanını keşfetmek ve veri odaklı modelleme ile ML becerisini birleştirmek için iyi bir kurs.",
-      "eklendi": "2026-12-10"
+      "eklendi": "2026-12-10",
+      "kategori": "Eğitim ve sertifika",
+      "alan_grubu": "Üretim, malzeme, enerji ve akışkan"
+    },
+    {
+      "id": "343db846bc76",
+      "baslik": "TÜBİTAK 2210-C Yurt İçi Öncelikli Alanlar Yüksek Lisans Bursu",
+      "kurum": "TÜBİTAK BİDEB",
+      "ulke": "Türkiye",
+      "tur": "Burs (YL dönemi)",
+      "zamanlama": "Şimdi (YL sırasında)",
+      "alan": "Modelleme ve simülasyon, yapay zekâ, katmanlı imalat, motor, hava araçları",
+      "son_basvuru": "",
+      "son_basvuru_metin": "Mart ve Ekim dönemleri, 2027 tarihi açıklanmadı",
+      "link": "https://tubitak.gov.tr/sites/default/files/2026-10/2210-C_Programi_Cagri_Duyurusu_2026_2_05.10.2026_0.pdf",
+      "sartlar": "2026/2 çağrı metnine göre ALES en az 70, YDS veya YÖKDİL İngilizce en az 60, enstitüce kabul edilmiş tez önerisi gerekir. İlk dönemde başvurulamaz, en geç 5. dönem.",
+      "uygunluk": "Uygun",
+      "gerekce": "Tezin öncelikli alanlardan birine oturursa en güçlü yurt içi seçenek.",
+      "eklendi": "2026-12-13",
+      "kategori": "Burs ve program",
+      "alan_grubu": "Modelleme, simülasyon ve yapay zekâ"
+    },
+    {
+      "id": "24a5cc6df47c",
+      "baslik": "TÜBİTAK 2210-A Genel Yurt İçi Yüksek Lisans Bursu",
+      "kurum": "TÜBİTAK BİDEB",
+      "ulke": "Türkiye",
+      "tur": "Burs (YL dönemi)",
+      "zamanlama": "Şimdi (YL sırasında)",
+      "alan": "Tüm alanlar",
+      "son_basvuru": "",
+      "son_basvuru_metin": "Mart ve Ekim dönemleri, 2027 tarihi açıklanmadı",
+      "link": "https://tubitak.gov.tr/tr/burslar/lisansustu/egitim-burs-programlari/2210-a-yurt-ici-genel-yuksek-lisans-burs-programi",
+      "sartlar": "2026/2 çağrı metnine göre ALES en az 80, İngilizce sınavında en az 80, en geç 3. dönem. Tam burs 16.500 TL/ay.",
+      "uygunluk": "Stretch",
+      "gerekce": "Puan eşikleri yüksek, 2210-C ile birlikte değerlendir.",
+      "eklendi": "2026-12-13",
+      "kategori": "Burs ve program",
+      "alan_grubu": "Genel burs ve programlar"
+    },
+    {
+      "id": "709b102a7b65",
+      "baslik": "Stipendium Hungaricum 2027/28",
+      "kurum": "Macaristan hükümeti, MEB ABDİGM",
+      "ulke": "Macaristan",
+      "tur": "Burs (yurt dışı)",
+      "zamanlama": "Şimdi (YL sırasında)",
+      "alan": "Mühendislik bilimleri, doktorada tüm alanlar",
+      "son_basvuru": "2027-01-15",
+      "son_basvuru_metin": "",
+      "link": "https://stipendiumhungaricum.hu/partners/turkiye/",
+      "sartlar": "Yüksek lisans ve doktora. Başvuru 15 Ocak 2027 saat 17.00'ye kadar basvuru.meb.gov.tr üzerinden. Dil şartı bu sayfada yazmıyor.",
+      "uygunluk": "Uygun",
+      "gerekce": "Burslu yurt dışı yüksek lisans yolu. Programın dil şartını seçtiğin üniversiteden kontrol et.",
+      "eklendi": "2026-12-13",
+      "kategori": "Burs ve program",
+      "alan_grubu": "Genel burs ve programlar"
+    },
+    {
+      "id": "71a0607758ad",
+      "baslik": "MEB 1416 (YLSY) Yurt Dışı Lisansüstü Bursu, 2026",
+      "kurum": "Millî Eğitim Bakanlığı",
+      "ulke": "Türkiye",
+      "tur": "Burs (yurt dışı)",
+      "zamanlama": "Şimdi (YL sırasında)",
+      "alan": "Kontenjan tablosundaki alanlar",
+      "son_basvuru": "2026-12-22",
+      "son_basvuru_metin": "",
+      "link": "https://yyegm.meb.gov.tr/www/2026-yili-1416-burslari-basvuru-ve-tercih-kilavuzu/icerik/1205",
+      "sartlar": "Lisans ortalaması en az 2,50/4, ilgili puan türünde ALES en az 75 (2022-2026 sonuçları geçerli). Yüksek lisans için 1996 ve sonrası doğumlu. Ücret 800 TL (22 Aralık 16.00'ya kadar), başvuru 17.00'de kapanır. 509 kontenjan, mecburi hizmet var.",
+      "uygunluk": "Uygun",
+      "gerekce": "Yurt dışında burslu lisansüstü. Önce kılavuzdaki makine mezunlarına açık kontenjanlara bak.",
+      "eklendi": "2026-12-13",
+      "kategori": "Burs ve program",
+      "alan_grubu": "Genel burs ve programlar"
+    },
+    {
+      "id": "60c05ff5f769",
+      "baslik": "APSCO Yüksek Lisans ve Doktora Bursları 2027",
+      "kurum": "Türkiye Uzay Ajansı",
+      "ulke": "Çin",
+      "tur": "Burs (yurt dışı)",
+      "zamanlama": "Şimdi (YL sırasında)",
+      "alan": "Uzay teknolojileri (Beihang, Wuhan, Zhejiang)",
+      "son_basvuru": "2027-01-04",
+      "son_basvuru_metin": "",
+      "link": "https://tua.gov.tr/tr/duyurular/2027-apsco-yuksek-lisans-ve-doktora-burs-duyurulari",
+      "sartlar": "Ön başvuru 4 Ocak 2027 saat 17.00'ye kadar. Belgeler elden ya da postayla TUA Ankara'ya, e-posta kabul edilmiyor. Mülakat 6-7 Ocak. Yüksek lisans için lisans mezunu olmak yeterli.",
+      "uygunluk": "Uygun",
+      "gerekce": "Havacılık ve uzaya yönelmek istersen. Burs kapsamını program belgesinden kontrol et.",
+      "eklendi": "2026-12-13",
+      "kategori": "Burs ve program",
+      "alan_grubu": "Havacılık, uzay ve motor"
+    },
+    {
+      "id": "0f35413f6076",
+      "baslik": "Fulbright Doktora Bursu",
+      "kurum": "Fulbright Türkiye",
+      "ulke": "ABD",
+      "tur": "Burs (yurt dışı)",
+      "zamanlama": "YL sonrası (2028+)",
+      "alan": "Tüm alanlar",
+      "son_basvuru": "",
+      "son_basvuru_metin": "2027-28 için 10 Nisan 2026'da kapandı, sonraki tur açıklanmadı",
+      "link": "https://fulbright.org.tr/burs/1/Doktora-Bursu",
+      "sartlar": "Sayfa bu kayıt eklenirken açılamadı, tarih arama özetinden. İngilizce sınav belgesi istenir.",
+      "uygunluk": "Stretch",
+      "gerekce": "Yüksek lisans bitişine göre doktora zamanlaması uygun olabilir.",
+      "eklendi": "2026-12-13",
+      "kategori": "Burs ve program",
+      "alan_grubu": "Genel burs ve programlar"
+    },
+    {
+      "id": "efd269c69f64",
+      "baslik": "CERN Summer Student Programme 2027",
+      "kurum": "CERN",
+      "ulke": "İsviçre",
+      "tur": "Araştırma stajı",
+      "zamanlama": "Şimdi (YL sırasında)",
+      "alan": "Fizik, mühendislik, bilgisayar",
+      "son_basvuru": "2027-01-21",
+      "son_basvuru_metin": "",
+      "link": "https://jobs.smartrecruiters.com/CERN/744000159603499-cern-summer-student-programme-2027-member-and-non-member-state-",
+      "sartlar": "Lisans ya da yüksek lisans öğrencisi, en az 6 yarıyıl tamamlanmış, iyi İngilizce. Günlük 94 CHF'ye kadar ödeme. Tüm uyruklar başvurabilir.",
+      "uygunluk": "Uygun",
+      "gerekce": "Mühendislik öğrencilerine açık, kısa süreli ve ücretli.",
+      "eklendi": "2026-12-13",
+      "kategori": "Araştırma ve bursiyer",
+      "alan_grubu": "Genel burs ve programlar"
+    },
+    {
+      "id": "b23e7976049d",
+      "baslik": "DESY Summer Student Programme 2027",
+      "kurum": "DESY",
+      "ulke": "Almanya",
+      "tur": "Araştırma stajı",
+      "zamanlama": "Şimdi (YL sırasında)",
+      "alan": "Fizik ve ilgili doğa bilimleri, bilgisayar",
+      "son_basvuru": "2027-01-31",
+      "son_basvuru_metin": "",
+      "link": "https://summerstudents.desy.de/",
+      "sartlar": "20 Temmuz - 9 Eylül 2027. Günlük 28,50 EUR, konaklama ücretsiz. Projelerin büyük çoğunluğu fizik öğrencilerine yönelik.",
+      "uygunluk": "Stretch",
+      "gerekce": "Makine mühendisliği açıkça sayılmıyor. Başvurmadan summie-org@desy.de adresine sor.",
+      "eklendi": "2026-12-13",
+      "kategori": "Araştırma ve bursiyer",
+      "alan_grubu": "Genel burs ve programlar"
+    },
+    {
+      "id": "5b17e3f0767e",
+      "baslik": "IMechE Design Challenge 2027",
+      "kurum": "Institution of Mechanical Engineers",
+      "ulke": "İngiltere",
+      "tur": "Yarışma",
+      "zamanlama": "Şimdi (YL sırasında)",
+      "alan": "Tasarım",
+      "son_basvuru": "2027-02-12",
+      "son_basvuru_metin": "",
+      "link": "https://www.imeche.org/news/news-article/registration-for-design-challenge-2027-is-now-open",
+      "sartlar": "Üniversite takımları, 3-6 kişi. İleri sınıf tüm takımlara açık. İngiltere dışı üniversitelerin katılımı sayfada belirtilmemiş.",
+      "uygunluk": "Stretch",
+      "gerekce": "Takım ve ülke şartını yarışma sitesinden doğrulamak gerekiyor.",
+      "eklendi": "2026-12-13",
+      "kategori": "Etkinlik ve yarışma",
+      "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon"
     }
   ]
 }
