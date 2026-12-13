@@ -11,7 +11,7 @@ When I draw a part, I cannot stop thinking about how it will be made and where i
 
 ## Experience
 - FESTO - Intern (Aug 2025 - Sep 2025): Traced mechanical, pneumatic, electrical and software faults in an out-of-service system through cross-disciplinary root cause analysis, implemented the fixes on site and recommissioned it.
-- BEKO - Manufacturing Intern (Jul 2025 - Aug 2025): Found the loss sources at 5 critical stations that lowered assembly line efficiency through waste and root cause analysis; prepared and presented 2 improvement proposals with R&D and Production.
+- BEKO - Manufacturing Intern (Jul 2025 - Aug 2025): Identified 5 causes of lost efficiency on one assembly line machine through waste and root cause analysis; prepared and presented 2 improvement proposals with R&D and Production.
 - MIDAS MAKİNA SANAYİ - Design Intern (Aug 2024 - Sep 2024): Revised 3D models of existing parts in SolidWorks per customer requests; prepared manufacturing drawings to dimensioning and tolerancing standards.
 - YILMAZ REDÜKTÖR - Workshop Intern (Jul 2024): Observed CNC turning, milling, heat treatment and grinding on the gearbox production line; reviewed gear tolerances and quality control protocols.
 
@@ -26,7 +26,7 @@ When I draw a part, I cannot stop thinking about how it will be made and where i
 ## Skills
 - Software: SolidWorks (CSWA), ANSYS Mechanical (WB/APDL), MS Excel, R, MATLAB/Simulink
 - Expertise: finite element analysis (static, modal), topology optimisation, solid modelling and parametric design, design for injection moulding, technical drawing and tolerancing (GD&T), design for manufacturability (DFM), root cause analysis (RCA), lean manufacturing, pneumatic systems troubleshooting, machining processes, additive manufacturing / FDM 3D printing
-- Languages: Turkish (native), English (C1)
+- Languages: Turkish (native), English (B1)
 
 ## Certificates and training
 - SOLIDWORKS Design Associate (CSWA) - Dassault Systèmes
