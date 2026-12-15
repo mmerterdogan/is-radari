@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-15",
   "kuyruk": [],
   "companies": [
     {
@@ -1017,6 +1017,82 @@
       "sehir": "",
       "not": "Web aramasında kişi bulunamadı; hesabınla elle ara.",
       "kisiler": []
+    },
+    {
+      "id": "johnson-controls",
+      "sirket": "Johnson Controls",
+      "ara": "Johnson Controls",
+      "match": "^Johnson Controls",
+      "neden": "Taramada 2 açık uygun ilan",
+      "sehir": "",
+      "not": "",
+      "kisiler": [
+        {
+          "ad": "Mahen Boyagoda",
+          "unvan": "Talent Acquisition Manager - EMEA",
+          "rol": "İşe alım",
+          "derece": "",
+          "linkedin": "https://www.linkedin.com/in/mahenb/",
+          "not": "",
+          "dogrulandi": false,
+          "kaynak": "web",
+          "eklendi": "2026-12-15"
+        },
+        {
+          "ad": "Görkem Durmuş",
+          "unvan": "Mechanical Service Engineer",
+          "rol": "Mühendis",
+          "derece": "",
+          "linkedin": "https://www.linkedin.com/in/g%C3%B6rkem-durmu%C5%9F-31216a9b/",
+          "not": "",
+          "dogrulandi": false,
+          "kaynak": "web",
+          "eklendi": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "segula",
+      "sirket": "SEGULA Technologies",
+      "ara": "SEGULA",
+      "match": "^SEGULA",
+      "neden": "Taramada 2 açık uygun ilan",
+      "sehir": "Bursa",
+      "not": "",
+      "kisiler": [
+        {
+          "ad": "Göğem Umut Akdağ",
+          "unvan": "Mechanical Design Engineer",
+          "rol": "Mühendis",
+          "derece": "",
+          "linkedin": "https://www.linkedin.com/in/g%C3%B6%C4%9Fem-umut-akda%C4%9F-46392a135/",
+          "not": "",
+          "dogrulandi": false,
+          "kaynak": "web",
+          "eklendi": "2026-12-15"
+        },
+        {
+          "ad": "Kaan Özkan",
+          "unvan": "Architecture Engineer",
+          "rol": "Mühendis",
+          "derece": "",
+          "linkedin": "https://www.linkedin.com/in/kaanoozkn/",
+          "not": "",
+          "dogrulandi": false,
+          "kaynak": "web",
+          "eklendi": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "tugayhan-makine",
+      "sirket": "Tugayhan Makine",
+      "ara": "Tugayhan",
+      "match": "^Tugayhan",
+      "neden": "Taramada 2 açık uygun ilan",
+      "sehir": "Antalya",
+      "not": "Web aramasında kişi bulunamadı; hesabınla elle ara.",
+      "kisiler": []
     }
   ],
   "mentorlar": [
@@ -1171,6 +1247,15 @@
       "link": "https://www.engineering.pitt.edu/people/faculty/albert-to/",
       "neden": "Eklemeli imalat için topoloji optimizasyonu ve yapay zeka destekli tasarım, tez fikrin ve yurt dışı PhD hedefinle örtüşüyor, MOST-AM konsorsiyumuyla sanayi bağlantısı güçlü.",
       "ulke": "Yurt dışı"
+    },
+    {
+      "ad": "Yusuf Usta",
+      "unvan": "Prof. Dr.",
+      "kurum": "Gazi Üniversitesi",
+      "alan": "Eklemeli imalat, toz metalurjisi, imalat yöntemleri, malzeme bilimi, CAD-CAM",
+      "link": "https://avesis.gazi.edu.tr/yusta",
+      "neden": "Eklemeli imalat için topoloji optimizasyonu çalışmaları var; parametrik tasarım ve analiz odaklı tez fikrine sanayi bağlantılı bir yakınlık sağlar.",
+      "ulke": "Türkiye"
     }
   ]
 }
