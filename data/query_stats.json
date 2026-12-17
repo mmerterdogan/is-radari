@@ -1,41 +1,41 @@
 {
  "makine mühendisi @ Turkey": {
-  "total": 1766,
-  "good": 475,
+  "total": 1769,
+  "good": 476,
   "yield": 0.27
  },
  "graduate mechanical engineer @ European Union": {
-  "total": 630,
-  "good": 139,
+  "total": 636,
+  "good": 140,
   "yield": 0.22
  },
  "mechanical design engineer @ Sweden": {
-  "total": 496,
+  "total": 500,
   "good": 80,
   "yield": 0.16
  },
  "mechanical design engineer @ Denmark": {
-  "total": 481,
+  "total": 489,
   "good": 112,
   "yield": 0.23
  },
  "yeni mezun mühendis @ Turkey": {
-  "total": 464,
+  "total": 466,
   "good": 33,
   "yield": 0.07
  },
  "FEA engineer @ United Kingdom": {
-  "total": 393,
-  "good": 150,
+  "total": 396,
+  "good": 151,
   "yield": 0.38
  },
  "mechanical design engineer @ Ireland": {
-  "total": 385,
-  "good": 144,
-  "yield": 0.37
+  "total": 387,
+  "good": 146,
+  "yield": 0.38
  },
  "tasarım mühendisi @ Turkey": {
-  "total": 380,
+  "total": 382,
   "good": 33,
   "yield": 0.09
  },
@@ -45,7 +45,7 @@
   "yield": 0.47
  },
  "PhD finite element @ European Union": {
-  "total": 329,
+  "total": 331,
   "good": 36,
   "yield": 0.11
  },
@@ -60,7 +60,7 @@
   "yield": 0.51
  },
  "FEA engineer @ Netherlands": {
-  "total": 279,
+  "total": 282,
   "good": 62,
   "yield": 0.22
  },
@@ -70,12 +70,12 @@
   "yield": 0.12
  },
  "analiz mühendisi @ Turkey": {
-  "total": 257,
-  "good": 19,
-  "yield": 0.07
+  "total": 260,
+  "good": 20,
+  "yield": 0.08
  },
  "proses mühendisi @ Turkey": {
-  "total": 225,
+  "total": 229,
   "good": 10,
   "yield": 0.04
  },
@@ -85,7 +85,7 @@
   "yield": 0.39
  },
  "FEA engineer @ Ireland": {
-  "total": 221,
+  "total": 223,
   "good": 45,
   "yield": 0.2
  },
@@ -105,9 +105,9 @@
   "yield": 0.2
  },
  "stajyer mühendis @ Turkey": {
-  "total": 193,
+  "total": 196,
   "good": 28,
-  "yield": 0.15
+  "yield": 0.14
  },
  "additive manufacturing @ Turkey": {
   "total": 172,
@@ -125,7 +125,7 @@
   "yield": 0.09
  },
  "Ar-Ge mühendisi yeni mezun @ Turkey": {
-  "total": 159,
+  "total": 163,
   "good": 18,
   "yield": 0.11
  },
@@ -140,12 +140,12 @@
   "yield": 0.01
  },
  "R&D engineer @ Turkey": {
-  "total": 121,
+  "total": 122,
   "good": 3,
   "yield": 0.02
  },
  "üretim mühendisi @ Turkey": {
-  "total": 114,
+  "total": 115,
   "good": 18,
   "yield": 0.16
  },
@@ -175,9 +175,9 @@
   "yield": 0.01
  },
  "mechanical engineer @ Turkey": {
-  "total": 41,
-  "good": 11,
-  "yield": 0.27
+  "total": 46,
+  "good": 12,
+  "yield": 0.26
  },
  "CAE engineer @ Turkey": {
   "total": 39,
