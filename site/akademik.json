@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-17",
   "items": [
     {
       "id": "3b2b2cfc03a7",
@@ -164,7 +164,7 @@
       "alan_grubu": "Üretim, malzeme, enerji ve akışkan"
     },
     {
-      "id": "343db846bc76",
+      "id": "1a687c3dd171",
       "baslik": "TÜBİTAK 2210-C Yurt İçi Öncelikli Alanlar Yüksek Lisans Bursu",
       "kurum": "TÜBİTAK BİDEB",
       "ulke": "Türkiye",
@@ -172,12 +172,12 @@
       "zamanlama": "Şimdi (YL sırasında)",
       "alan": "Modelleme ve simülasyon, yapay zekâ, katmanlı imalat, motor, hava araçları",
       "son_basvuru": "",
-      "son_basvuru_metin": "Mart ve Ekim dönemleri, 2027 tarihi açıklanmadı",
-      "link": "https://tubitak.gov.tr/sites/default/files/2026-10/2210-C_Programi_Cagri_Duyurusu_2026_2_05.10.2026_0.pdf",
-      "sartlar": "2026/2 çağrı metnine göre ALES en az 70, YDS veya YÖKDİL İngilizce en az 60, enstitüce kabul edilmiş tez önerisi gerekir. İlk dönemde başvurulamaz, en geç 5. dönem.",
+      "son_basvuru_metin": "2027/1 çağrı duyurusu 7 Aralık 2026da yayımlandı, kesin başvuru tarihleri program sayfasında ilan edilir (geçen yıllarda Mart)",
+      "link": "https://tubitak.gov.tr/sites/default/files/2026-12/2210-C_Programi_Cagri_Duyurusu_2027_1_07.12.2026_3.pdf",
+      "sartlar": "2027/1 çağrı metnine göre T.C. vatandaşı, Türkiyede tezli YL öğrencisi, tez önerisi enstitüce kabul edilmiş, en geç 5. dönem, ilk dönem başvuramaz. Öncelikli alanlar arasında modelleme ve simülasyon, yapay zekâ, katmanlı imalat, robotik-mekatronik, motor, hava araçları, ileri malzeme var. Burs 12 ay, uzatma azami 6 yarıyıl.",
       "uygunluk": "Uygun",
-      "gerekce": "Tezin öncelikli alanlardan birine oturursa en güçlü yurt içi seçenek.",
-      "eklendi": "2026-12-13",
+      "gerekce": "Tez parametrik CAD, APDL ve ML ekseninde, modelleme ve simülasyon ile yapay zekâ öncelikli alanlarına oturuyor. Mart 2027 dönemi için tez önerisi onayını hazırla.",
+      "eklendi": "2026-12-17",
       "kategori": "Burs ve program",
       "alan_grubu": "Modelleme, simülasyon ve yapay zekâ"
     },
@@ -324,6 +324,42 @@
       "eklendi": "2026-12-13",
       "kategori": "Etkinlik ve yarışma",
       "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon"
+    },
+    {
+      "baslik": "NAFEMS World Congress 2027 (Vancouver)",
+      "kurum": "NAFEMS",
+      "ulke": "Kanada",
+      "tur": "Konferans/Kurs",
+      "zamanlama": "Şimdi (YL sırasında)",
+      "alan": "FEA, CFD, simülasyon yönetimi, mühendislikte yapay zekâ",
+      "son_basvuru": "",
+      "son_basvuru_metin": "25-28 Nisan 2027, kesin kayıt son tarihi yok, 26 Şubat 2027ye kadar tam iade",
+      "link": "https://www.nafems.org/congress/registration/",
+      "sartlar": "Kayıt ücretine kısa NAFEMS eğitimleri dahil. Üye 2.350 USD, üye olmayan 2.800 USD. Öğrenci indirimi sayfada yok, nwc@nafems.org ile sorulabilir. Bildiri çağrısı kapalı.",
+      "uygunluk": "Uygun",
+      "gerekce": "FEA ve simülasyon odaklı en büyük sanayi ve akademi buluşması, tez konusuyla doğrudan ilgili. Ücret yüksek, öğrenci indirimi ya da fon sor.",
+      "kategori": "Etkinlik ve yarışma",
+      "alan_grubu": "Modelleme, simülasyon ve yapay zekâ",
+      "id": "cd569c29a0bd",
+      "eklendi": "2026-12-17"
+    },
+    {
+      "baslik": "Sim-AM 2027: Eklemeli İmalat Simülasyonu Konferansı",
+      "kurum": "ECCOMAS, IACM, CIMNE, Bauhaus-Universität Weimar",
+      "ulke": "Almanya",
+      "tur": "Konferans/Kurs",
+      "zamanlama": "Şimdi (YL sırasında)",
+      "alan": "Eklemeli imalat simülasyonu, topoloji optimizasyonu, hesaplamalı tasarım",
+      "son_basvuru": "2027-04-11",
+      "son_basvuru_metin": "Özet son tarihi 11 Nisan 2027, konferans 13-16 Eylül 2027 Weimar",
+      "link": "https://sim-am2027.cimne.com",
+      "sartlar": "Öğrenci kayıt ücreti erken 535 euro (20 Haziran 2027ye kadar), sonra 635 euro. Seyahat desteği duyurulmadı.",
+      "uygunluk": "Uygun",
+      "gerekce": "Topoloji optimizasyonu ve katmanlı imalat tasarımı çalışmalarını sunmak için uygun, tez sonuçlarından bildiri çıkarılabilir.",
+      "kategori": "Yayın ve bildiri",
+      "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon",
+      "id": "bd4b7596cc79",
+      "eklendi": "2026-12-17"
     }
   ]
 }
