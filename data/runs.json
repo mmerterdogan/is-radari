@@ -1,29 +1,5 @@
 [
  {
-  "date": "2026-09-24",
-  "fetched": 423,
-  "new": 415,
-  "relevant": 201,
-  "dropped": 214,
-  "enriched": 100,
-  "scored": 0,
-  "letters": 0,
-  "by_category": {
-   "dogrudan": 8,
-   "uygun": 89,
-   "stretch": 10,
-   "dusuk": 94
-  },
-  "sources": {
-   "linkedin": 251,
-   "euraxess": 120,
-   "greenhouse": 52
-  },
-  "failed_sources": [],
-  "cost_usd": 0.0,
-  "seconds": 1069
- },
- {
   "date": "2026-09-26",
   "fetched": 279,
   "new": 212,
@@ -3088,5 +3064,44 @@
   "rechecked": 120,
   "closed_found": 23,
   "seconds": 3997
+ },
+ {
+  "date": "2026-12-20",
+  "fetched": 349,
+  "new": 86,
+  "relevant": 58,
+  "dropped": 28,
+  "enriched": 55,
+  "scored": 0,
+  "letters": 0,
+  "by_category": {
+   "dogrudan": 5,
+   "uygun": 4,
+   "stretch": 2,
+   "belirsiz": 7,
+   "dusuk": 40
+  },
+  "sources": {
+   "linkedin": 154,
+   "greenhouse": 72,
+   "smartrecruiters": 37,
+   "workday": 0,
+   "hrpeak": 18,
+   "baykar": 38,
+   "youthall": 30
+  },
+  "failed_sources": [
+   "workday"
+  ],
+  "cost_usd": 0.0,
+  "health": [
+   "workday kaynağı üst üste 2 taramadır boş (site yapısı değişmiş olabilir)"
+  ],
+  "returned": 94,
+  "closed_unlisted": 0,
+  "backfilled": 6,
+  "rechecked": 120,
+  "closed_found": 18,
+  "seconds": 3938
  }
 ]
