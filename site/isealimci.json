@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-22",
   "kuyruk": [],
   "companies": [
     {
@@ -1093,6 +1093,39 @@
       "sehir": "Antalya",
       "not": "Web aramasında kişi bulunamadı; hesabınla elle ara.",
       "kisiler": []
+    },
+    {
+      "id": "vaillant",
+      "sirket": "Vaillant Group",
+      "ara": "Vaillant",
+      "match": "^Vaillant",
+      "neden": "Taramada 2 açık uygun ilan",
+      "sehir": "",
+      "not": "",
+      "kisiler": [
+        {
+          "ad": "Serkan Göker Tokat",
+          "unvan": "Senior RnD Engineer",
+          "rol": "Mühendis",
+          "derece": "",
+          "linkedin": "https://www.linkedin.com/in/serkan-g%C3%B6ker-tokat-016696152/",
+          "not": "",
+          "dogrulandi": false,
+          "kaynak": "web",
+          "eklendi": "2026-12-22"
+        },
+        {
+          "ad": "Mehmet Canaz",
+          "unvan": "Senior Research and Development Engineer",
+          "rol": "Mühendis",
+          "derece": "",
+          "linkedin": "https://www.linkedin.com/in/mehmet-canaz-4a8a74b7/",
+          "not": "",
+          "dogrulandi": false,
+          "kaynak": "web",
+          "eklendi": "2026-12-22"
+        }
+      ]
     }
   ],
   "mentorlar": [
@@ -1256,6 +1289,15 @@
       "link": "https://avesis.gazi.edu.tr/yusta",
       "neden": "Eklemeli imalat için topoloji optimizasyonu çalışmaları var; parametrik tasarım ve analiz odaklı tez fikrine sanayi bağlantılı bir yakınlık sağlar.",
       "ulke": "Türkiye"
+    },
+    {
+      "ad": "Jun Wu",
+      "unvan": "Associate Professor",
+      "kurum": "TU Delft",
+      "alan": "Topoloji optimizasyonu, hesaplamalı tasarım, eklemeli imalat",
+      "link": "https://www.tudelft.nl/en/ide/about-ide/people/wu-j",
+      "neden": "Eklemeli imalat için topoloji optimizasyonu ve hesaplamalı tasarım, parametrik tasarım ve ML odaklı tez fikri ile PhD hedefine uyuyor.",
+      "ulke": "Yurt dışı"
     }
   ]
 }
