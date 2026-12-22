@@ -1,240 +1,212 @@
 [
  {
-  "title": "Gıda Mühendisi (Manavgat, Antalya)",
-  "company": "Saledo",
-  "location": "Alanya",
-  "url": "https://tr.linkedin.com/jobs/view/g%C4%B1da-m%C3%BChendisi-manavgat-antalya-at-saledo-4502827761",
+  "title": "Naval Architect",
+  "company": "Damen",
+  "location": "Antalya",
+  "url": "https://tr.linkedin.com/jobs/view/naval-architect-at-damen-4504575983",
   "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
  },
  {
-  "title": "Elektirik Elektronik Bakım Yetkilisi",
-  "company": "Adecco",
-  "location": "Kayseri, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/elektirik-elektronik-bak%C4%B1m-yetkilisi-at-adecco-4502871558",
+  "title": "Elektrik-Elektronik Mühendisi",
+  "company": "Frostfan",
+  "location": "Adana, Türkiye",
+  "url": "https://tr.linkedin.com/jobs/view/elektrik-elektronik-m%C3%BChendisi-at-frostfan-4502890998",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Senior Specialist Engineer - R&D (iOS Developer)",
+  "company": "Beko Corporate",
+  "location": "Ankara",
+  "url": "https://tr.linkedin.com/jobs/view/senior-specialist-engineer-r-d-ios-developer-at-beko-corporate-4503684176",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "AI Destekli Veri Analizi ve Operasyon Uzmanı",
+  "company": "GFC Loyalty",
+  "location": "Ataşehir",
+  "url": "https://tr.linkedin.com/jobs/view/a%C4%B1-destekli-veri-analizi-ve-operasyon-uzman%C4%B1-at-gfc-loyalty-4502885583",
   "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
  },
  {
   "title": "Gıda Mühendisi",
-  "company": "Kardeşler kuruyemiş",
-  "location": "Isparta",
-  "url": "https://www.linkedin.com/jobs/view/4502852651",
+  "company": "YILDIZAGRO GIDA İNŞ. TAH. SAN. VE TİC. A.Ş.",
+  "location": "Mersin",
+  "url": "https://tr.linkedin.com/jobs/view/g%C4%B1da-m%C3%BChendisi-at-y%C4%B1ld%C4%B1zagro-g%C4%B1da-in%C5%9F-tah-san-ve-tic-a-%C5%9F-4448432324",
   "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
  },
  {
-  "title": "MATLAB Algorithm Engineer",
-  "company": "OBSS",
-  "location": "Ankara, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/matlab-algorithm-engineer-at-obss-4502862672",
+  "title": "Gıda Mühendisi",
+  "company": "Selcup Paper Cup & Packaging",
+  "location": "Keşan",
+  "url": "https://tr.linkedin.com/jobs/view/g%C4%B1da-m%C3%BChendisi-at-selcup-paper-cup-packaging-4503158945",
   "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
  },
  {
-  "title": "Mimari Konsept Geliştirme Uzmanı/Yöneticisi",
-  "company": "LC Waikiki",
+  "title": "Junior Solutions Engineer (Presales)",
+  "company": "Pitech Bilişim Danışmanlık ve Mühendislik Hizmetleri",
+  "location": "Ataşehir",
+  "url": "https://tr.linkedin.com/jobs/view/junior-solutions-engineer-presales-at-pitech-bili%C5%9Fim-dan%C4%B1%C5%9Fmanl%C4%B1k-ve-m%C3%BChendislik-hizmetleri-4503109998",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Yazılım Test Uzmanı",
+  "company": "Enocta",
   "location": "İstanbul, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/mimari-konsept-geli%C5%9Ftirme-uzman%C4%B1-y%C3%B6neticisi-at-lc-waikiki-4502860327",
+  "url": "https://tr.linkedin.com/jobs/view/yaz%C4%B1l%C4%B1m-test-uzman%C4%B1-at-enocta-4505164338",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Software Engineer",
+  "company": "BNP Paribas",
+  "location": "İstanbul",
+  "url": "https://tr.linkedin.com/jobs/view/software-engineer-at-bnp-paribas-4504825526",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Software Engineer",
+  "company": "TEB",
+  "location": "İstanbul, Türkiye",
+  "url": "https://tr.linkedin.com/jobs/view/software-engineer-at-teb-4502893155",
   "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
  },
  {
   "title": "Çevre Mühendisi",
-  "company": "Zerosan Atık Yönetimi",
-  "location": "İzmir",
-  "url": "https://tr.linkedin.com/jobs/view/%C3%A7evre-m%C3%BChendisi-at-zerosan-at%C4%B1k-y%C3%B6netimi-4502860351",
-  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
- },
- {
-  "title": "Yazılım Mühendisi",
-  "company": "Yekta Teknoloji",
+  "company": "ÇEVRE Danışmanlık Müh. Ltd. Şti.",
   "location": "İstanbul, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/yaz%C4%B1l%C4%B1m-m%C3%BChendisi-at-yekta-teknoloji-4502833191",
+  "url": "https://tr.linkedin.com/jobs/view/%C3%A7evre-m%C3%BChendisi-at-%C3%A7evre-dan%C4%B1%C5%9Fmanl%C4%B1k-m%C3%BCh-ltd-%C5%9Fti-4503160812",
   "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
  },
  {
-  "title": "Engenheiro Mecânico/Civil",
-  "company": "JFAN®",
-  "location": "Vila do Conde, Porto, Portekiz",
-  "url": "https://pt.linkedin.com/jobs/view/engenheiro-mec%C3%A2nico-civil-at-jfan%C2%AE-4504572648",
+  "title": "Graduate Engineer - Major Project - Bridges (Southampton) 2027",
+  "company": "Ramboll",
+  "location": "Southampton, İngiltere, Birleşik Krallık",
+  "url": "https://uk.linkedin.com/jobs/view/graduate-engineer-major-project-bridges-southampton-2027-at-ramboll-4504576864",
   "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Graduate Engineer - Major Projects - Bridges (London) 2027",
+  "company": "Ramboll",
+  "location": "Londra, İngiltere, Birleşik Krallık",
+  "url": "https://uk.linkedin.com/jobs/view/graduate-engineer-major-projects-bridges-london-2027-at-ramboll-4504588221",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Graduate Electrical Engineer",
+  "company": "Bryden Wood",
+  "location": "Londra, Birleşik Krallık",
+  "url": "https://uk.linkedin.com/jobs/view/graduate-electrical-engineer-at-bryden-wood-4505167621",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "AR-GE VE ÇÖZÜM MÜHENDİSİ",
+  "company": "Aco Recycling",
+  "location": "Kemalpaşa",
+  "url": "https://tr.linkedin.com/jobs/view/ar-ge-ve-%C3%A7%C3%B6z%C3%BCm-m%C3%BChendisi-at-aco-recycling-4504586410",
+  "reason": "Makine mühendisliği alanıyla bağlantı bulunamadı (tam metinden)"
+ },
+ {
+  "title": "Maintenance Supervisor",
+  "company": "Kraft Heinz",
+  "location": "Susurluk",
+  "url": "https://tr.linkedin.com/jobs/view/maintenance-supervisor-at-kraft-heinz-4495984911",
+  "reason": "Makine mühendisliği alanıyla bağlantı bulunamadı (tam metinden)"
  },
  {
   "title": "Teknik Destek Mühendisi",
-  "company": "Özel Medline Adana Hastanesi",
-  "location": "Çukurova",
-  "url": "https://www.linkedin.com/jobs/view/4504577385",
-  "reason": "Genel başlık, ilan metni alınamadı (tam metinden)"
- },
- {
-  "title": "Anahtar Teslim Enerji Altyapı Projeleri Kıdemli Mühendisi (EPC)",
-  "company": "TEK Transformatör",
-  "location": "Ankara, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/anahtar-teslim-enerji-altyap%C4%B1-projeleri-k%C4%B1demli-m%C3%BChendisi-epc-at-tek-transformat%C3%B6r-4502866352",
+  "company": "TORRECID TURKIYE",
+  "location": "Bozüyük",
+  "url": "https://tr.linkedin.com/jobs/view/teknik-destek-m%C3%BChendisi-at-torrec%C4%B1d-turk%C4%B1ye-4503163946",
   "reason": "Makine mühendisliği alanıyla bağlantı bulunamadı (tam metinden)"
  },
  {
-  "title": "Ar-Ge Projeleri ve Devlet Teşvikleri Uzmanı",
-  "company": "Milvus Robotics",
-  "location": "Ankara, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/ar-ge-projeleri-ve-devlet-te%C5%9Fvikleri-uzman%C4%B1-at-milvus-robotics-4502861181",
+  "title": "Ar-Ge Mühendisi",
+  "company": "FELLAS FOODS",
+  "location": "Sancaktepe",
+  "url": "https://tr.linkedin.com/jobs/view/ar-ge-m%C3%BChendisi-at-fellas-foods-4502885731",
   "reason": "Makine mühendisliği alanıyla bağlantı bulunamadı (tam metinden)"
  },
  {
-  "title": "Arıza Onarım Bakım Mühendisi",
-  "company": "Adm Elektrik",
-  "location": "Didim",
-  "url": "https://tr.linkedin.com/jobs/view/ar%C4%B1za-onar%C4%B1m-bak%C4%B1m-m%C3%BChendisi-at-adm-elektrik-4502866193",
+  "title": "Kalite Kontrol Laboratuvar Analisti (Antalya)",
+  "company": "Migros Ticaret",
+  "location": "Serik",
+  "url": "https://tr.linkedin.com/jobs/view/kalite-kontrol-laboratuvar-analisti-antalya-at-migros-ticaret-4503172143",
   "reason": "Makine mühendisliği alanıyla bağlantı bulunamadı (tam metinden)"
  },
  {
-  "title": "Güzergâh Mühendisi",
-  "company": "İnci Grup Müşavirlik Mühendislik A.Ş.",
-  "location": "Ankara, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/g%C3%BCzerg%C3%A2h-m%C3%BChendisi-at-inci-grup-m%C3%BC%C5%9Favirlik-m%C3%BChendislik-a-%C5%9F-4499971470",
-  "reason": "Makine mühendisliği alanıyla bağlantı bulunamadı (tam metinden)"
- },
- {
-  "title": "Teknik Ofis Mühendisi",
-  "company": "ESEM YAPI",
-  "location": "Akyurt",
-  "url": "https://tr.linkedin.com/jobs/view/teknik-ofis-m%C3%BChendisi-at-esem-yap%C4%B1-4474884456",
-  "reason": "Makine mühendisliği alanıyla bağlantı bulunamadı (tam metinden)"
- },
- {
-  "title": "TEST MÜHENDİSİ-GÜÇ ELEKTRONİĞİ",
-  "company": "ARDE Enerji",
-  "location": "Sincan",
-  "url": "https://tr.linkedin.com/jobs/view/test-m%C3%BChendisi-g%C3%BC%C3%A7-elektroni%C4%9Fi-at-arde-enerji-4502849768",
-  "reason": "Makine mühendisliği alanıyla bağlantı bulunamadı (tam metinden)"
- },
- {
-  "title": "R&D Center Manager",
-  "company": "MKS DevO Chemicals",
-  "location": "Bandırma",
-  "url": "https://tr.linkedin.com/jobs/view/r-d-center-manager-at-mks-devo-chemicals-4469301412",
-  "reason": "Makine mühendisliği alanıyla bağlantı bulunamadı (tam metinden)"
- },
- {
-  "title": "Test ve Devreye Alma Uzmanı",
-  "company": "Pars Power Systems",
-  "location": "İstanbul",
-  "url": "https://tr.linkedin.com/jobs/view/test-ve-devreye-alma-uzman%C4%B1-at-pars-power-systems-4351978379",
-  "reason": "Makine mühendisliği alanıyla bağlantı bulunamadı (tam metinden)"
- },
- {
-  "title": "Mobil Şebeke Test Mühendisi",
-  "company": "ICterra Bilgi ve İletişim Teknolojileri",
-  "location": "Çankaya",
-  "url": "https://tr.linkedin.com/jobs/view/mobil-%C5%9Febeke-test-m%C3%BChendisi-at-%C4%B1cterra-%C4%B1nformation-and-communication-technologies-4502849830",
-  "reason": "Makine mühendisliği alanıyla bağlantı bulunamadı (tam metinden)"
- },
- {
-  "title": "Kalite Güvence (BSV/CSV Validasyon) Uzmanı",
-  "company": "Ekol Lojistik",
-  "location": "Çayırova",
-  "url": "https://tr.linkedin.com/jobs/view/kalite-g%C3%BCvence-bsv-csv-validasyon-uzman%C4%B1-at-ekol-logistics-4502836070",
-  "reason": "Makine mühendisliği alanıyla bağlantı bulunamadı (tam metinden)"
- },
- {
-  "title": "VVS-ingenjörer sökes till Regionfastigheter",
-  "company": "Region Halland",
-  "location": "Varberg, Halland ili, İsveç",
-  "url": "https://se.linkedin.com/jobs/view/vvs-ingenj%C3%B6rer-s%C3%B6kes-till-regionfastigheter-at-region-halland-4504543305",
-  "reason": "Makine mühendisliği alanıyla bağlantı bulunamadı (tam metinden)"
- },
- {
-  "title": "AI Marketing Engineer",
-  "company": "MEDISERA HEALTH TECHNOLOGY",
-  "location": "Şişli",
-  "url": "https://tr.linkedin.com/jobs/view/a%C4%B1-marketing-engineer-at-med%C4%B1sera-health-technology-4502823517",
-  "reason": "Mühendislik dışı pozisyon"
- },
- {
-  "title": "Operations Manager",
-  "company": "Dinex Group",
-  "location": "Çerkezköy",
-  "url": "https://tr.linkedin.com/jobs/view/operations-manager-at-dinex-group-4502845816",
-  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
- },
- {
-  "title": "Planlama Uzmanı",
-  "company": "Seçkin Makine San. ve Ticaret Ltd. Sti.",
-  "location": "Sincan",
-  "url": "https://tr.linkedin.com/jobs/view/planlama-uzman%C4%B1-at-se%C3%A7kin-makine-san-ve-ticaret-ltd-sti-4487890838",
-  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
- },
- {
-  "title": "CPR- Kablo Belgelendirme Uzmanı",
-  "company": "Metcab Uygunluk Değerlendirme Limited Şirketi",
-  "location": "Ankara, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/cpr-kablo-belgelendirme-uzman%C4%B1-at-metcab-uygunluk-de%C4%9Ferlendirme-limited-%C5%9Firketi-4502828346",
-  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
- },
- {
-  "title": "Arıza Çözüm Uzmanı (Antalya)",
-  "company": "KONE",
-  "location": "Antalya",
-  "url": "https://tr.linkedin.com/jobs/view/ar%C4%B1za-%C3%A7%C3%B6z%C3%BCm-uzman%C4%B1-antalya-at-kone-4504572769",
-  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
- },
- {
-  "title": "Adana Bölge Yöneticisi",
-  "company": "Makintest Teknik Muayene Ölçüm ve Gözetim Hizmetleri",
-  "location": "Adana, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/adana-b%C3%B6lge-y%C3%B6neticisi-at-makintest-teknik-muayene-%C3%B6l%C3%A7%C3%BCm-ve-g%C3%B6zetim-hizmetleri-4502853681",
-  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
- },
- {
-  "title": "Arıza Çözüm Uzmanı (İstanbul)",
-  "company": "KONE",
-  "location": "Greater Istanbul",
-  "url": "https://tr.linkedin.com/jobs/view/ar%C4%B1za-%C3%A7%C3%B6z%C3%BCm-uzman%C4%B1-istanbul-at-kone-4504587132",
-  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
- },
- {
-  "title": "Ürün Çözümleri Müdürü",
-  "company": "ARDE Enerji",
-  "location": "Ankara, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/%C3%BCr%C3%BCn-%C3%A7%C3%B6z%C3%BCmleri-m%C3%BCd%C3%BCr%C3%BC-at-arde-enerji-4502858141",
-  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
- },
- {
-  "title": "Visual Navigation Drones",
-  "company": "DSS Aerospace",
+  "title": "Technical Services Manager",
+  "company": "Gizli",
   "location": "İstanbul, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/visual-navigation-drones-at-dss-aerospace-4502852374",
+  "url": "https://tr.linkedin.com/jobs/view/technical-services-manager-at-gizli-4503150693",
   "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
  },
  {
-  "title": "Endüstri Uzmanı",
-  "company": "My general soğutma aş",
-  "location": "Sivas, Türkiye",
-  "url": "https://www.linkedin.com/jobs/view/414156829",
+  "title": "OPEX Team Leader",
+  "company": "Confidential",
+  "location": "Bilecik, Türkiye",
+  "url": "https://tr.linkedin.com/jobs/view/opex-team-leader-at-confidential-4504579810",
   "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
  },
  {
-  "title": "Projektleder",
-  "company": "Selectors®",
-  "location": "Odder, Orta Danimarka, Danimarka",
-  "url": "https://dk.linkedin.com/jobs/view/projektleder-at-selectors%C2%AE-4494119098",
+  "title": "Advanced Analytics & Data Science Senior Specialist / Assistant Manager",
+  "company": "Odeabank",
+  "location": "İstanbul, Türkiye",
+  "url": "https://tr.linkedin.com/jobs/view/advanced-analytics-data-science-senior-specialist-assistant-manager-at-odeabank-4502889551",
   "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
  },
  {
-  "title": "Erfaren Produktutvecklare med maskinteknisk grund i Linköping och Nyköping",
-  "company": "Combitech",
-  "location": "Linköping, Östergötland ili, İsveç",
-  "url": "https://se.linkedin.com/jobs/view/erfaren-produktutvecklare-med-maskinteknisk-grund-i-link%C3%B6ping-och-nyk%C3%B6ping-at-combitech-4502945754",
+  "title": "Senior Credit Risk Analytics & Modelling Specialist",
+  "company": "ALJ Finansman A.Ş.",
+  "location": "İstanbul, Türkiye",
+  "url": "https://tr.linkedin.com/jobs/view/senior-credit-risk-analytics-modelling-specialist-at-alj-finansman-a-%C5%9F-4503112036",
   "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
  },
  {
-  "title": "Konsulter inom VVS till Hudiksvall",
-  "company": "Sweco",
-  "location": "Gävleborg ili, İsveç",
-  "url": "https://se.linkedin.com/jobs/view/konsulter-inom-vvs-till-hudiksvall-at-sweco-4502842496",
+  "title": "Operasyonel Mükemmellik Uzman/Kıdemli Uzman",
+  "company": "Koton",
+  "location": "Gebze",
+  "url": "https://tr.linkedin.com/jobs/view/operasyonel-m%C3%BCkemmellik-uzman-k%C4%B1demli-uzman-at-koton-4505155961",
   "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
  },
  {
-  "title": "Medior Constructeur Staalbouw Hoogspanningslijnen in Elsloo",
-  "company": "Dosign",
-  "location": "Elsloo, Limburg, Hollanda",
-  "url": "https://nl.linkedin.com/jobs/view/medior-constructeur-staalbouw-hoogspanningslijnen-in-elsloo-at-dosign-4504539592",
+  "title": "Business & Data Analytics Specialist / Process Lead",
+  "company": "KoçZer",
+  "location": "Üsküdar",
+  "url": "https://tr.linkedin.com/jobs/view/business-data-analytics-specialist-process-lead-at-ko%C3%A7zer-4494331094",
   "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Planlama Yöneticisi",
+  "company": "ACV Suspension Systems",
+  "location": "Selçuklu",
+  "url": "https://tr.linkedin.com/jobs/view/planlama-y%C3%B6neticisi-at-acv-suspension-systems-4504032503",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Teknik Çizim Personeli",
+  "company": "QWindoors B.V.",
+  "location": "Sarayköy",
+  "url": "https://tr.linkedin.com/jobs/view/teknik-%C3%A7izim-personeli-at-qwindoors-b-v-4502884122",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "SAP Process Expert - Plan to Fulfill (P2F)",
+  "company": "Bosch Group",
+  "location": "Manisa, Türkiye (Hybrid)",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168460479",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "SAP Process Expert - Intralogistics to Demand (I2D)",
+  "company": "Bosch Group",
+  "location": "Manisa, Türkiye (Hybrid)",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168459484",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Mechanical Project Engineer",
+  "company": "Beck & Pollitzer Polska",
+  "location": "Sosnowiec, Silezya Voyvodalığı, Polonya",
+  "url": "https://pl.linkedin.com/jobs/view/mechanical-project-engineer-at-beck-pollitzer-polska-4505166306",
+  "reason": "Yalnızca lisans öğrencisi (3-4. sınıf), lisansüstü kabul edilmiyor (tam metinden)"
  }
 ]

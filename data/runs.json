@@ -1,30 +1,6 @@
 [
  {
   "date": "2026-09-26",
-  "fetched": 44,
-  "new": 43,
-  "relevant": 19,
-  "dropped": 24,
-  "enriched": 0,
-  "scored": 0,
-  "letters": 0,
-  "by_category": {
-   "dogrudan": 1,
-   "uygun": 8,
-   "stretch": 2,
-   "belirsiz": 0,
-   "dusuk": 8
-  },
-  "sources": {
-   "smartrecruiters": 44
-  },
-  "failed_sources": [],
-  "cost_usd": 0.0,
-  "backfilled": 0,
-  "seconds": 113
- },
- {
-  "date": "2026-09-26",
   "fetched": 480,
   "new": 215,
   "relevant": 108,
@@ -3114,5 +3090,40 @@
   "rechecked": 120,
   "closed_found": 17,
   "seconds": 4232
+ },
+ {
+  "date": "2026-12-22",
+  "fetched": 385,
+  "new": 92,
+  "relevant": 62,
+  "dropped": 30,
+  "enriched": 63,
+  "scored": 0,
+  "letters": 0,
+  "by_category": {
+   "dogrudan": 4,
+   "uygun": 6,
+   "stretch": 5,
+   "belirsiz": 0,
+   "dusuk": 47
+  },
+  "sources": {
+   "linkedin": 182,
+   "greenhouse": 73,
+   "smartrecruiters": 39,
+   "workday": 12,
+   "hrpeak": 14,
+   "baykar": 38,
+   "youthall": 27
+  },
+  "failed_sources": [],
+  "cost_usd": 0.0,
+  "health": [],
+  "returned": 95,
+  "closed_unlisted": 1,
+  "backfilled": 7,
+  "rechecked": 120,
+  "closed_found": 17,
+  "seconds": 4132
  }
 ]
