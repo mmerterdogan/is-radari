@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-24",
   "items": [
     {
       "id": "3b2b2cfc03a7",
@@ -360,6 +360,42 @@
       "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon",
       "id": "bd4b7596cc79",
       "eklendi": "2026-12-17"
+    },
+    {
+      "baslik": "Siemens Expedite Design Challenge 2027",
+      "kurum": "Siemens",
+      "ulke": "Uluslararası (çevrimiçi)",
+      "tur": "Yarışma",
+      "zamanlama": "Şimdi (YL sırasında)",
+      "alan": "Sürdürülebilir tasarım, mühendislik becerileri",
+      "son_basvuru": "2027-01-28",
+      "son_basvuru_metin": "Tasarım hattı 1. tur fikir teslimi 28 Ocak 2027. Beceri hattına Mayıs sonuna kadar katılınabilir",
+      "link": "https://blogs.sw.siemens.com/academic/the-2027-expedite-design-challenge-is-live-two-tracks-one-global-community/",
+      "sartlar": "Her bölümden öğrenci. Tasarım hattı 3-8 kişilik takım, beceri hattı bireysel. Ücretsiz. Finalistlere Siemens eğitimi, 2. tura kalanlara ücretsiz Siemens yazılımı ve mentorluk",
+      "uygunluk": "Uygun",
+      "gerekce": "Siemens yazılım ekosistemiyle tanışma ve mikro sertifika fırsatı. Tasarım hattı takım gerektirir, beceri hattı tek başına yapılabilir.",
+      "kategori": "Etkinlik ve yarışma",
+      "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon",
+      "id": "5c53c9f16672",
+      "eklendi": "2026-12-24"
+    },
+    {
+      "baslik": "TEKNOFEST Mavi Vatan 2027: İnsansız Deniz Aracı (İDA) Yarışması",
+      "kurum": "TEKNOFEST / TÜBİTAK",
+      "ulke": "Türkiye",
+      "tur": "Yarışma",
+      "zamanlama": "Şimdi (YL sırasında)",
+      "alan": "İnsansız deniz aracı tasarımı, mekatronik, otonom sistemler",
+      "son_basvuru": "2027-01-10",
+      "son_basvuru_metin": "",
+      "link": "https://www.bilimsenligi.com/teknofest-mavi-vatan-yarismalari-2027.html",
+      "sartlar": "Üniversite öğrencileri (ön lisanstan doktoraya). Takım başvurusu T3 KYS üzerinden, bireysel başvuru yok. Teknik yeterlilik raporu 5 Şubat 2027, final 1-4 Temmuz 2027 İzmir. Ödül ilk üçe 250-350 bin TL. Bilgi üçüncü taraf sayfadan, resmî sayfa teknofest.org ile doğrulanmalı",
+      "uygunluk": "Uygun",
+      "gerekce": "Tekne gövdesi, yapı ve mekatronik tasarım Formula Student ve TEKNOFEST deneyimiyle örtüşür. Kısa sürede takım kurmak gerekir.",
+      "kategori": "Etkinlik ve yarışma",
+      "alan_grubu": "Robotik, mekatronik ve kontrol",
+      "id": "3d127fc926fd",
+      "eklendi": "2026-12-24"
     }
   ]
 }
