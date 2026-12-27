@@ -28,7 +28,7 @@ def table() -> dict:
 
 def platform(url: str) -> str:
     """The platform whose rules an ad link falls under; any other site is the company's own."""
-    host = (urlsplit(url or "").hostname or "").lower()
+    host = (urlsplit(url or "").hostname or "").lower().rstrip(".")
     for name, p in table().items():
         site = p.get("site")
         if site and (host == site or host.endswith("." + site)):

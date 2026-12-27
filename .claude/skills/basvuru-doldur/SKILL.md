@@ -41,6 +41,7 @@ Prompt "gözetimsiz günlük başvuru koşusu" diyorsa:
 - **E-imza** (adını yasal imza olarak yazdıran adım) kullanıcıya kalır.
 - **LinkedIn hesabıyla hiçbir sayfa açma** (kullanıcı kararı, 2026-12-27). LinkedIn ilanı için şirket sayfası `python -m radar sirketlink <id> <adres>` ile doğrulanır, doğrulanamazsa ilan kullanıcıya kalır.
 - **Şifre:** hesap açarken kullanıcı şifreyi aynı mesajda ya da prompt'ta verir ("şifre: ..."). Sadece o formda kullan. **Hiçbir dosyaya, repoya, hafızaya, log'a, açık döngülere yazma**, raporda tekrarlama. Şifre verilmediyse hesap açmayı atla ve iste. Hangi sitede hangi e-postayla hesap açıldığını (şifresiz) `cv/ozel/hesaplar.json`'a yaz.
+- Otomatik koşuda Gmail ve `python -m radar` komutu yoktur: doğrulama kodu istenirse "sende", teyit yalnız onay ekranından. Aşağıdaki Gmail adımları yalnız kullanıcıyla açık oturum içindir.
 - E-posta doğrulama kodu / bağlantısı: Gmail'den (`mcp__claude_ai_Gmail__search_threads`, `newer_than:1h from:<site>`) oku, gir. Telefon (SMS) kodu gelirse dur, kullanıcıya bırak.
 - Sadece `cv/ozel/hazir_cevaplar.yaml`, `cv/ozel/cv.yaml` ve `cv/cv.md`'deki bilgileri kullan. Boş (`""`) bırakılmış alanı (maaş, başlama tarihi, not ortalaması, TC kimlik, doğum tarihi...) uydurma: formda boş bırak, raporda "senden bekleyen" diye listele. Kullanıcı aynı oturumda cevap verirse `hazir_cevaplar.yaml`'a da yaz.
 - CV'de olmayan beceri, deneyim, rakam ekleme. Gizlilik sözleşmeli projelerde (Beko, Mercedes-Benz Türk) rakam, malzeme, parça adı yazma.

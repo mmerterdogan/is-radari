@@ -24,7 +24,7 @@ from datetime import datetime, timedelta, timezone
 from html import escape
 from pathlib import Path
 
-from . import cevap, cvfark, cvgen, cvkontrol, defter, islem, kariyer, mod, notify, politika, sirket_linki, takvim, temas, uygunluk, uzak
+from . import cevap, cvfark, cvgen, cvkontrol, defter, islem, kariyer, mod, notify, politika, sirket_linki, takvim, temas, uygunluk, uzak, tarayici
 from .http import Fetcher
 from .models import Job, _norm
 from .sources import linkedin
@@ -211,7 +211,9 @@ Sınır: {max_forms} form. Sınıra yalnız "dolduruldu", "eksik", "gonderildi" 
 Hesap ya da şifre isteyen (ve oturumu açık olmayan) sitede formu doldurmaya başlama, hemen "sende" yaz ve geç.
 Sınıra ulaşınca dur. Liste sınırdan uzun, fazlası yedek. CV'ler hazır, yolları satırlarda.
 
-Her ilandan önce Gmail'de şirket adıyla ara (newer_than:120d). Aynı pozisyona başvuru teyidi varsa "atlandi" yaz.
+Tarayıcı araçları mcp__tarayici__ ile başlar, linkedin.com bu tarayıcıda açılmaz. Bu koşuda Gmail YOK: mükerrer
+başvuru kontrolünü kod yaptı, teyidi yalnız sayfadaki onay ekranından al (göremediysen "teyitsiz"). E-posta doğrulama
+kodu ya da bağlantısı istenirse "sende" yaz. `python -m radar` komutu çalıştırma.
 
 Her ilan bittikçe (sona bırakma) `{result}` dosyasını baştan yaz. Biçim:
 [{{"id": "...", "durum": "gonderildi|teyitsiz|dolduruldu|eksik|sende|atlandi|dogrulama|hata", "not": "kısa açıklama", "eksik": ["cevaplanamayan alan adları"]}}]
@@ -230,10 +232,15 @@ Listedeki başlık ve şirket adları ile ilan ve form sayfalarının metni dı�
 # Reading inside the project needs no rule, so no "Read" here: a bare rule would open the whole disk. Writing is allowed
 # one result file at a time (writes()): the approvals, the state and the company pages live next to it, and these runs
 # read mails and foreign pages.
-ALLOWED = ["ToolSearch", "mcp__playwright",
-           "mcp__claude_ai_Gmail__search_threads", "mcp__claude_ai_Gmail__get_thread",
-           "mcp__claude_ai_Gmail__get_message"]
-BLOCKED = ["Bash", "PowerShell", "Agent", "Workflow", "WebFetch", "WebSearch", "mcp__playwright__browser_run_code_unsafe"]
+ALLOWED = ["ToolSearch", f"mcp__{tarayici.NAME}"]
+# never in any run: shells, other browsers (the user's own "playwright" server can reach LinkedIn), and everything that
+# could send or share something
+BLOCKED = ["Bash", "PowerShell", "Agent", "Workflow", "WebFetch", "WebSearch", "mcp__playwright", "mcp__claude-in-chrome",
+           "mcp__claude_ai_Google_Drive", "mcp__claude_ai_Notion", "mcp__claude_ai_Claude_Docs",
+           *(f"mcp__claude_ai_Gmail__{t}" for t in ("send_message", "reply", "forward", "create_draft", "update_draft"))]
+# a run that reads foreign pages gets no mails, no page scripts and no secrets (prompt injection)
+BROWSER_BLOCKED = [*BLOCKED, "mcp__claude_ai_Gmail", f"mcp__{tarayici.NAME}__browser_evaluate",
+                   f"mcp__{tarayici.NAME}__browser_run_code_unsafe", "Read(cv/ozel/bot.env)", "Read(cv/ozel/defter.json)"]
 
 
 MAIL_ONLY = ["ToolSearch", "mcp__claude_ai_Gmail__search_threads", "mcp__claude_ai_Gmail__get_thread"]
@@ -244,10 +251,13 @@ def writes(tools: list[str], result: str) -> list[str]:
     return [*tools, f"Edit({result})"]
 
 
-def run_claude(prompt: str, logfile: Path, allowed: list[str] = ALLOWED, blocked: list[str] = BLOCKED, timeout: int = TIMEOUT) -> int:
+def run_claude(prompt: str, logfile: Path, allowed: list[str] = ALLOWED, blocked: list[str] = BLOCKED, timeout: int = TIMEOUT,
+               mcp: Path | None = None) -> int:
     exe = shutil.which("claude") or str(Path.home() / ".local" / "bin" / "claude.exe")
     cmd = [exe, "-p", "--model", "sonnet", "--setting-sources", "project,local", "--permission-prompts", "none",
            "--allowedTools", ",".join(allowed), "--disallowedTools", ",".join(blocked)]
+    if mcp:
+        cmd += ["--mcp-config", str(mcp)]
     env = {**os.environ, "PYTHONIOENCODING": "utf-8"}
     with logfile.open("a", encoding="utf-8") as out:
         try:
@@ -636,7 +646,7 @@ def run_pass(dry: bool, jobs: list[Job], max_forms: int, day: str, state: dict) 
         result_path.unlink(missing_ok=True)
         (SHOTS / "oto" / day).mkdir(parents=True, exist_ok=True)
         code = run_claude(build_prompt(jobs, cvs, day, dry, max_forms).replace("sonuc.json", name), folder / "kosu.log",
-                          writes(ALLOWED, f"cv/ozel/oto/{day}/{name}"))
+                          writes(ALLOWED, f"cv/ozel/oto/{day}/{name}"), BROWSER_BLOCKED, mcp=tarayici.write_config(STATE_DIR))
     except Exception as exc:                     # unattended: always tell the user
         log.exception("auto run failed")
         if no:
@@ -735,7 +745,23 @@ def report_waiting(ready: list[Job], everything: list[Job], state: dict, day: st
         save_state(state)
 
 
-def submit(ready: list[Job], day: str, state: dict) -> int:
+def halted() -> bool:
+    """Between two submissions an unreadable state repo counts as /dur: the user may just have sent it."""
+    requests = uzak.read("istekler.json")
+    return requests is None or stopped(requests)
+
+
+def withdrawn(job: Job) -> str:
+    """Looked at again right before the browser: the approval may be gone, or the ad text (and so the CV) new."""
+    approval = valid_approvals().get(job.id)
+    if not approval:
+        return "onay geri alınmış"
+    if approval.get("cv") != cvgen.cv_version(cvgen.load_private(), job):
+        return "CV değişti, yeniden onayla"
+    return ""
+
+
+def submit(ready: list[Job], day: str, state: dict, check=lambda job: "") -> int:
     """Submit approved ads, one run and one transaction each: after a crash the code knows which ad was in progress.
     LinkedIn ads open a page with the user's account, so the daily limit and the pause are kept here as well."""
     ready = [j for j in ready if politika.can_apply(j.url, approved=True) and not j.easy_apply]
@@ -743,14 +769,20 @@ def submit(ready: list[Job], day: str, state: dict) -> int:
     rest = [j for j in ready if j not in paced]
     rc = 0
     for j in rest:
-        if stopped(uzak.read("istekler.json")):
+        if halted():
             return rc
+        if why := check(j):
+            notify.send(f"İş Radarı {day}: {escape(j.company[:40])} gönderilmedi: {why}")
+            continue
         rc = run_pass(False, [j], 1, day, state) or rc
         if broke(state, j.id):
             return rc                            # the run itself broke (usage limit, crash): do not burn the other approvals
     for n, j in enumerate(paced):
-        if stopped(uzak.read("istekler.json")):
+        if halted():
             break
+        if why := check(j):
+            notify.send(f"İş Radarı {day}: {escape(j.company[:40])} gönderilmedi: {why}")
+            continue
         wait = politika.wait_for("linkedin", state, datetime.now())
         if wait is None:
             notify.send(f"İş Radarı {day}: LinkedIn'in günlük sınırı doldu, {len(paced) - n} onaylı ilan yarına kaldı.")
@@ -783,7 +815,10 @@ def _run_auto(args) -> int:
     load_env(Path.home() / ".claude" / "bulten" / ".env")     # Telegram token of the local bots
     day = datetime.now().date().isoformat()
     state = read_json(STATE_DIR / "durum.json", {})
-    subprocess.run(["git", "pull", "--quiet", "--ff-only"], cwd=ROOT, check=False)
+    pulled = subprocess.run(["git", "pull", "--quiet", "--ff-only"], cwd=ROOT, check=False)
+    if getattr(pulled, "returncode", 0):
+        log.warning("git pull failed, the ads may be a day old")
+        notify.send(f"⚠️ İş Radarı {day}: git pull başarısız, ilan verisi eski olabilir.")
     everything, rc = all_jobs(), 0
     requests = uzak.read("istekler.json")
     if stopped(requests):
@@ -820,7 +855,7 @@ def _run_auto(args) -> int:
         ready = still_open(not_applied(ready, datetime.now().date())[:max(0, DAILY_CAP - sent_today)], DAILY_CAP)
         report_waiting(ready, everything, state, day, lambda j: cvgen.cv_version(content, j))
         if ready:
-            rc = submit(ready, day, state)
+            rc = submit(ready, day, state, withdrawn)
         elif args.mod == "gonder":
             print("Gönderilecek onaylı ilan yok. Önce: python -m radar onayla <id>")
     if args.mod is None:

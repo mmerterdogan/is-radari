@@ -42,7 +42,7 @@ def world(monkeypatch, tmp_path):
 
 
 def answer(world, durum):
-    def run(prompt, log, *a):
+    def run(prompt, log, *a, **k):
         no, t = islem.unfinished(world.state())[0]          # must already be on disk
         if durum:
             (world.path / t["tarih"] / islem.result_name(no)).write_text(json.dumps([{"id": t["id"], "durum": durum}]), encoding="utf-8")
