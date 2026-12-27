@@ -772,6 +772,10 @@ def main(argv=None) -> int:
     pf = sub.add_parser("portfoy", help="one-page PDF with the projects that fit one ad best")
     pf.add_argument("ilan", help="ad id or a word from the title/company")
     pf.add_argument("--liste", action="store_true", help="only show the choice")
+    bc = sub.add_parser("beceri", help="missing skills by demand in the open ads, and a study plan")
+    bc.add_argument("--saat", type=int, default=40, help="hours to plan")
+    mu = sub.add_parser("mulakat", help="preparation sheet for a company that invited you")
+    mu.add_argument("sirket", help="company name as in the ledger")
     k = sub.add_parser("cvkontrol", help="can the generated CVs be read, and do they claim only what cv.yaml says?")
     k.add_argument("klasor", nargs="?", help="folder (default: the base CVs)")
     q = sub.add_parser("kuyruk", help="today's application queue (changes nothing)")
@@ -815,6 +819,12 @@ def main(argv=None) -> int:
         return cvkontrol.run_cli(args)
     if args.cmd == "uygunluk":
         return show_fit(args.ilan)
+    if args.cmd == "beceri":
+        from . import beceri
+        return beceri.run_cli(args)
+    if args.cmd == "mulakat":
+        from . import mulakat
+        return mulakat.run_cli(args, Store(ROOT / "data").jobs)
     if args.cmd == "portfoy":
         from . import portfoy
         return portfoy.run_cli(args, Store(ROOT / "data").jobs)

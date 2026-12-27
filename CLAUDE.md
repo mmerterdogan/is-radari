@@ -31,6 +31,8 @@ GitHub Actions `daily.yml` her gün 05:00 UTC (08:00 TR): testler → `python -m
 - `radar/defter.py` — gizli `cv/ozel/defter.json` olay defteri. Başvuru, ret, test, video ve insanla görüşme ayrı olaydır, otomatik onay maili yanıt sayılmaz.
 - `radar/cvkontrol.py` — CV PDF denetimi, okuyucular `requirements-local.txt`'te (Actions'ta gerekmez).
 - `radar/portfoy.py` + `cv/projeler.yaml` — ilana en yakın 2-3 projeyi tek sayfa PDF yapar, o ilanın CV klasörüne koyar. Metin herkese açık, yalnız CV ve portföydeki bilgiler. NDA'lı iki proje kapanış satırında yalnız adla geçer. Görseller yerel `portfolio/` klasöründen, PDF headless Chrome ile. Başvuruya kendiliğinden eklenmez.
+- `radar/beceri.py` — CV'de olmayan becerilerin açık ilanlardaki talebi (geçen / zorunlu / tek eksik) ve saat planı. `HOURS` tahmindir. Sonuç CV'ye beceri eklemez.
+- `radar/mulakat.py` + `cv/sorular.yaml` — görüşme ya da video mülakat daveti maile düşünce hazırlık PDF'i (`cv/ozel/mulakat/`, Telegram'a gider). Davet yokken üretilmez, canlı test çözmez. Şirket araştırması yalnız web aracıyla çalışan ayrı koşudur, dosya ve mail okuyamaz, kaynaksız bilgi atılır.
 - `radar/cvgen.py` — ilana özel tek sayfalık Word/PDF CV: dil/versiyon seçimi (`pick`, site `data.json`'a `cv` alanı olarak gider) ve maddeleri ilan anahtar kelimelerine göre sıralama. İçerik gizli `cv/ozel/cv.yaml` + `cv/ozel/sablon.docx`'ten gelir (gitignore'da); PDF Word COM ile, kullanıcının açık Word'ü kapatılmaz. Kullanıcının bilgisayarında Görev Zamanlayıcı "Is Radari - gunluk CV" her sabah `cv/ozel/gunluk_cv.ps1` → `git pull` + `cv --yeni --gun 7` çalıştırır; bu yüzden `data/` ve `site/data.json`'u yerelde değiştirilmiş bırakma (pull --ff-only bozulur).
 
 ## Komutlar
@@ -53,6 +55,8 @@ python -m radar izin [platform] [--al|--dur]  # izin tablosu, LinkedIn günlük 
 python -m radar uygunluk <ilan>            # A-E/U sınıfı, engel, şart tablosu, CV, işe alımcı
 python -m radar cvkontrol [klasor]         # PDF'leri 5 okuyucuyla aç, eksik alan ve dayanaksız iddia ara
 python -m radar cv <ilan> | --yeni | --temel   # ilana özel CV (çıktı: cv/ozel/cv.yaml > cikti_klasoru)
+python -m radar beceri [--saat 40]         # hangi eksik beceri en çok isteniyor, saat planı
+python -m radar mulakat <şirket>           # davet eden şirket için hazırlık PDF'i
 python -m radar portfoy <ilan> [--liste]   # ilana uyan projelerle tek sayfa PDF
 npm run dev                               # siteyi localhost:8788'de aç
 ```

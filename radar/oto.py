@@ -227,17 +227,17 @@ MAIL_ONLY = ["Read", "ToolSearch", "Edit(cv/ozel/oto/**)", "mcp__claude_ai_Gmail
              "mcp__claude_ai_Gmail__get_thread"]
 
 
-def run_claude(prompt: str, logfile: Path, allowed: list[str] = ALLOWED) -> int:
+def run_claude(prompt: str, logfile: Path, allowed: list[str] = ALLOWED, blocked: list[str] = BLOCKED, timeout: int = TIMEOUT) -> int:
     exe = shutil.which("claude") or str(Path.home() / ".local" / "bin" / "claude.exe")
     cmd = [exe, "-p", "--model", "sonnet", "--setting-sources", "project,local", "--permission-prompts", "none",
-           "--allowedTools", ",".join(allowed), "--disallowedTools", ",".join(BLOCKED)]
+           "--allowedTools", ",".join(allowed), "--disallowedTools", ",".join(blocked)]
     env = {**os.environ, "PYTHONIOENCODING": "utf-8"}
     with logfile.open("a", encoding="utf-8") as out:
         try:
             return subprocess.run(cmd, input=prompt, text=True, encoding="utf-8", cwd=ROOT, env=env,
-                                  stdout=out, stderr=subprocess.STDOUT, timeout=TIMEOUT).returncode
+                                  stdout=out, stderr=subprocess.STDOUT, timeout=timeout).returncode
         except subprocess.TimeoutExpired:
-            out.write(f"\nZaman aşımı ({TIMEOUT} sn)\n")
+            out.write(f"\nZaman aşımı ({timeout} sn)\n")
             return 124
 
 
@@ -548,6 +548,8 @@ def read_mail(day: str) -> int:
     if n:
         defter.save(events)
         announce(events[before:], events)
+        from . import mulakat
+        mulakat.after_mail(events[before:], events, {j.id: j for j in all_jobs()}, day)
     return n
 
 

@@ -1,6 +1,6 @@
 # Project sheets for `python -m radar portfoy <ilan>` (radar/portfoy.py). Public: only what the CV and the portfolio site
 # already say. Projects under a non-disclosure agreement appear by name in the closing line, nothing else.
-# The pressure vessel has no peak stress here on purpose: the peak sits at a sharp corner and depends on the mesh.
+# No stress or safety factor values for the pressure vessel here: the CV has none either. The portfolio site shows them.
 basliklar:
   tr: {alt: "Seçilmiş projeler", sorun: "Problem", rol: "Benim payım", yontem: "Yöntem", karar: "Karar ve doğrulama", sonuc: "Sonuç",
        nda: "Ayrıca Beko (bitirme projesi) ve Mercedes-Benz Türk (tasarım projesi) ile çalıştım. İkisi de gizlilik sözleşmeli, ayrıntı paylaşamıyorum.",

@@ -1,0 +1,100 @@
+# Interview questions for radar/mulakat.py. One set per skill of radar/match.py > SKILLS that the CV backs up.
+# "ana" lists what a good answer covers, not a text to recite. General engineering knowledge, nothing about companies.
+genel:
+  - tr: "Kendinden ve en çok gurur duyduğun projeden bahset."
+    en: "Tell me about yourself and the project you are most proud of."
+    ana: "Tek proje seç. Problem, senin payın, verdiğin bir karar, ölçülen sonuç. İki dakikayı geçme."
+  - tr: "Bir projede yaptığın bir hatayı ve sonrasını anlat."
+    en: "Tell me about a mistake you made in a project and what you did next."
+    ana: "Gerçek bir hata seç. Nasıl fark ettin, nasıl düzelttin, sonra neyi farklı yaptın."
+  - tr: "Ekipte anlaşamadığın bir konuyu nasıl çözdün?"
+    en: "How did you handle a disagreement in a team?"
+    ana: "Kişiyi değil konuyu anlat. Hangi veriyle karar verildi, sonuç ne oldu."
+beceriler:
+  fea:
+    - tr: "Bir FEA sonucunun doğru olduğuna nasıl karar verirsin?"
+      en: "How do you decide that an FEA result can be trusted?"
+      ana: "Tepki kuvvetleri yükle dengede mi, şekil değişimi mantıklı mı, el hesabıyla büyüklük tutuyor mu, mesh inceltince sonuç değişiyor mu, sınır koşulları gerçeği temsil ediyor mu."
+    - tr: "Mesh inceldikçe gerilme sürekli artıyorsa ne anlarsın?"
+      en: "What does it mean if the stress keeps rising as you refine the mesh?"
+      ana: "Tekillik: keskin iç köşe, noktasal yük ya da mesnet. Gerçek radyüsü modelle ya da o noktanın dışındaki gerilmeyi değerlendir. Tekil noktadaki sayıyı rapor etme."
+    - tr: "Shell, solid ve beam elemanı ne zaman seçersin?"
+      en: "When would you use shell, solid or beam elements?"
+      ana: "İnce cidarda shell, kalınlık boyunca gerilme önemliyse ya da parça hacimliyse solid, uzun ve narin elemanda beam. Solid kullanınca eğilme için kalınlıkta yeterli eleman ya da ikinci derece eleman gerekir."
+  ansys:
+    - tr: "Bonded, no separation ve frictional contact arasındaki fark nedir?"
+      en: "What is the difference between bonded, no separation and frictional contact?"
+      ana: "Bonded: ayrılma ve kayma yok. No separation: ayrılma yok, sürtünmesiz küçük kayma var. Frictional: ayrılır ve kayar, nonlinear çözüm ister. İlk ikisi lineer."
+  statik:
+    - tr: "Sünek malzemede neden von Mises kullanılır, gevrekte ne kullanırsın?"
+      en: "Why von Mises for ductile materials, and what would you use for brittle ones?"
+      ana: "Sünek akma şekil değiştirme (distorsiyon) enerjisiyle ilgilidir. Gevrekte en büyük asal gerilme ya da Mohr-Coulomb."
+    - tr: "İnce cidarlı bir silindirde çevresel ve eksenel gerilme nasıl bulunur?"
+      en: "How do you find hoop and axial stress in a thin-walled cylinder?"
+      ana: "Çevresel p·r/t, kapalı uçta eksenel p·r/(2t). Yaklaşık r/t 10'dan büyükse geçerli. Boyuna kaynak bu yüzden daha kritik."
+    - tr: "Emniyet katsayısını nasıl seçersin?"
+      en: "How do you choose a safety factor?"
+      ana: "Önce standart ya da müşteri şartı. Yoksa yükün ve malzemenin belirsizliği, hasarın sonucu, ağırlık ve maliyet. Tek bir sihirli sayı yok."
+  modal:
+    - tr: "Modal analiz sana neyi verir, neyi vermez?"
+      en: "What does a modal analysis tell you, and what does it not?"
+      ana: "Doğal frekans ve mod şeklini verir. Gerçek genlik ve gerilme vermez, onun için harmonic, transient ya da random vibration gerekir. Çalışma frekansıyla çakışma rezonans riskidir."
+  topoloji:
+    - tr: "Topoloji optimizasyonu sonucunu nasıl üretilebilir parçaya çevirirsin?"
+      en: "How do you turn a topology optimisation result into a part you can make?"
+      ana: "Üretim kısıtını baştan ver (kalıp yönü, en küçük et kalınlığı), sonucu CAD'de yeniden modelle, yeni geometriyi yeniden analiz et."
+  solidworks:
+    - tr: "Sonradan kolay değişecek bir modeli nasıl kurarsın?"
+      en: "How do you build a model that is easy to change later?"
+      ana: "Tasarım niyetini ölçülere yaz, sketch'leri sade ve tam tanımlı tut, referansı yüzey ve kenar yerine düzlemlere ver, equation ve configuration kullan, fillet'i sona bırak."
+  tolerans:
+    - tr: "Konum toleransı (position) klasik ± ölçülendirmeden neden iyi olabilir?"
+      en: "Why can a position tolerance be better than plus/minus dimensions?"
+      ana: "Dairesel tolerans bölgesi verir, kare bölgeye göre yaklaşık %57 daha geniş alan sağlar. Datum'a bağlıdır, MMC ile ek tolerans kazandırır."
+    - tr: "H7/g6 ile H7/p6 arasındaki fark nedir?"
+      en: "What is the difference between H7/g6 and H7/p6?"
+      ana: "H7/g6 boşluklu, kayar geçme. H7/p6 sıkı geçme. İkisi de delik esaslı sistem."
+  teknik_resim:
+    - tr: "İmalata göndereceğin resimde neler mutlaka olmalı?"
+      en: "What must be on a drawing before it goes to manufacturing?"
+      ana: "Yeterli görünüş ve kesit, ölçü ve tolerans, datum, malzeme, yüzey pürüzlülüğü, kaplama ya da ısıl işlem, genel tolerans standardı, revizyon."
+  dfm:
+    - tr: "Bir parçanın maliyetini tasarımda nasıl düşürürsün?"
+      en: "How do you reduce the cost of a part during design?"
+      ana: "Parça sayısını azalt, standart eleman kullan, gereksiz dar toleransı aç, takım değişimini ve bağlama sayısını azalt, üretim yöntemini adede göre seç."
+  cnc:
+    - tr: "Frezelenecek bir cepte iç köşeye neden radyüs verirsin?"
+      en: "Why do you add a radius to the inside corners of a milled pocket?"
+      ana: "Takım yuvarlaktır, keskin iç köşe çıkmaz. Radyüs takım yarıçapından biraz büyük olursa takım köşede durmadan döner. Derin ve dar cep takım sehimini artırır."
+  eklemeli:
+    - tr: "FDM parçada baskı yönü neden önemlidir?"
+      en: "Why does build orientation matter in an FDM part?"
+      ana: "Katmanlar arası dayanım düşüktür, ana çekme yükü katman düzleminde kalmalı. Yön ayrıca destek, yüzey ve süreyi belirler."
+  enjeksiyon:
+    - tr: "Plastik enjeksiyon parçada et kalınlığı neden eşit tutulur?"
+      en: "Why do you keep the wall thickness uniform in an injection moulded part?"
+      ana: "Farklı soğuma çöküntü ve çarpılma yapar. Dayanım için kalınlık yerine feder kullan, çıkma açısı ver."
+  uretim:
+    - tr: "Az adet ve çok adet için aynı parçayı nasıl üretirdin?"
+      en: "How would you make the same part in low and in high volume?"
+      ana: "Az adette talaşlı imalat ya da baskı, çok adette kalıp ya da döküm. Karar, kalıp maliyetinin adede bölünmesiyle verilir."
+  prototip:
+    - tr: "Prototipte neyi test edeceğine nasıl karar verirsin?"
+      en: "How do you decide what to test on a prototype?"
+      ana: "En riskli varsayımdan başla. Ölçülecek değeri ve kabul sınırını testten önce yaz, sonucu analizle karşılaştır."
+  rca:
+    - tr: "Sahadan gelen kırık bir parçayı nasıl incelersin?"
+      en: "How would you investigate a broken part from the field?"
+      ana: "Önce geçici önlem. Kırık yüzeyi (yorulma izleri mi, ani kırılma mı), malzeme, ölçü, yük geçmişi. 5 neden ya da balık kılçığı, nedeni deneyle doğrula, kalıcı önlem ve takip."
+  hidrolik:
+    - tr: "100 bar basınçta 50 mm çaplı piston kaç kN iter?"
+      en: "What force does a 50 mm piston give at 100 bar?"
+      ana: "F = p·A. A yaklaşık 1963 mm², 100 bar 10 MPa. Yaklaşık 19,6 kN. Geri dönüşte mil alanı düşer, kuvvet azalır."
+  lean:
+    - tr: "5S'i bir atölyede nasıl başlatırsın?"
+      en: "How would you start 5S in a workshop?"
+      ana: "Tek bir pilot alan, ayıkla, düzenle, temizle, standartlaştır, sürdür. Önce ve sonra ölçülebilir bir değer seç (arama süresi gibi)."
+  matlab:
+    - tr: "MATLAB'i hangi işte kullandın, sonucu nasıl kontrol ettin?"
+      en: "What did you use MATLAB for, and how did you check the result?"
+      ana: "Yalnız gerçekten yaptığın işi anlat. Kontrol için bilinen bir çözüm ya da el hesabı örneği ver."
