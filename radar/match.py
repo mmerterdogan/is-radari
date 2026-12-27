@@ -819,6 +819,8 @@ def analyze(job: Job, profile: Profile | None = None) -> Job:
 
     title_core = prim in ("cae", "eklemeli", "tasarim")
     exp_ok = exp["fit"] in ("iyi", "belirtilmemis")
+    # user decision (2026-12-27): an ad asking for 1 or 2 years counts as "uygun", never as "dogrudan"
+    few_years = exp["fit"] == "yakin" and exp["min"] in (1, 2)
     edu_ok = edu["level"] not in ("yl_zorunlu", "doktora_zorunlu")
     reasons: list[str] = []
 
@@ -829,7 +831,7 @@ def analyze(job: Job, profile: Profile | None = None) -> Job:
         cat = "dusuk"
     elif exp_ok and edu_ok and score >= 68 and ((fam_w >= 22 and (core or title_core)) or (fam_w >= 20 and len(core) >= 2)):
         cat = "dogrudan"
-    elif exp_ok and edu_ok and fam_w >= 12:
+    elif (exp_ok or few_years) and edu_ok and fam_w >= 12:
         cat = "uygun"
     elif (exp["fit"] == "yakin" and (fam_w >= 20 or len(core) >= 2)) or \
          (exp["fit"] == "zor" and (len(core) >= 2 or (fam_w >= 22 and core))) or \
@@ -842,7 +844,8 @@ def analyze(job: Job, profile: Profile | None = None) -> Job:
     exp_reason = {
         "iyi": f"Deneyim: {exp['label']} - yeni mezun olarak uygun",
         "belirtilmemis": "Deneyim şartı belirtilmemiş",
-        "yakin": f"{exp['label']} deneyim isteniyor - staj ve projelerinle stretch",
+        "yakin": f"{exp['label']} deneyim isteniyor - " + ("1-2 yıl isteyen ilanı uygun sayıyoruz" if few_years and cat == "uygun"
+                                                          else "staj ve projelerinle stretch"),
         "zor": "Deneyimli aday isteniyor" if exp["min"] is None else f"{exp['label']} deneyim isteniyor",
         "uzak": f"{exp['label']} - kıdemli / uzun deneyim isteyen pozisyon",
     }[exp["fit"]]

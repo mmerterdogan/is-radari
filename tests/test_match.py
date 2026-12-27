@@ -126,9 +126,14 @@ def test_linkedin_mid_senior_label_is_not_treated_as_senior():
     assert e["fit"] == "yakin"
 
 
-def test_one_to_three_years_with_strong_overlap_is_stretch():
-    j = match.analyze(J("FEA Engineer", "1-3 years of experience. Bachelor's degree in Mechanical Engineering." + FEA_BODY))
+def test_three_years_with_strong_overlap_is_stretch():
+    j = match.analyze(J("FEA Engineer", "3-5 years of experience. Bachelor's degree in Mechanical Engineering." + FEA_BODY))
     assert j.category == "stretch"
+
+
+def test_one_to_three_years_is_suitable_but_never_direct():
+    j = match.analyze(J("FEA Engineer", "1-3 years of experience. Bachelor's degree in Mechanical Engineering." + FEA_BODY))
+    assert j.category == "uygun"
 
 
 def test_senior_roles_are_low_not_hidden():
@@ -500,3 +505,13 @@ def test_civil_structural_is_not_mechanical(title, keep):
     job = Job(source="x", native_id="1", title=title, company="c", location="İstanbul", url="",
               description="Structural analysis with FEA. A degree in civil engineering or a related field. " * 5)
     assert match.relevance(job)[0] is keep
+
+
+@pytest.mark.parametrize("years, category", [("1+", "uygun"), ("2+", "uygun"), ("3+", "stretch")])
+def test_one_or_two_years_counts_as_suitable(years, category):
+    from radar import match
+    from radar.models import Job
+
+    job = Job(source="x", native_id="1", title="Mechanical Design Engineer", company="c", location="İstanbul, Türkiye", url="",
+              description=f"Mechanical engineering degree. SolidWorks and ANSYS finite element analysis. {years} years of experience. " * 4)
+    assert match.analyze(job).category == category

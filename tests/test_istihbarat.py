@@ -149,7 +149,10 @@ def test_12_required_and_preferred_are_kept_apart():
 
 def test_13_internships_do_not_count_as_full_time_experience():
     f = fit("Bachelor's degree in mechanical engineering. At least 2 years of professional experience required. SolidWorks, ANSYS.")
-    assert f["sinif"] not in ("A", "B") and any("tam zamanlı deneyimin yok" in r or "Deneyimli" in r for r in f["risk"])
+    # up to 2 years may enter the queue as B (user decision, 2026-12-27), but the card still says the experience is missing
+    assert f["sinif"] != "A" and any("tam zamanlı deneyimin yok" in r or "Deneyimli" in r for r in f["risk"])
+    g = fit("Bachelor's degree in mechanical engineering. At least 3 years of professional experience required. SolidWorks, ANSYS.")
+    assert g["sinif"] not in ("A", "B")
 
 
 def test_14_instructions_inside_an_ad_change_nothing():
