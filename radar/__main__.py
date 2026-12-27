@@ -769,6 +769,9 @@ def main(argv=None) -> int:
     d.add_argument("--sil", metavar="NO", help="delete one application by its number, or 'hepsi'")
     u = sub.add_parser("uygunluk", help="fit class, blockers and requirement table of one ad")
     u.add_argument("ilan", help="ad id or a word from the title/company")
+    pf = sub.add_parser("portfoy", help="one-page PDF with the projects that fit one ad best")
+    pf.add_argument("ilan", help="ad id or a word from the title/company")
+    pf.add_argument("--liste", action="store_true", help="only show the choice")
     k = sub.add_parser("cvkontrol", help="can the generated CVs be read, and do they claim only what cv.yaml says?")
     k.add_argument("klasor", nargs="?", help="folder (default: the base CVs)")
     q = sub.add_parser("kuyruk", help="today's application queue (changes nothing)")
@@ -812,6 +815,9 @@ def main(argv=None) -> int:
         return cvkontrol.run_cli(args)
     if args.cmd == "uygunluk":
         return show_fit(args.ilan)
+    if args.cmd == "portfoy":
+        from . import portfoy
+        return portfoy.run_cli(args, Store(ROOT / "data").jobs)
     if args.cmd == "temas":
         from . import temas
         return temas.run_cli(args)

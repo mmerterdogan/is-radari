@@ -30,6 +30,7 @@ GitHub Actions `daily.yml` her gün 05:00 UTC (08:00 TR): testler → `python -m
 - `radar/temas.py` — yalnız LinkedIn **bağlantı isteği** önerisi (`site/isealimci.json` + gizli `cv/ozel/temas.json`). Haftada 5, şirket başına 14 gün ara, isteği kullanıcı notsuz atar. **Mesaj, mail, taslak, hatırlatma ve referans isteme önerisi asla yok (kullanıcı kararı, 2026-12-27).** Zaten tanıdığı ya da bağlı olduğu kişiler önerilmez. Bağlantı dosyasındaki kişiler ve e-postalar public repoya girmez.
 - `radar/defter.py` — gizli `cv/ozel/defter.json` olay defteri. Başvuru, ret, test, video ve insanla görüşme ayrı olaydır, otomatik onay maili yanıt sayılmaz.
 - `radar/cvkontrol.py` — CV PDF denetimi, okuyucular `requirements-local.txt`'te (Actions'ta gerekmez).
+- `radar/portfoy.py` + `cv/projeler.yaml` — ilana en yakın 2-3 projeyi tek sayfa PDF yapar, o ilanın CV klasörüne koyar. Metin herkese açık, yalnız CV ve portföydeki bilgiler. NDA'lı iki proje kapanış satırında yalnız adla geçer. Görseller yerel `portfolio/` klasöründen, PDF headless Chrome ile. Başvuruya kendiliğinden eklenmez.
 - `radar/cvgen.py` — ilana özel tek sayfalık Word/PDF CV: dil/versiyon seçimi (`pick`, site `data.json`'a `cv` alanı olarak gider) ve maddeleri ilan anahtar kelimelerine göre sıralama. İçerik gizli `cv/ozel/cv.yaml` + `cv/ozel/sablon.docx`'ten gelir (gitignore'da); PDF Word COM ile, kullanıcının açık Word'ü kapatılmaz. Kullanıcının bilgisayarında Görev Zamanlayıcı "Is Radari - gunluk CV" her sabah `cv/ozel/gunluk_cv.ps1` → `git pull` + `cv --yeni --gun 7` çalıştırır; bu yüzden `data/` ve `site/data.json`'u yerelde değiştirilmiş bırakma (pull --ff-only bozulur).
 
 ## Komutlar
@@ -52,6 +53,7 @@ python -m radar izin [platform] [--al|--dur]  # izin tablosu, LinkedIn günlük 
 python -m radar uygunluk <ilan>            # A-E/U sınıfı, engel, şart tablosu, CV, işe alımcı
 python -m radar cvkontrol [klasor]         # PDF'leri 5 okuyucuyla aç, eksik alan ve dayanaksız iddia ara
 python -m radar cv <ilan> | --yeni | --temel   # ilana özel CV (çıktı: cv/ozel/cv.yaml > cikti_klasoru)
+python -m radar portfoy <ilan> [--liste]   # ilana uyan projelerle tek sayfa PDF
 npm run dev                               # siteyi localhost:8788'de aç
 ```
 

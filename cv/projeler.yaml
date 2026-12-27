@@ -1,0 +1,91 @@
+# Project sheets for `python -m radar portfoy <ilan>` (radar/portfoy.py). Public: only what the CV and the portfolio site
+# already say. Projects under a non-disclosure agreement appear by name in the closing line, nothing else.
+# The pressure vessel has no peak stress here on purpose: the peak sits at a sharp corner and depends on the mesh.
+basliklar:
+  tr: {alt: "Seçilmiş projeler", sorun: "Problem", rol: "Benim payım", yontem: "Yöntem", karar: "Karar ve doğrulama", sonuc: "Sonuç",
+       nda: "Ayrıca Beko (bitirme projesi) ve Mercedes-Benz Türk (tasarım projesi) ile çalıştım. İkisi de gizlilik sözleşmeli, ayrıntı paylaşamıyorum.",
+       site: "Görseller ve ayrıntılar"}
+  en: {alt: "Selected projects", sorun: "Problem", rol: "My part", yontem: "Method", karar: "Decisions and checks", sonuc: "Result",
+       nda: "I also worked on a capstone project with Beko and a design project with Mercedes-Benz Türk. Both are under NDA, so I cannot share details.",
+       site: "Figures and details"}
+projeler:
+  - id: iha
+    etiket: [solidworks, cad, tasarim, ansys, fea, statik, eklemeli, prototip, urun, arge, test, teknik_resim]
+    gorsel: uav/built-gear.jpg
+    link: "#uav"
+    tr:
+      baslik: "TEKNOFEST İHA iniş takımı"
+      tarih: "2024 - 2025, takım projesi"
+      sorun: "7 kg'lık quadkopter sert inişlere dayanan, kameranın görüşünü kapatmayan hafif bir iniş takımı istiyordu."
+      rol: "İniş takımının tamamı: parametrik model, analiz, teknik resim ve baskı parçalar."
+      yontem: "SolidWorks'te parametrik model, ANSYS'te iniş yüküyle statik FEA, FDM ile PLA, ABS ve ASA parçalar."
+      karar: "Kollara bağlı ayak yerine kızak seçtim, yük daha geniş alana yayıldı. Takım üretildi ve uçuşta denendi."
+      sonuc: "Ağırlık şartname hedefinin %10 altında kaldı."
+    en:
+      baslik: "TEKNOFEST UAV landing gear"
+      tarih: "2024 - 2025, team project"
+      sorun: "A 7 kg quadcopter needed a light landing gear that survives hard landings and stays out of the camera's view."
+      rol: "The whole landing gear: parametric model, analysis, drawings and printed parts."
+      yontem: "Parametric SolidWorks model, static FEA with landing loads in ANSYS, FDM parts in PLA, ABS and ASA."
+      karar: "I chose skids over arm-mounted legs to spread the load over a larger area. The gear was built and flight tested."
+      sonuc: "Weight came in 10% below the specification target."
+  - id: fs
+    etiket: [solidworks, cad, tasarim, ansys, fea, statik, otomotiv, uretim, urun]
+    gorsel: fs/powertrain.jpg
+    link: "#more"
+    tr:
+      baslik: "Formula Student zincir koruması"
+      tarih: "2022 - 2026, güç aktarma ekibi"
+      sorun: "Yarış aracının güç aktarmasında zincirin çevresini kapatan, dayanıklı ve hafif bir koruma gerekiyordu."
+      rol: "Zincir korumasının ve braketin tasarımı. 2025-2026'da takımın başkan yardımcılığı."
+      yontem: "SolidWorks'te tasarım, ANSYS'te statik analiz."
+      karar: "Dayanımı analizle doğruladım, sonra braketin tasarımını hafifletmek için yeniden ele aldım."
+      sonuc: "Braket revizyonu %15 ağırlık azalttı."
+    en:
+      baslik: "Formula Student chain guard"
+      tarih: "2022 - 2026, powertrain team"
+      sorun: "The powertrain of the race car needed a guard around the chain that is strong and light."
+      rol: "Design of the chain guard and its bracket. Vice president of the team in 2025-2026."
+      yontem: "Design in SolidWorks, static analysis in ANSYS."
+      karar: "I verified the strength by analysis, then went back to the bracket to take weight out."
+      sonuc: "The bracket revision cut the weight by 15%."
+  - id: kap
+    etiket: [ansys, fea, statik, cae, arge, doktora, basincli]
+    gorsel: pressure-vessel/mesh.jpg
+    link: "#pressure-vessel"
+    tr:
+      baslik: "Basınçlı kap gerilme analizi"
+      tarih: "2025 - 2026, bireysel"
+      sorun: "Cıvatalı kapaklı bir basınçlı kapta el hesabının nerede yettiğini, nerede yetmediğini görmek."
+      rol: "El hesabı, sonlu elemanlar modeli ve sonuçların yorumu."
+      yontem: "İnce cidarlı kabuk teorisi ve ANSYS Mechanical'da kap ile cıvatalı kapağın modeli."
+      karar: "Gövdenin membran gerilmelerini teoriyle karşılaştırdım. Süreksizliklerdeki yerel gerilmeleri ayrı değerlendirdim."
+      sonuc: "Çalışma depolanmış enerji ve patlama güvenlik mesafesiyle genişledi, danışmanımla makale olarak hazırlanıyor."
+    en:
+      baslik: "Pressure vessel stress analysis"
+      tarih: "2025 - 2026, individual"
+      sorun: "Finding out where a hand calculation is enough for a vessel with a bolted head, and where it is not."
+      rol: "Hand calculation, finite element model and interpretation of the results."
+      yontem: "Thin-shell theory, and an ANSYS Mechanical model of the vessel and its bolted head."
+      karar: "I compared the membrane stresses of the shell with theory and treated local stresses at discontinuities separately."
+      sonuc: "Extended to stored energy and blast safety distance, now in preparation as an article with my advisor."
+  - id: ml
+    etiket: [kalite, uretim, veri, istatistik]
+    gorsel: ml/confusion-matrix.png
+    link: "#ml"
+    tr:
+      baslik: "Çelik levha hatası tahmini"
+      tarih: "2025, bireysel"
+      sorun: "Muayene ölçümlerinden çelik levhadaki hatanın türünü tahmin etmek."
+      rol: "Verinin hazırlanmasından modellerin karşılaştırılmasına kadar tamamı."
+      yontem: "R ile UCI Steel Plates Faults verisinde 7 sınıflandırma modeli, %80/%20 eğitim ve test ayrımı."
+      karar: "En iyi üç modeli (XGBoost, Random Forest, SVM) çoğunluk oylamasıyla birleştirdim."
+      sonuc: "Hata türü %91,3 doğrulukla tahmin edildi."
+    en:
+      baslik: "Steel plate defect prediction"
+      tarih: "2025, individual"
+      sorun: "Predicting the type of a steel plate defect from inspection measurements."
+      rol: "All of it, from preparing the data to comparing the models."
+      yontem: "Seven classifiers in R on the UCI Steel Plates Faults data, 80/20 train and test split."
+      karar: "I combined the best three (XGBoost, random forest, SVM) by majority vote."
+      sonuc: "The defect type is predicted with 91.3% accuracy."
