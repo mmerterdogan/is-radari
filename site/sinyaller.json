@@ -1,4 +1,53 @@
 {
   "updated": "2026-12-27",
-  "sinyaller": []
+  "sinyaller": [
+    {
+      "id": "volta-motor-magnezyum-duzce",
+      "sirket": "Volta Motor",
+      "match": "volta motor",
+      "yer": "Düzce, Türkiye",
+      "tur": "yeni tesis",
+      "ozet": "Gümüşova OSB'de 737 milyon liralık magnezyum döküm tesisi açıldı. Yarı katı magnezyum döküm ile e-bisiklet şasisi üretilecek, 150 kişiye doğrudan istihdam sağlanacak.",
+      "tarih": "2026-12-25",
+      "kaynak": "AA (Foreks)",
+      "link": "https://www.foreks.com/haber/detay/6b2e97d05623134edb2e22e7/AA/tr/sanayi-ve-teknoloji-bakani-kacir-duzce-de-fabrika-acilisinda-konustu-25-12-26/",
+      "roller": [
+        "Üretim mühendisi",
+        "Proses mühendisi",
+        "Ürün geliştirme mühendisi"
+      ],
+      "neden": "Döküm, kalıp ve şasi tasarımı üretim mühendisliği ve mekanik tasarım alanıyla örtüşüyor.",
+      "guven": "orta",
+      "gruplar": [
+        "Büyüyen küçük şirket",
+        "Teknik gelişim"
+      ],
+      "kariyer": "",
+      "eklendi": "2026-12-27"
+    },
+    {
+      "id": "facc-st-martin-tesis",
+      "sirket": "FACC",
+      "match": "\\bfacc\\b",
+      "yer": "St. Martin im Innkreis, Avusturya",
+      "tur": "yeni tesis",
+      "ozet": "120 milyon euroluk yeni tesisin temeli atıldı. Asansör ve dümen gibi büyük uçak yapı parçaları üretilecek, kapasite ikiye katlanacak, tesiste Ar-Ge birimi de olacak.",
+      "tarih": "2026-12-16",
+      "kaynak": "Airframer",
+      "link": "https://www.airframer.com/news/story/facc-breaks-ground-on-eur-120m-austrian-plant",
+      "roller": [
+        "Üretim mühendisi",
+        "Ar-Ge mühendisi",
+        "Yapısal tasarım mühendisi"
+      ],
+      "neden": "Kompozit uçak yapıları, otomasyonlu üretim ve Ar-Ge birimi mekanik tasarım ve üretim alanına yakın.",
+      "guven": "orta",
+      "gruplar": [
+        "Yurt dışı",
+        "Teknik gelişim"
+      ],
+      "kariyer": "",
+      "eklendi": "2026-12-27"
+    }
+  ]
 }
