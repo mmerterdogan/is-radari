@@ -117,7 +117,7 @@
       "match": "Kepler",
       "neden": "İHA ve havacılık tasarımı",
       "sehir": "",
-      "not": "Küçük şirket; doğrudan kurucuya yazmak işe alımcı aramaktan hızlı olabilir.",
+      "not": "Küçük şirket.",
       "kisiler": [
         {
           "ad": "Kemal Aydık",
@@ -237,7 +237,7 @@
       "match": "Roketsan",
       "neden": "Savunma mekanik ve yapısal tasarım",
       "sehir": "Ankara",
-      "not": "İşe alımcı bulunamadı; mühendis üzerinden ekip ve ilan sor.",
+      "not": "İşe alımcı bulunamadı.",
       "kisiler": [
         {
           "ad": "Mert Aktay",
