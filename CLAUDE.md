@@ -34,7 +34,7 @@ GitHub Actions `daily.yml` her gün 05:00 UTC (08:00 TR): testler → `python -m
 ## Komutlar
 
 ```
-python -m pytest tests -q                 # Python testleri
+python -m pytest tests -q                 # Python testleri (push öncesi temiz `git clone`da da: GitHub'da `cv/ozel` yok, kalan test günlük taramayı durdurur)
 node --test tests/js/*.test.js            # site JS testleri
 python -m radar run --no-notify --no-llm  # yerelde maliyetsiz deneme
 python -m radar rebuild                   # kural değişikliğinden sonra mevcut ilanları yeniden sınıfla

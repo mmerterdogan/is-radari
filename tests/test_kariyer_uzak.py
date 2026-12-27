@@ -112,6 +112,8 @@ def test_no_submission_when_the_pause_switch_cannot_be_read(monkeypatch, tmp_pat
     monkeypatch.setattr(oto.subprocess, "run", lambda *a, **k: None)
     monkeypatch.setattr("radar.__main__.load_env", lambda p: None)
     monkeypatch.setattr(uzak, "read", lambda name: None)
+    monkeypatch.setattr(oto.cvgen, "load_private", dict)          # the private files do not exist on GitHub
+    monkeypatch.setattr(oto.temas, "load", lambda: {"kisiler": {}})
     monkeypatch.setattr(oto, "approvals", lambda: {"linkedin:1": {"cv": "v1"}})
     monkeypatch.setattr(oto, "submit", lambda *a: sent.append("submitted"))
     monkeypatch.setattr(oto.notify, "send", lambda t: sent.append(t))
