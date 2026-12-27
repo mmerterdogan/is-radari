@@ -25,8 +25,8 @@ PATH = Path(__file__).resolve().parents[1] / "cv" / "ozel" / "defter.json"
 STAGES = {"taslak": "Taslak, gönderilmedi", "basvuru": "Başvuruldu", "goruntulendi": "Şirket görüntüledi",
           "bilgi": "Bilgi/ek adım", "supheli": "Şüpheli mail", "belge": "Ek belge istendi", "yanit": "İnsandan mesaj",
           "test": "Test", "video": "Kayıtlı video mülakat", "gorusme": "İnsanla görüşme",
-          "teklif": "Teklif", "ret": "Ret"}
-CLOSING = {"ret", "teklif"}
+          "teklif": "Teklif", "ret": "Ret", "vazgecti": "Vazgeçtin"}
+CLOSING = {"ret", "teklif", "vazgecti"}
 WINDOWS = (7, 14, 30, 60, 90)
 ALIAS = {"teitech": "tei"}      # TEI Teknoloji A.Ş. is TEI's own subsidiary
 GENERIC = {"muhendisi", "muhendis", "engineer", "engineering", "the", "and", "ve", "of", "in"}
@@ -166,7 +166,7 @@ def wilson(k: int, n: int, z: float = 1.96) -> tuple[float, float]:
 def kpi(apps: list[dict], today: date, window: int = 30) -> dict:
     """Human Interview Invitation Rate over unique applications whose follow-up window is over.
     An application that already has a final answer is mature whatever its age; an open young one is "waiting"."""
-    sent = [a for a in apps if submitted(a)]
+    sent = [a for a in apps if submitted(a) and not (reached(a, "vazgecti") and not reached(a, "gorusme"))]    # the user left, not the company
     mature = [a for a in sent if closed(a) or reached(a, "gorusme") or age(a, today) is None or age(a, today) >= window]
     hit = sum(reached(a, "gorusme") for a in mature)
     low, high = wilson(hit, len(mature))
@@ -239,6 +239,15 @@ def run_cli(args) -> int:
         save([e for e in events if not (company_key(e["sirket"]) == company_key(gone["sirket"])
                                         and (e["tarih"], e["tur"], e.get("kaynak")) in drop)])
         print(f"Silindi: {gone['sirket']} - {gone['pozisyon']}")
+        return 0
+    if args.vazgec:
+        gone = next((a for a in apps if str(a["no"]) == args.vazgec), None)
+        if not gone or closed(gone):
+            print("Bu numarada açık başvuru yok.")
+            return 1
+        add(events, [{"tarih": today.isoformat(), "tur": "vazgecti", "sirket": gone["sirket"], "pozisyon": gone["pozisyon"], "ilan": (gone["ilan"] or [""])[0]}])
+        save(events)
+        print(f"Vazgeçildi: {gone['sirket']} - {gone['pozisyon']}")
         return 0
     if args.csv:
         with open(args.csv, "w", newline="", encoding="utf-8-sig") as f:

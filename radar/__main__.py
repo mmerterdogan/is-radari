@@ -766,12 +766,15 @@ def main(argv=None) -> int:
     d = sub.add_parser("defter", help="application ledger and KPI (private file cv/ozel/defter.json)")
     d.add_argument("--liste", action="store_true", help="one line per application")
     d.add_argument("--csv", help="export to this file")
+    d.add_argument("--vazgec", metavar="NO", help="the user withdrew: close it without counting it as a rejection")
     d.add_argument("--sil", metavar="NO", help="delete one application by its number, or 'hepsi'")
     u = sub.add_parser("uygunluk", help="fit class, blockers and requirement table of one ad")
     u.add_argument("ilan", help="ad id or a word from the title/company")
     pf = sub.add_parser("portfoy", help="one-page PDF with the projects that fit one ad best")
     pf.add_argument("ilan", help="ad id or a word from the title/company")
     pf.add_argument("--liste", action="store_true", help="only show the choice")
+    rp = sub.add_parser("rapor", help="weekly report")
+    rp.add_argument("--gonder", action="store_true", help="also send it to Telegram")
     bc = sub.add_parser("beceri", help="missing skills by demand in the open ads, and a study plan")
     bc.add_argument("--saat", type=int, default=40, help="hours to plan")
     mu = sub.add_parser("mulakat", help="preparation sheet for a company that invited you")
@@ -819,6 +822,9 @@ def main(argv=None) -> int:
         return cvkontrol.run_cli(args)
     if args.cmd == "uygunluk":
         return show_fit(args.ilan)
+    if args.cmd == "rapor":
+        from . import haftalik
+        return haftalik.run_cli(args)
     if args.cmd == "beceri":
         from . import beceri
         return beceri.run_cli(args)

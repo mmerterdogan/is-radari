@@ -738,4 +738,11 @@ def _run_auto(args) -> int:
             rc = run_pass(True, queue, args.sayi, day, state) or rc
         else:
             notify.send(f"Otomatik başvuru {day}: kuyrukta uygun ilan yok.")
+    if args.mod is None:
+        from . import haftalik
+        try:
+            if haftalik.weekly(state, everything, datetime.now().date()):
+                save_state(state)
+        except Exception:                        # a report must not turn a good run into a failed one
+            log.exception("weekly report failed")
     return rc

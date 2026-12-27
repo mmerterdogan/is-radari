@@ -47,6 +47,10 @@ beceriler:
     - tr: "Sonradan kolay değişecek bir modeli nasıl kurarsın?"
       en: "How do you build a model that is easy to change later?"
       ana: "Tasarım niyetini ölçülere yaz, sketch'leri sade ve tam tanımlı tut, referansı yüzey ve kenar yerine düzlemlere ver, equation ve configuration kullan, fillet'i sona bırak."
+  autocad:
+    - tr: "AutoCAD'i hangi işte kullandın, hangi durumda SolidWorks yerine onu seçersin?"
+      en: "What did you use AutoCAD for, and when would you pick it over SolidWorks?"
+      ana: "Yalnız gerçekten yaptığın işi anlat. Yerleşim planı, şema ve eski 2D arşiv için uygundur. Parça ve montaj değişecekse 3D parametrik model daha iyi, çünkü resim modelden güncellenir."
   tolerans:
     - tr: "Konum toleransı (position) klasik ± ölçülendirmeden neden iyi olabilir?"
       en: "Why can a position tolerance be better than plus/minus dimensions?"

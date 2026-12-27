@@ -30,6 +30,7 @@ GitHub Actions `daily.yml` her gün 05:00 UTC (08:00 TR): testler → `python -m
 - `radar/temas.py` — yalnız LinkedIn **bağlantı isteği** önerisi (`site/isealimci.json` + gizli `cv/ozel/temas.json`). Haftada 5, şirket başına 14 gün ara, isteği kullanıcı notsuz atar. **Mesaj, mail, taslak, hatırlatma ve referans isteme önerisi asla yok (kullanıcı kararı, 2026-12-27).** Zaten tanıdığı ya da bağlı olduğu kişiler önerilmez. Bağlantı dosyasındaki kişiler ve e-postalar public repoya girmez.
 - `radar/defter.py` — gizli `cv/ozel/defter.json` olay defteri. Başvuru, ret, test, video ve insanla görüşme ayrı olaydır, otomatik onay maili yanıt sayılmaz.
 - `radar/cvkontrol.py` — CV PDF denetimi, okuyucular `requirements-local.txt`'te (Actions'ta gerekmez).
+- `radar/haftalik.py` — haftalık rapor, günlük koşu pazartesi (ya da sonraki ilk gün) Telegram'a yollar: başvuru ve yanıtlar, kanallar, kaynak başına yeni A/B, eskiyen kurallar. Kanal başına 30 sonuçlanmış başvuru ve ayrışan güven aralığı yoksa hüküm yazmaz.
 - `radar/portfoy.py` + `cv/projeler.yaml` — ilana en yakın 2-3 projeyi tek sayfa PDF yapar, o ilanın CV klasörüne koyar. Metin herkese açık, yalnız CV ve portföydeki bilgiler. NDA'lı iki proje kapanış satırında yalnız adla geçer. Görseller yerel `portfolio/` klasöründen, PDF headless Chrome ile. Başvuruya kendiliğinden eklenmez.
 - `radar/beceri.py` — CV'de olmayan becerilerin açık ilanlardaki talebi (geçen / zorunlu / tek eksik) ve saat planı. `HOURS` tahmindir. Sonuç CV'ye beceri eklemez.
 - `radar/mulakat.py` + `cv/sorular.yaml` — görüşme ya da video mülakat daveti maile düşünce hazırlık PDF'i (`cv/ozel/mulakat/`, Telegram'a gider). Davet yokken üretilmez, canlı test çözmez. Şirket araştırması yalnız web aracıyla çalışan ayrı koşudur, dosya ve mail okuyamaz, kaynaksız bilgi atılır.
@@ -48,6 +49,8 @@ python -m radar kuyruk                     # bugünkü başvuru kuyruğu (deği�
 python -m radar onayla <id...> [--iptal]   # gönderim onayı (onaysız hiçbir şey gönderilmez)
 python -m radar oto [--mod doldur|gonder]  # onaylıları gönder, CV + onay listesi hazırla, yeni mailleri oku
 python -m radar defter [--liste|--csv|--sil NO]  # başvuru defteri ve gerçek görüşme oranı
+python -m radar defter --vazgec NO         # kullanıcı vazgeçti: kapanır, orana ret gibi girmez
+python -m radar rapor [--gonder]           # haftalık rapor
 python -m radar cevaplar [--onayla ALAN ...]  # kritik form cevaplarının kaynağı ve tarihi
 python -m radar temas [--yazdim|--istemedi KİŞİ] [--ice-aktar DOSYA]  # bağlantı isteği önerileri
 python -m radar dur | devam                # yerel koşuları durdur (mail, CV, gönderim), Telegram: /dur /devam

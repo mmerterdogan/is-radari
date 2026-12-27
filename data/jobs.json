@@ -7538,10 +7538,10 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: Almanca",
-   "Örtüşen: SolidWorks, CAD / 3D modelleme, Eklemeli imalat / 3D baskı, Talaşlı imalat / CNC",
-   "Profilinde görünmüyor: AutoCAD, Inventor, Python"
+   "Örtüşen: SolidWorks, CAD / 3D modelleme, Eklemeli imalat / 3D baskı, AutoCAD",
+   "Profilinde görünmüyor: Inventor, Python"
   ],
-  "score": 47,
+  "score": 51,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -7567,7 +7567,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Eklemeli imalat / 3D baskı",
@@ -7597,12 +7597,12 @@
   "matches": [
    "SolidWorks",
    "CAD / 3D modelleme",
+   "AutoCAD",
    "Eklemeli imalat / 3D baskı",
    "Talaşlı imalat / CNC",
    "Prototip ve test"
   ],
   "gaps": [
-   "AutoCAD",
    "Inventor",
    "Python",
    "Almanca"
@@ -8131,13 +8131,13 @@
   "extra": {},
   "first_seen": "2026-12-27T10:40:30+00:00",
   "last_seen": "2026-12-27T10:40:30+00:00",
-  "category": "dogrudan",
+  "category": "uygun",
   "category_reasons": [
    "Örtüşen: CAD / 3D modelleme, Teknik resim, Tolerans / GD&T, Üretim süreçleri",
    "Deneyim şartı belirtilmemiş",
    "Profilinde görünmüyor: Inventor, PLM/PDM (Teamcenter, Windchill)"
   ],
-  "score": 73,
+  "score": 58,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -8189,7 +8189,7 @@
    "PLM/PDM (Teamcenter, Windchill)"
   ],
   "role_family": "tasarim",
-  "role_label": "Tasarım",
+  "role_label": "Teknik ressam",
   "sectors": [
    "Üretim",
    "Enerji"
@@ -11087,9 +11087,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: İsveççe",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD"
   ],
-  "score": 37,
+  "score": 43,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -11107,16 +11107,17 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "İsveççe",
     "have": false
    }
   ],
-  "matches": [],
+  "matches": [
+   "AutoCAD"
+  ],
   "gaps": [
-   "AutoCAD",
    "İsveççe"
   ],
   "role_family": "tasarim",
@@ -12129,10 +12130,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: İspanyolca",
-   "Örtüşen: SolidWorks, Talaşlı imalat / CNC, Prototip ve test",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: SolidWorks, AutoCAD, Talaşlı imalat / CNC, Prototip ve test"
   ],
-  "score": 48,
+  "score": 55,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -12154,7 +12154,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Talaşlı imalat / CNC",
@@ -12171,11 +12171,11 @@
   ],
   "matches": [
    "SolidWorks",
+   "AutoCAD",
    "Talaşlı imalat / CNC",
    "Prototip ve test"
   ],
   "gaps": [
-   "AutoCAD",
    "İspanyolca"
   ],
   "role_family": "tasarim",
@@ -13370,10 +13370,9 @@
   "category": "dusuk",
   "category_reasons": [
    "6+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Excel / Office",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office"
   ],
-  "score": 11,
+  "score": 17,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -13391,7 +13390,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -13399,11 +13398,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -13590,10 +13588,10 @@
   "last_seen": "2026-12-26T10:11:08+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Örtüşen: Teknik resim, Tolerans / GD&T, Üretim süreçleri",
-   "Profilinde görünmüyor: AutoCAD, Sac metal"
+   "Örtüşen: Teknik resim, Tolerans / GD&T, AutoCAD, Üretim süreçleri",
+   "Profilinde görünmüyor: Sac metal"
   ],
-  "score": 46,
+  "score": 53,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -13619,7 +13617,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Üretim süreçleri",
@@ -13633,10 +13631,10 @@
   "matches": [
    "Teknik resim",
    "Tolerans / GD&T",
+   "AutoCAD",
    "Üretim süreçleri"
   ],
   "gaps": [
-   "AutoCAD",
    "Sac metal"
   ],
   "role_family": "genel",
@@ -13679,10 +13677,10 @@
   "category": "dusuk",
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Excel / Office, Kök neden analizi, Hidrolik / Pnömatik",
-   "Profilinde görünmüyor: AutoCAD, PLC / otomasyon"
+   "Örtüşen: AutoCAD, Excel / Office, Kök neden analizi, Hidrolik / Pnömatik",
+   "Profilinde görünmüyor: PLC / otomasyon"
   ],
-  "score": 2,
+  "score": 8,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -13700,7 +13698,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -13720,12 +13718,12 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office",
    "Kök neden analizi",
    "Hidrolik / Pnömatik"
   ],
   "gaps": [
-   "AutoCAD",
    "PLC / otomasyon"
   ],
   "role_family": "genel",
@@ -18405,11 +18403,10 @@
   "category_reasons": [
    "2+ yıl deneyim isteniyor - staj ve projelerinle stretch",
    "Lisans mezunu kabul ediliyor",
-   "Örtüşen: SolidWorks, Üretim süreçleri",
-   "İlgili mühendislik bölümleri kabul ediliyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: SolidWorks, AutoCAD, Üretim süreçleri",
+   "İlgili mühendislik bölümleri kabul ediliyor"
   ],
-  "score": 61,
+  "score": 67,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -18431,7 +18428,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Üretim süreçleri",
@@ -18440,11 +18437,10 @@
   ],
   "matches": [
    "SolidWorks",
+   "AutoCAD",
    "Üretim süreçleri"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "arge",
   "role_label": "Ar-Ge",
   "sectors": [
@@ -19428,8 +19424,8 @@
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Farklı bir bölüm isteniyor",
-   "Örtüşen: Üretim süreçleri, Yalın üretim / Kaizen",
-   "Profilinde görünmüyor: AutoCAD, PLC / otomasyon"
+   "Örtüşen: AutoCAD, Üretim süreçleri, Yalın üretim / Kaizen",
+   "Profilinde görünmüyor: PLC / otomasyon"
   ],
   "score": 0,
   "scored_by": "kural",
@@ -19449,7 +19445,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Üretim süreçleri",
@@ -19465,11 +19461,11 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Üretim süreçleri",
    "Yalın üretim / Kaizen"
   ],
   "gaps": [
-   "AutoCAD",
    "PLC / otomasyon"
   ],
   "role_family": "uretim",
@@ -19848,10 +19844,10 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: Felemenkçe",
-   "Örtüşen: SolidWorks, FEA/FEM, CAD / 3D modelleme, Prototip ve test",
-   "Profilinde görünmüyor: AutoCAD, Inventor"
+   "Örtüşen: SolidWorks, FEA/FEM, CAD / 3D modelleme, AutoCAD",
+   "Profilinde görünmüyor: Inventor"
   ],
-  "score": 56,
+  "score": 62,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -19881,7 +19877,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Prototip ve test",
@@ -19900,10 +19896,10 @@
    "SolidWorks",
    "FEA/FEM",
    "CAD / 3D modelleme",
+   "AutoCAD",
    "Prototip ve test"
   ],
   "gaps": [
-   "AutoCAD",
    "Inventor",
    "Felemenkçe"
   ],
@@ -20025,9 +20021,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: Felemenkçe",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD"
   ],
-  "score": 44,
+  "score": 51,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -20045,16 +20041,17 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Felemenkçe",
     "have": false
    }
   ],
-  "matches": [],
+  "matches": [
+   "AutoCAD"
+  ],
   "gaps": [
-   "AutoCAD",
    "Felemenkçe"
   ],
   "role_family": "makine",
@@ -21952,10 +21949,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Farklı bir bölüm isteniyor",
-   "Örtüşen: Teknik resim, Excel / Office",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: Teknik resim, AutoCAD, Excel / Office"
   ],
-  "score": 53,
+  "score": 59,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -21977,7 +21973,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -21986,11 +21982,10 @@
   ],
   "matches": [
    "Teknik resim",
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "cae",
   "role_label": "CAE / Analiz",
   "sectors": [],
@@ -22093,9 +22088,9 @@
   "category_reasons": [
    "Dil şartı: İtalyanca",
    "Örtüşen: SolidWorks, ANSYS, FEA/FEM, Statik/yapısal analiz",
-   "Profilinde görünmüyor: AutoCAD, Inventor"
+   "Profilinde görünmüyor: Inventor"
   ],
-  "score": 73,
+  "score": 76,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -22133,7 +22128,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -22154,10 +22149,10 @@
    "FEA/FEM",
    "Statik/yapısal analiz",
    "CAD / 3D modelleme",
+   "AutoCAD",
    "Excel / Office"
   ],
   "gaps": [
-   "AutoCAD",
    "Inventor",
    "İtalyanca"
   ],
@@ -22378,9 +22373,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: Felemenkçe",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD"
   ],
-  "score": 44,
+  "score": 51,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -22398,16 +22393,17 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Felemenkçe",
     "have": false
    }
   ],
-  "matches": [],
+  "matches": [
+   "AutoCAD"
+  ],
   "gaps": [
-   "AutoCAD",
    "Felemenkçe"
   ],
   "role_family": "makine",
@@ -22541,13 +22537,12 @@
   "last_seen": "2026-12-25T10:43:06+00:00",
   "category": "uygun",
   "category_reasons": [
-   "Alan: Makine mühendisliği",
+   "Örtüşen: AutoCAD",
    "Lisans veya YL kabul ediliyor - YL'n artı",
    "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 62,
+  "score": 68,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -22565,13 +22560,13 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
-  "matches": [],
-  "gaps": [
+  "matches": [
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [],
@@ -23523,13 +23518,13 @@
   "last_seen": "2026-12-24T10:31:27+00:00",
   "category": "dogrudan",
   "category_reasons": [
-   "Örtüşen: ANSYS, Teknik resim",
+   "Örtüşen: ANSYS, Teknik resim, AutoCAD",
    "Lisans mezunu kabul ediliyor",
    "Deneyim şartı belirtilmemiş",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, Inventor"
+   "Profilinde görünmüyor: Inventor"
   ],
-  "score": 72,
+  "score": 78,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -23555,7 +23550,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Inventor",
@@ -23564,10 +23559,10 @@
   ],
   "matches": [
    "ANSYS",
-   "Teknik resim"
+   "Teknik resim",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "Inventor"
   ],
   "role_family": "tasarim",
@@ -23699,10 +23694,10 @@
   "last_seen": "2026-12-24T10:31:27+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Örtüşen: Excel / Office",
-   "Profilinde görünmüyor: AutoCAD, SAP / ERP"
+   "Örtüşen: AutoCAD, Excel / Office",
+   "Profilinde görünmüyor: SAP / ERP"
   ],
-  "score": 38,
+  "score": 44,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -23720,7 +23715,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -23732,10 +23727,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office"
   ],
   "gaps": [
-   "AutoCAD",
    "SAP / ERP"
   ],
   "role_family": "genel",
@@ -23777,10 +23772,10 @@
   "category": "dusuk",
   "category_reasons": [
    "6+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Excel / Office",
-   "Profilinde görünmüyor: AutoCAD, SAP / ERP"
+   "Örtüşen: AutoCAD, Excel / Office",
+   "Profilinde görünmüyor: SAP / ERP"
   ],
-  "score": 7,
+  "score": 14,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -23798,7 +23793,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -23810,10 +23805,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office"
   ],
   "gaps": [
-   "AutoCAD",
    "SAP / ERP"
   ],
   "role_family": "makine",
@@ -24238,15 +24233,15 @@
   },
   "first_seen": "2026-12-24T10:31:27+00:00",
   "last_seen": "2026-12-24T10:31:27+00:00",
-  "category": "uygun",
+  "category": "dogrudan",
   "category_reasons": [
-   "Örtüşen: SolidWorks, Teknik resim, Tolerans / GD&T, Üretim süreçleri",
+   "Örtüşen: SolidWorks, Teknik resim, Tolerans / GD&T, AutoCAD",
    "Lisans mezunu kabul ediliyor",
    "Deneyim şartı belirtilmemiş",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, Kaynak teknolojisi, Sac metal"
+   "Profilinde görünmüyor: Kaynak teknolojisi, Sac metal"
   ],
-  "score": 66,
+  "score": 73,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -24276,7 +24271,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Üretim süreçleri",
@@ -24295,10 +24290,10 @@
    "SolidWorks",
    "Teknik resim",
    "Tolerans / GD&T",
+   "AutoCAD",
    "Üretim süreçleri"
   ],
   "gaps": [
-   "AutoCAD",
    "Kaynak teknolojisi",
    "Sac metal"
   ],
@@ -25096,8 +25091,7 @@
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Farklı bir bölüm isteniyor",
-   "Örtüşen: Excel / Office",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office"
   ],
   "score": 0,
   "scored_by": "kural",
@@ -25117,7 +25111,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -25125,11 +25119,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "kalite",
   "role_label": "Kalite",
   "sectors": [
@@ -25637,10 +25630,10 @@
   "category": "dusuk",
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: SolidWorks, CAD / 3D modelleme, Teknik resim, Excel / Office",
-   "Profilinde görünmüyor: AutoCAD, PLM/PDM (Teamcenter, Windchill), Sac metal"
+   "Örtüşen: SolidWorks, CAD / 3D modelleme, Teknik resim, AutoCAD",
+   "Profilinde görünmüyor: PLM/PDM (Teamcenter, Windchill), Sac metal"
   ],
-  "score": 24,
+  "score": 27,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -25670,7 +25663,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -25697,12 +25690,12 @@
    "SolidWorks",
    "CAD / 3D modelleme",
    "Teknik resim",
+   "AutoCAD",
    "Excel / Office",
    "Talaşlı imalat / CNC",
    "Üretim süreçleri"
   ],
   "gaps": [
-   "AutoCAD",
    "PLM/PDM (Teamcenter, Windchill)",
    "Sac metal"
   ],
@@ -27088,9 +27081,9 @@
   "category_reasons": [
    "10+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: ANSYS, FEA/FEM, Statik/yapısal analiz, CAD / 3D modelleme",
-   "Profilinde görünmüyor: AutoCAD, Inventor"
+   "Profilinde görünmüyor: Inventor"
   ],
-  "score": 46,
+  "score": 49,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -27124,7 +27117,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -27140,10 +27133,10 @@
    "FEA/FEM",
    "Statik/yapısal analiz",
    "CAD / 3D modelleme",
+   "AutoCAD",
    "Excel / Office"
   ],
   "gaps": [
-   "AutoCAD",
    "Inventor"
   ],
   "role_family": "tasarim",
@@ -27623,10 +27616,10 @@
   "category": "dusuk",
   "category_reasons": [
    "Çalışma izni / vatandaşlık şartı (vize sponsorluğu yok)",
-   "Örtüşen: SolidWorks, CAD / 3D modelleme, Teknik resim, Kök neden analizi",
-   "Profilinde görünmüyor: AutoCAD, SAP / ERP"
+   "Örtüşen: SolidWorks, CAD / 3D modelleme, Teknik resim, AutoCAD",
+   "Profilinde görünmüyor: SAP / ERP"
   ],
-  "score": 69,
+  "score": 73,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -27656,7 +27649,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Kök neden analizi",
@@ -27675,11 +27668,11 @@
    "SolidWorks",
    "CAD / 3D modelleme",
    "Teknik resim",
+   "AutoCAD",
    "Kök neden analizi",
    "Üretim süreçleri"
   ],
   "gaps": [
-   "AutoCAD",
    "SAP / ERP"
   ],
   "role_family": "genel",
@@ -29155,11 +29148,11 @@
   "category_reasons": [
    "3+ yıl deneyim isteniyor",
    "Lisans mezunu kabul ediliyor",
-   "Örtüşen: SolidWorks, Teknik resim, Excel / Office, Talaşlı imalat / CNC",
+   "Örtüşen: SolidWorks, Teknik resim, AutoCAD, Excel / Office",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, Kaynak teknolojisi"
+   "Profilinde görünmüyor: Kaynak teknolojisi"
   ],
-  "score": 57,
+  "score": 63,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -29185,7 +29178,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -29207,12 +29200,12 @@
   "matches": [
    "SolidWorks",
    "Teknik resim",
+   "AutoCAD",
    "Excel / Office",
    "Talaşlı imalat / CNC",
    "Üretim süreçleri"
   ],
   "gaps": [
-   "AutoCAD",
    "Kaynak teknolojisi"
   ],
   "role_family": "makine",
@@ -29462,11 +29455,11 @@
   "category_reasons": [
    "1-3 yıl deneyim isteniyor - staj ve projelerinle stretch",
    "Lisans mezunu kabul ediliyor",
-   "Örtüşen: SolidWorks, Teknik resim, Excel / Office, Kök neden analizi",
+   "Örtüşen: SolidWorks, Teknik resim, AutoCAD, Excel / Office",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, SAP / ERP"
+   "Profilinde görünmüyor: SAP / ERP"
   ],
-  "score": 69,
+  "score": 76,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -29492,7 +29485,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -29514,12 +29507,12 @@
   "matches": [
    "SolidWorks",
    "Teknik resim",
+   "AutoCAD",
    "Excel / Office",
    "Kök neden analizi",
    "Hidrolik / Pnömatik"
   ],
   "gaps": [
-   "AutoCAD",
    "SAP / ERP"
   ],
   "role_family": "makine",
@@ -29706,13 +29699,12 @@
   "last_seen": "2026-12-23T10:08:55+00:00",
   "category": "dogrudan",
   "category_reasons": [
-   "Örtüşen: CAD / 3D modelleme, Teknik resim",
+   "Örtüşen: CAD / 3D modelleme, Teknik resim, AutoCAD",
    "Lisans mezunu kabul ediliyor",
    "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
-   "İlgili mühendislik bölümleri kabul ediliyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "İlgili mühendislik bölümleri kabul ediliyor"
   ],
-  "score": 82,
+  "score": 88,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -29738,16 +29730,15 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
   "matches": [
    "CAD / 3D modelleme",
-   "Teknik resim"
-  ],
-  "gaps": [
+   "Teknik resim",
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "tasarim",
   "role_label": "Tasarım",
   "sectors": [],
@@ -30047,10 +30038,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Farklı bir bölüm isteniyor",
-   "Örtüşen: Teknik resim, Excel / Office, Kök neden analizi",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: Teknik resim, AutoCAD, Excel / Office, Kök neden analizi"
   ],
-  "score": 24,
+  "score": 31,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -30072,7 +30062,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -30085,12 +30075,11 @@
   ],
   "matches": [
    "Teknik resim",
+   "AutoCAD",
    "Excel / Office",
    "Kök neden analizi"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Genel mühendislik",
   "sectors": [],
@@ -30352,10 +30341,10 @@
   "category": "dusuk",
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: SolidWorks, Teknik resim, Tolerans / GD&T, Excel / Office",
-   "Profilinde görünmüyor: AutoCAD, SAP / ERP, FMEA, Kaynak teknolojisi"
+   "Örtüşen: SolidWorks, Teknik resim, Tolerans / GD&T, AutoCAD",
+   "Profilinde görünmüyor: SAP / ERP, FMEA, Kaynak teknolojisi"
   ],
-  "score": 29,
+  "score": 33,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -30385,7 +30374,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -30416,6 +30405,7 @@
    "SolidWorks",
    "Teknik resim",
    "Tolerans / GD&T",
+   "AutoCAD",
    "Excel / Office",
    "Kök neden analizi",
    "Talaşlı imalat / CNC",
@@ -30423,7 +30413,6 @@
    "Yalın üretim / Kaizen"
   ],
   "gaps": [
-   "AutoCAD",
    "SAP / ERP",
    "FMEA",
    "Kaynak teknolojisi"
@@ -30467,10 +30456,10 @@
   "category": "dusuk",
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Excel / Office, Üretim süreçleri",
-   "Profilinde görünmüyor: AutoCAD, Kaynak teknolojisi"
+   "Örtüşen: AutoCAD, Excel / Office, Üretim süreçleri",
+   "Profilinde görünmüyor: Kaynak teknolojisi"
   ],
-  "score": 11,
+  "score": 17,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -30488,7 +30477,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -30504,11 +30493,11 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office",
    "Üretim süreçleri"
   ],
   "gaps": [
-   "AutoCAD",
    "Kaynak teknolojisi"
   ],
   "role_family": "uretim",
@@ -30627,8 +30616,7 @@
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Farklı bir bölüm isteniyor",
-   "Örtüşen: Excel / Office",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office"
   ],
   "score": 0,
   "scored_by": "kural",
@@ -30648,7 +30636,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -30656,11 +30644,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "kalite",
   "role_label": "Kalite",
   "sectors": [
@@ -30922,11 +30909,11 @@
   "category_reasons": [
    "1-5 yıl deneyim isteniyor - staj ve projelerinle stretch",
    "Lisans mezunu kabul ediliyor",
-   "Örtüşen: SolidWorks, CAD / 3D modelleme, Teknik resim, Excel / Office",
+   "Örtüşen: SolidWorks, CAD / 3D modelleme, Teknik resim, AutoCAD",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, PLM/PDM (Teamcenter, Windchill), Sac metal"
+   "Profilinde görünmüyor: PLM/PDM (Teamcenter, Windchill), Sac metal"
   ],
-  "score": 72,
+  "score": 75,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -30956,7 +30943,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -30983,12 +30970,12 @@
    "SolidWorks",
    "CAD / 3D modelleme",
    "Teknik resim",
+   "AutoCAD",
    "Excel / Office",
    "Talaşlı imalat / CNC",
    "Üretim süreçleri"
   ],
   "gaps": [
-   "AutoCAD",
    "PLM/PDM (Teamcenter, Windchill)",
    "Sac metal"
   ],
@@ -31303,10 +31290,10 @@
   "category": "stretch",
   "category_reasons": [
    "YL derecesi isteniyor - YL'n devam ediyor",
-   "Örtüşen: CAD / 3D modelleme, Excel / Office",
-   "Profilinde görünmüyor: AutoCAD, Inventor"
+   "Örtüşen: CAD / 3D modelleme, AutoCAD, Excel / Office",
+   "Profilinde görünmüyor: Inventor"
   ],
-  "score": 36,
+  "score": 42,
   "scored_by": "kural",
   "education": {
    "level": "yl_zorunlu",
@@ -31328,7 +31315,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -31341,10 +31328,10 @@
   ],
   "matches": [
    "CAD / 3D modelleme",
+   "AutoCAD",
    "Excel / Office"
   ],
   "gaps": [
-   "AutoCAD",
    "Inventor"
   ],
   "role_family": "tasarim",
@@ -32240,9 +32227,9 @@
    "Lisans veya YL kabul ediliyor - YL'n artı",
    "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, CFD"
+   "Profilinde görünmüyor: CFD"
   ],
-  "score": 91,
+  "score": 94,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -32284,7 +32271,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "DFM",
@@ -32306,12 +32293,12 @@
    "CAD / 3D modelleme",
    "Teknik resim",
    "Tolerans / GD&T",
+   "AutoCAD",
    "DFM",
    "Üretim süreçleri",
    "Prototip ve test"
   ],
   "gaps": [
-   "AutoCAD",
    "CFD"
   ],
   "role_family": "makine",
@@ -32691,10 +32678,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: Felemenkçe",
-   "Örtüşen: SolidWorks, ANSYS, FEA/FEM",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: SolidWorks, ANSYS, FEA/FEM, AutoCAD"
   ],
-  "score": 53,
+  "score": 59,
   "scored_by": "kural",
   "education": {
    "level": "yl_zorunlu",
@@ -32724,7 +32710,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Felemenkçe",
@@ -32734,10 +32720,10 @@
   "matches": [
    "SolidWorks",
    "ANSYS",
-   "FEA/FEM"
+   "FEA/FEM",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "Felemenkçe"
   ],
   "role_family": "cae",
@@ -33147,10 +33133,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Farklı bir bölüm isteniyor",
-   "Örtüşen: Statik/yapısal analiz, CAD / 3D modelleme",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: Statik/yapısal analiz, CAD / 3D modelleme, AutoCAD"
   ],
-  "score": 29,
+  "score": 36,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -33176,16 +33161,15 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
   "matches": [
    "Statik/yapısal analiz",
-   "CAD / 3D modelleme"
-  ],
-  "gaps": [
+   "CAD / 3D modelleme",
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "cae",
   "role_label": "CAE / Analiz",
   "sectors": [
@@ -33927,11 +33911,10 @@
   "category": "stretch",
   "category_reasons": [
    "YL derecesi isteniyor - YL'n devam ediyor",
-   "Örtüşen: Excel / Office",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office",
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 53,
+  "score": 59,
   "scored_by": "kural",
   "education": {
    "level": "yl_zorunlu",
@@ -33949,7 +33932,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -33957,11 +33940,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -34143,11 +34125,10 @@
   "last_seen": "2026-12-23T10:08:55+00:00",
   "category": "uygun",
   "category_reasons": [
-   "Örtüşen: Excel / Office",
-   "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office",
+   "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun"
   ],
-  "score": 58,
+  "score": 64,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -34165,7 +34146,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -34173,11 +34154,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [],
@@ -34213,11 +34193,10 @@
   "last_seen": "2026-12-23T10:08:55+00:00",
   "category": "uygun",
   "category_reasons": [
-   "Örtüşen: Hidrolik / Pnömatik",
-   "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Hidrolik / Pnömatik",
+   "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun"
   ],
-  "score": 58,
+  "score": 64,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -34235,7 +34214,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Hidrolik / Pnömatik",
@@ -34243,11 +34222,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Hidrolik / Pnömatik"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -35929,11 +35907,11 @@
   "category_reasons": [
    "1+ yıl deneyim isteniyor - staj ve projelerinle stretch",
    "Lisans mezunu kabul ediliyor",
-   "Örtüşen: Teknik resim, Tolerans / GD&T, Excel / Office, Talaşlı imalat / CNC",
+   "Örtüşen: Teknik resim, Tolerans / GD&T, AutoCAD, Excel / Office",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, APQP/PPAP"
+   "Profilinde görünmüyor: APQP/PPAP"
   ],
-  "score": 64,
+  "score": 71,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -35959,7 +35937,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -35981,12 +35959,12 @@
   "matches": [
    "Teknik resim",
    "Tolerans / GD&T",
+   "AutoCAD",
    "Excel / Office",
    "Talaşlı imalat / CNC",
    "Üretim süreçleri"
   ],
   "gaps": [
-   "AutoCAD",
    "APQP/PPAP"
   ],
   "role_family": "uretim",
@@ -36142,10 +36120,9 @@
   "category": "dusuk",
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: SolidWorks, Statik/yapısal analiz, CAD / 3D modelleme, Teknik resim",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: SolidWorks, Statik/yapısal analiz, CAD / 3D modelleme, Teknik resim"
   ],
-  "score": 47,
+  "score": 51,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -36179,7 +36156,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "DFM",
@@ -36199,13 +36176,12 @@
    "Statik/yapısal analiz",
    "CAD / 3D modelleme",
    "Teknik resim",
+   "AutoCAD",
    "DFM",
    "Üretim süreçleri",
    "Prototip ve test"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "tasarim",
   "role_label": "Tasarım",
   "sectors": [
@@ -36244,10 +36220,10 @@
   "last_seen": "2026-12-22T10:41:33+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Örtüşen: Teknik resim, Excel / Office, Üretim süreçleri",
-   "Profilinde görünmüyor: AutoCAD, SAP / ERP"
+   "Örtüşen: Teknik resim, AutoCAD, Excel / Office, Üretim süreçleri",
+   "Profilinde görünmüyor: SAP / ERP"
   ],
-  "score": 45,
+  "score": 52,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -36269,7 +36245,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -36286,11 +36262,11 @@
   ],
   "matches": [
    "Teknik resim",
+   "AutoCAD",
    "Excel / Office",
    "Üretim süreçleri"
   ],
   "gaps": [
-   "AutoCAD",
    "SAP / ERP"
   ],
   "role_family": "uretim",
@@ -36401,13 +36377,13 @@
   "last_seen": "2026-12-22T10:41:33+00:00",
   "category": "dogrudan",
   "category_reasons": [
-   "Örtüşen: SolidWorks",
+   "Örtüşen: SolidWorks, AutoCAD",
    "Lisans mezunu kabul ediliyor",
    "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, SAP / ERP"
+   "Profilinde görünmüyor: SAP / ERP"
   ],
-  "score": 74,
+  "score": 80,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -36429,7 +36405,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "SAP / ERP",
@@ -36437,10 +36413,10 @@
    }
   ],
   "matches": [
-   "SolidWorks"
+   "SolidWorks",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "SAP / ERP"
   ],
   "role_family": "tasarim",
@@ -37664,10 +37640,9 @@
   "last_seen": "2026-12-22T10:41:33+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Örtüşen: Teknik resim, Excel / Office",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: Teknik resim, AutoCAD, Excel / Office"
   ],
-  "score": 45,
+  "score": 52,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -37689,7 +37664,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -37698,11 +37673,10 @@
   ],
   "matches": [
    "Teknik resim",
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -37740,10 +37714,9 @@
   "last_seen": "2026-12-22T10:41:33+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Örtüşen: Teknik resim",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: Teknik resim, AutoCAD"
   ],
-  "score": 42,
+  "score": 48,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -37765,15 +37738,14 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
   "matches": [
-   "Teknik resim"
-  ],
-  "gaps": [
+   "Teknik resim",
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -38731,10 +38703,9 @@
   "category": "stretch",
   "category_reasons": [
    "2-5 yıl deneyim isteniyor - staj ve projelerinle stretch",
-   "Örtüşen: Teknik resim",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: Teknik resim, AutoCAD"
   ],
-  "score": 60,
+  "score": 66,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -38756,15 +38727,14 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
   "matches": [
-   "Teknik resim"
-  ],
-  "gaps": [
+   "Teknik resim",
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "cae",
   "role_label": "CAE / Analiz",
   "sectors": [
@@ -40521,10 +40491,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Farklı bir bölüm isteniyor",
-   "Örtüşen: Teknik resim, Excel / Office, Kök neden analizi",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: Teknik resim, AutoCAD, Excel / Office, Kök neden analizi"
   ],
-  "score": 24,
+  "score": 31,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -40546,7 +40515,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -40559,12 +40528,11 @@
   ],
   "matches": [
    "Teknik resim",
+   "AutoCAD",
    "Excel / Office",
    "Kök neden analizi"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Genel mühendislik",
   "sectors": [
@@ -41610,10 +41578,10 @@
   "category": "dusuk",
   "category_reasons": [
    "8+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: SolidWorks, FEA/FEM, Excel / Office",
-   "Profilinde görünmüyor: AutoCAD, CFD, FMEA, Six Sigma"
+   "Örtüşen: SolidWorks, FEA/FEM, AutoCAD, Excel / Office",
+   "Profilinde görünmüyor: CFD, FMEA, Six Sigma"
   ],
-  "score": 17,
+  "score": 23,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -41639,7 +41607,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -41661,10 +41629,10 @@
   "matches": [
    "SolidWorks",
    "FEA/FEM",
+   "AutoCAD",
    "Excel / Office"
   ],
   "gaps": [
-   "AutoCAD",
    "CFD",
    "FMEA",
    "Six Sigma"
@@ -42104,9 +42072,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: İsveççe",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD"
   ],
-  "score": 37,
+  "score": 43,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -42124,16 +42092,17 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "İsveççe",
     "have": false
    }
   ],
-  "matches": [],
+  "matches": [
+   "AutoCAD"
+  ],
   "gaps": [
-   "AutoCAD",
    "İsveççe"
   ],
   "role_family": "tasarim",
@@ -42417,10 +42386,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: Felemenkçe",
-   "Örtüşen: SolidWorks, FEA/FEM",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: SolidWorks, FEA/FEM, AutoCAD"
   ],
-  "score": 47,
+  "score": 54,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -42446,7 +42414,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Felemenkçe",
@@ -42455,10 +42423,10 @@
   ],
   "matches": [
    "SolidWorks",
-   "FEA/FEM"
+   "FEA/FEM",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "Felemenkçe"
   ],
   "role_family": "genel",
@@ -43138,9 +43106,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: İspanyolca",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD"
   ],
-  "score": 31,
+  "score": 37,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -43158,16 +43126,17 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "İspanyolca",
     "have": false
    }
   ],
-  "matches": [],
+  "matches": [
+   "AutoCAD"
+  ],
   "gaps": [
-   "AutoCAD",
    "İspanyolca"
   ],
   "role_family": "makine",
@@ -43858,13 +43827,12 @@
   "last_seen": "2026-12-20T09:40:06+00:00",
   "category": "uygun",
   "category_reasons": [
-   "Örtüşen: Excel / Office",
+   "Örtüşen: AutoCAD, Excel / Office",
    "Lisans mezunu kabul ediliyor",
    "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 63,
+  "score": 69,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -43882,7 +43850,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -43890,11 +43858,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -43932,13 +43899,12 @@
   "last_seen": "2026-12-20T09:40:06+00:00",
   "category": "dogrudan",
   "category_reasons": [
-   "Örtüşen: SolidWorks, Statik/yapısal analiz, CAD / 3D modelleme",
+   "Örtüşen: SolidWorks, Statik/yapısal analiz, CAD / 3D modelleme, AutoCAD",
    "Lisans mezunu kabul ediliyor",
    "Deneyim: 0-2 yıl - yeni mezun olarak uygun",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 94,
+  "score": 100,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -43968,17 +43934,16 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
   "matches": [
    "SolidWorks",
    "Statik/yapısal analiz",
-   "CAD / 3D modelleme"
-  ],
-  "gaps": [
+   "CAD / 3D modelleme",
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "tasarim",
   "role_label": "Tasarım",
   "sectors": [
@@ -44878,10 +44843,10 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: Felemenkçe",
-   "Örtüşen: SolidWorks",
-   "Profilinde görünmüyor: AutoCAD, SAP / ERP"
+   "Örtüşen: SolidWorks, AutoCAD",
+   "Profilinde görünmüyor: SAP / ERP"
   ],
-  "score": 32,
+  "score": 38,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -44903,7 +44868,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "SAP / ERP",
@@ -44915,10 +44880,10 @@
    }
   ],
   "matches": [
-   "SolidWorks"
+   "SolidWorks",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "SAP / ERP",
    "Felemenkçe"
   ],
@@ -45020,9 +44985,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: Felemenkçe",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD"
   ],
-  "score": 44,
+  "score": 51,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -45040,16 +45005,17 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Felemenkçe",
     "have": false
    }
   ],
-  "matches": [],
+  "matches": [
+   "AutoCAD"
+  ],
   "gaps": [
-   "AutoCAD",
    "Felemenkçe"
   ],
   "role_family": "makine",
@@ -45325,10 +45291,10 @@
   "last_seen": "2026-12-20T09:40:06+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Örtüşen: Üretim süreçleri",
-   "Profilinde görünmüyor: AutoCAD, CFD, PLM/PDM (Teamcenter, Windchill), SAP / ERP"
+   "Örtüşen: AutoCAD, Üretim süreçleri",
+   "Profilinde görünmüyor: CFD, PLM/PDM (Teamcenter, Windchill), SAP / ERP, Six Sigma"
   ],
-  "score": 21,
+  "score": 24,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -45346,7 +45312,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Üretim süreçleri",
@@ -45370,10 +45336,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Üretim süreçleri"
   ],
   "gaps": [
-   "AutoCAD",
    "CFD",
    "PLM/PDM (Teamcenter, Windchill)",
    "SAP / ERP",
@@ -46775,10 +46741,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: FEA/FEM, Statik/yapısal analiz",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: FEA/FEM, Statik/yapısal analiz, AutoCAD"
   ],
-  "score": 32,
+  "score": 38,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -46804,16 +46769,15 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
   "matches": [
    "FEA/FEM",
-   "Statik/yapısal analiz"
-  ],
-  "gaps": [
+   "Statik/yapısal analiz",
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "cae",
   "role_label": "CAE / Analiz",
   "sectors": [
@@ -46853,10 +46817,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Farklı bir bölüm isteniyor",
-   "Örtüşen: CAD / 3D modelleme, Teknik resim, Excel / Office",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: CAD / 3D modelleme, Teknik resim, AutoCAD, Excel / Office"
   ],
-  "score": 38,
+  "score": 44,
   "scored_by": "kural",
   "education": {
    "level": "yl_zorunlu",
@@ -46882,7 +46845,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -46892,11 +46855,10 @@
   "matches": [
    "CAD / 3D modelleme",
    "Teknik resim",
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "cae",
   "role_label": "CAE / Analiz",
   "sectors": [
@@ -47007,10 +46969,10 @@
   "category": "dusuk",
   "category_reasons": [
    "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: SolidWorks, DFM, Kök neden analizi, Üretim süreçleri",
-   "Profilinde görünmüyor: AutoCAD, PLC / otomasyon, PLM/PDM (Teamcenter, Windchill)"
+   "Örtüşen: SolidWorks, DFM, AutoCAD, Kök neden analizi",
+   "Profilinde görünmüyor: PLC / otomasyon, PLM/PDM (Teamcenter, Windchill)"
   ],
-  "score": 27,
+  "score": 34,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -47032,7 +46994,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "DFM",
@@ -47057,12 +47019,12 @@
   ],
   "matches": [
    "SolidWorks",
+   "AutoCAD",
    "DFM",
    "Kök neden analizi",
    "Üretim süreçleri"
   ],
   "gaps": [
-   "AutoCAD",
    "PLC / otomasyon",
    "PLM/PDM (Teamcenter, Windchill)"
   ],
@@ -47799,10 +47761,10 @@
   "category_reasons": [
    "Dil şartı: Almanca",
    "Pozisyon alanı profille zayıf örtüşüyor",
-   "Örtüşen: SolidWorks",
-   "Profilinde görünmüyor: AutoCAD, Inventor, SAP / ERP"
+   "Örtüşen: SolidWorks, AutoCAD",
+   "Profilinde görünmüyor: Inventor, SAP / ERP"
   ],
-  "score": 28,
+  "score": 35,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -47824,7 +47786,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Inventor",
@@ -47840,10 +47802,10 @@
    }
   ],
   "matches": [
-   "SolidWorks"
+   "SolidWorks",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "Inventor",
    "SAP / ERP",
    "Almanca"
@@ -47884,13 +47846,13 @@
   },
   "first_seen": "2026-12-20T09:40:06+00:00",
   "last_seen": "2026-12-20T09:40:06+00:00",
-  "category": "uygun",
+  "category": "dogrudan",
   "category_reasons": [
-   "Örtüşen: CAD / 3D modelleme, Teknik resim, Tolerans / GD&T",
+   "Örtüşen: CAD / 3D modelleme, Teknik resim, Tolerans / GD&T, AutoCAD",
    "Deneyim şartı belirtilmemiş",
-   "Profilinde görünmüyor: AutoCAD, Creo / Pro-E"
+   "Profilinde görünmüyor: Creo / Pro-E"
   ],
-  "score": 67,
+  "score": 74,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -47920,7 +47882,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Creo / Pro-E",
@@ -47930,10 +47892,10 @@
   "matches": [
    "CAD / 3D modelleme",
    "Teknik resim",
-   "Tolerans / GD&T"
+   "Tolerans / GD&T",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "Creo / Pro-E"
   ],
   "role_family": "urun",
@@ -49312,11 +49274,10 @@
   "category_reasons": [
    "2+ yıl deneyim isteniyor - staj ve projelerinle stretch",
    "Lisans mezunu kabul ediliyor",
-   "Örtüşen: Excel / Office, Hidrolik / Pnömatik",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office, Hidrolik / Pnömatik",
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 53,
+  "score": 59,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -49334,7 +49295,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -49346,12 +49307,11 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office",
    "Hidrolik / Pnömatik"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -49789,7 +49749,7 @@
    "label": "8+ yıl",
    "fit": "uzak"
   },
-  "work_mode": "belirtilmemis",
+  "work_mode": "uzaktan",
   "requirements": [
    {
     "label": "Excel / Office",
@@ -50424,10 +50384,10 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: Felemenkçe",
-   "Örtüşen: SolidWorks, FEA/FEM, CAD / 3D modelleme",
-   "Profilinde görünmüyor: AutoCAD, Inventor"
+   "Örtüşen: SolidWorks, FEA/FEM, CAD / 3D modelleme, AutoCAD",
+   "Profilinde görünmüyor: Inventor"
   ],
-  "score": 53,
+  "score": 59,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -50457,7 +50417,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Inventor",
@@ -50471,10 +50431,10 @@
   "matches": [
    "SolidWorks",
    "FEA/FEM",
-   "CAD / 3D modelleme"
+   "CAD / 3D modelleme",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "Inventor",
    "Felemenkçe"
   ],
@@ -50514,10 +50474,10 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: Felemenkçe",
-   "Örtüşen: SolidWorks",
-   "Profilinde görünmüyor: AutoCAD, Inventor"
+   "Örtüşen: SolidWorks, AutoCAD",
+   "Profilinde görünmüyor: Inventor"
   ],
-  "score": 39,
+  "score": 45,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -50539,7 +50499,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Inventor",
@@ -50551,10 +50511,10 @@
    }
   ],
   "matches": [
-   "SolidWorks"
+   "SolidWorks",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "Inventor",
    "Felemenkçe"
   ],
@@ -53238,13 +53198,12 @@
   "last_seen": "2026-12-19T09:31:48+00:00",
   "category": "dogrudan",
   "category_reasons": [
-   "Örtüşen: Statik/yapısal analiz, Teknik resim",
+   "Örtüşen: Statik/yapısal analiz, Teknik resim, AutoCAD",
    "Lisans mezunu kabul ediliyor",
    "Deneyim: 0-2 yıl - yeni mezun olarak uygun",
-   "İlgili mühendislik bölümleri kabul ediliyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "İlgili mühendislik bölümleri kabul ediliyor"
   ],
-  "score": 82,
+  "score": 88,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -53270,16 +53229,15 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
   "matches": [
    "Statik/yapısal analiz",
-   "Teknik resim"
-  ],
-  "gaps": [
+   "Teknik resim",
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "tasarim",
   "role_label": "Tasarım",
   "sectors": [
@@ -53318,13 +53276,12 @@
   "last_seen": "2026-12-19T09:31:48+00:00",
   "category": "uygun",
   "category_reasons": [
-   "Alan: Makine mühendisliği",
+   "Örtüşen: AutoCAD",
    "Lisans veya YL kabul ediliyor - YL'n artı",
    "Deneyim şartı belirtilmemiş",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 52,
+  "score": 58,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -53342,13 +53299,13 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
-  "matches": [],
-  "gaps": [
+  "matches": [
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -54160,11 +54117,11 @@
   "category_reasons": [
    "3+ yıl deneyim isteniyor",
    "Lisans mezunu kabul ediliyor",
-   "Örtüşen: CAD / 3D modelleme, Teknik resim, Excel / Office, Üretim süreçleri",
+   "Örtüşen: CAD / 3D modelleme, Teknik resim, AutoCAD, Excel / Office",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, Siemens NX, SAP / ERP, Kaynak teknolojisi"
+   "Profilinde görünmüyor: Siemens NX, SAP / ERP, Kaynak teknolojisi"
   ],
-  "score": 56,
+  "score": 62,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -54190,7 +54147,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Siemens NX",
@@ -54216,11 +54173,11 @@
   "matches": [
    "CAD / 3D modelleme",
    "Teknik resim",
+   "AutoCAD",
    "Excel / Office",
    "Üretim süreçleri"
   ],
   "gaps": [
-   "AutoCAD",
    "Siemens NX",
    "SAP / ERP",
    "Kaynak teknolojisi"
@@ -54263,8 +54220,8 @@
   "category": "dusuk",
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Kök neden analizi",
-   "Profilinde görünmüyor: AutoCAD, Siemens NX, CATIA, FMEA"
+   "Örtüşen: AutoCAD, Kök neden analizi",
+   "Profilinde görünmüyor: Siemens NX, CATIA, FMEA, APQP/PPAP"
   ],
   "score": 0,
   "scored_by": "kural",
@@ -54284,7 +54241,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Siemens NX",
@@ -54308,10 +54265,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Kök neden analizi"
   ],
   "gaps": [
-   "AutoCAD",
    "Siemens NX",
    "CATIA",
    "FMEA",
@@ -54709,11 +54666,11 @@
   "category_reasons": [
    "3+ yıl deneyim isteniyor",
    "Lisans mezunu kabul ediliyor",
-   "Örtüşen: SolidWorks, Teknik resim, Tolerans / GD&T, Excel / Office",
+   "Örtüşen: SolidWorks, Teknik resim, Tolerans / GD&T, AutoCAD",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, SAP / ERP, Kaynak teknolojisi, Sac metal"
+   "Profilinde görünmüyor: SAP / ERP, Kaynak teknolojisi, Sac metal"
   ],
-  "score": 54,
+  "score": 59,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -54743,7 +54700,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -54774,12 +54731,12 @@
    "SolidWorks",
    "Teknik resim",
    "Tolerans / GD&T",
+   "AutoCAD",
    "Excel / Office",
    "Talaşlı imalat / CNC",
    "Üretim süreçleri"
   ],
   "gaps": [
-   "AutoCAD",
    "SAP / ERP",
    "Kaynak teknolojisi",
    "Sac metal"
@@ -54985,11 +54942,11 @@
   "category_reasons": [
    "2+ yıl deneyim isteniyor - staj ve projelerinle stretch",
    "Lisans mezunu kabul ediliyor",
-   "Örtüşen: SolidWorks, Teknik resim, Excel / Office, Kök neden analizi",
+   "Örtüşen: SolidWorks, Teknik resim, AutoCAD, Excel / Office",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, SAP / ERP, FMEA"
+   "Profilinde görünmüyor: SAP / ERP, FMEA"
   ],
-  "score": 69,
+  "score": 75,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -55015,7 +54972,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -55045,13 +55002,13 @@
   "matches": [
    "SolidWorks",
    "Teknik resim",
+   "AutoCAD",
    "Excel / Office",
    "Kök neden analizi",
    "Üretim süreçleri",
    "Yalın üretim / Kaizen"
   ],
   "gaps": [
-   "AutoCAD",
    "SAP / ERP",
    "FMEA"
   ],
@@ -55485,13 +55442,13 @@
   "last_seen": "2026-12-18T10:04:41+00:00",
   "category": "uygun",
   "category_reasons": [
-   "Örtüşen: SolidWorks, Teknik resim, Excel / Office",
+   "Örtüşen: SolidWorks, Teknik resim, AutoCAD, Excel / Office",
    "Lisans mezunu kabul ediliyor",
    "Deneyim: Staj / öğrenci - yeni mezun olarak uygun",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, PLC / otomasyon"
+   "Profilinde görünmüyor: PLC / otomasyon"
   ],
-  "score": 68,
+  "score": 75,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -55517,7 +55474,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -55531,10 +55488,10 @@
   "matches": [
    "SolidWorks",
    "Teknik resim",
+   "AutoCAD",
    "Excel / Office"
   ],
   "gaps": [
-   "AutoCAD",
    "PLC / otomasyon"
   ],
   "role_family": "genel",
@@ -55576,10 +55533,9 @@
   "category": "dusuk",
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Teknik resim, Excel / Office",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: Teknik resim, AutoCAD, Excel / Office"
   ],
-  "score": 11,
+  "score": 17,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -55601,7 +55557,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -55610,11 +55566,10 @@
   ],
   "matches": [
    "Teknik resim",
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Genel mühendislik",
   "sectors": [
@@ -56660,10 +56615,10 @@
   "category_reasons": [
    "Orta seviye (LinkedIn) deneyim isteniyor - staj ve projelerinle stretch",
    "Lisans mezunu kabul ediliyor",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD",
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 55,
+  "score": 61,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -56681,13 +56636,13 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
-  "matches": [],
-  "gaps": [
+  "matches": [
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "tasarim",
   "role_label": "Tasarım",
   "sectors": [
@@ -56990,13 +56945,13 @@
   "last_seen": "2026-12-18T10:04:41+00:00",
   "category": "dogrudan",
   "category_reasons": [
-   "Örtüşen: ANSYS, FEA/FEM, CAD / 3D modelleme, Üretim süreçleri",
+   "Örtüşen: ANSYS, FEA/FEM, CAD / 3D modelleme, AutoCAD",
    "Lisans mezunu kabul ediliyor",
    "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, Inventor"
+   "Profilinde görünmüyor: Inventor"
   ],
-  "score": 94,
+  "score": 100,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -57026,7 +56981,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Üretim süreçleri",
@@ -57041,10 +56996,10 @@
    "ANSYS",
    "FEA/FEM",
    "CAD / 3D modelleme",
+   "AutoCAD",
    "Üretim süreçleri"
   ],
   "gaps": [
-   "AutoCAD",
    "Inventor"
   ],
   "role_family": "tasarim",
@@ -58064,10 +58019,10 @@
   "category": "dusuk",
   "category_reasons": [
    "Çalışma izni / vatandaşlık şartı (vize sponsorluğu yok)",
-   "Örtüşen: CAD / 3D modelleme, Excel / Office",
-   "Profilinde görünmüyor: AutoCAD, CFD"
+   "Örtüşen: CAD / 3D modelleme, AutoCAD, Excel / Office",
+   "Profilinde görünmüyor: CFD"
   ],
-  "score": 62,
+  "score": 68,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -58089,7 +58044,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -58102,10 +58057,10 @@
   ],
   "matches": [
    "CAD / 3D modelleme",
+   "AutoCAD",
    "Excel / Office"
   ],
   "gaps": [
-   "AutoCAD",
    "CFD"
   ],
   "role_family": "genel",
@@ -58240,11 +58195,11 @@
   "category_reasons": [
    "Orta seviye (LinkedIn) deneyim isteniyor - staj ve projelerinle stretch",
    "Lisans mezunu kabul ediliyor",
-   "Örtüşen: CAD / 3D modelleme, Prototip ve test",
+   "Örtüşen: CAD / 3D modelleme, AutoCAD, Prototip ve test",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, SAP / ERP"
+   "Profilinde görünmüyor: SAP / ERP"
   ],
-  "score": 61,
+  "score": 67,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -58266,7 +58221,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Prototip ve test",
@@ -58279,10 +58234,10 @@
   ],
   "matches": [
    "CAD / 3D modelleme",
+   "AutoCAD",
    "Prototip ve test"
   ],
   "gaps": [
-   "AutoCAD",
    "SAP / ERP"
   ],
   "role_family": "arge",
@@ -58776,9 +58731,9 @@
   "category": "dusuk",
   "category_reasons": [
    "2+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD"
   ],
-  "score": 16,
+  "score": 22,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -58796,13 +58751,13 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
-  "matches": [],
-  "gaps": [
+  "matches": [
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "tasarim",
   "role_label": "Tasarım",
   "sectors": [
@@ -59405,11 +59360,11 @@
   "category_reasons": [
    "Başlangıç-orta (LinkedIn: Associate) deneyim isteniyor - staj ve projelerinle stretch",
    "Lisans mezunu kabul ediliyor",
-   "Örtüşen: SolidWorks, CAD / 3D modelleme",
+   "Örtüşen: SolidWorks, CAD / 3D modelleme, AutoCAD",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, Inventor"
+   "Profilinde görünmüyor: Inventor"
   ],
-  "score": 68,
+  "score": 75,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -59435,7 +59390,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Inventor",
@@ -59444,10 +59399,10 @@
   ],
   "matches": [
    "SolidWorks",
-   "CAD / 3D modelleme"
+   "CAD / 3D modelleme",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "Inventor"
   ],
   "role_family": "tasarim",
@@ -60279,10 +60234,10 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: Felemenkçe",
-   "Örtüşen: FEA/FEM",
-   "Profilinde görünmüyor: AutoCAD, Inventor"
+   "Örtüşen: FEA/FEM, AutoCAD",
+   "Profilinde görünmüyor: Inventor"
   ],
-  "score": 41,
+  "score": 47,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -60304,7 +60259,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Inventor",
@@ -60316,10 +60271,10 @@
    }
   ],
   "matches": [
-   "FEA/FEM"
+   "FEA/FEM",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "Inventor",
    "Felemenkçe"
   ],
@@ -61494,13 +61449,12 @@
   "last_seen": "2026-12-16T14:53:07+00:00",
   "category": "uygun",
   "category_reasons": [
-   "Örtüşen: SolidWorks, Excel / Office",
+   "Örtüşen: SolidWorks, AutoCAD, Excel / Office",
    "Lisans mezunu kabul ediliyor",
    "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 72,
+  "score": 78,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -61522,7 +61476,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -61531,11 +61485,10 @@
   ],
   "matches": [
    "SolidWorks",
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -61575,11 +61528,10 @@
   "category_reasons": [
    "1-3 yıl deneyim isteniyor - staj ve projelerinle stretch",
    "Lisans mezunu kabul ediliyor",
-   "Örtüşen: Excel / Office",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office",
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 49,
+  "score": 56,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -61597,7 +61549,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -61605,11 +61557,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -61707,10 +61658,9 @@
   "last_seen": "2026-12-17T10:14:01+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Örtüşen: Excel / Office",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office"
   ],
-  "score": 31,
+  "score": 37,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -61728,7 +61678,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -61736,11 +61686,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "proje",
   "role_label": "Proje / uygulama",
   "sectors": [
@@ -62471,10 +62420,9 @@
   "category": "stretch",
   "category_reasons": [
    "1+ yıl deneyim isteniyor - staj ve projelerinle stretch",
-   "Örtüşen: Excel / Office, Üretim süreçleri, Yalın üretim / Kaizen",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office, Üretim süreçleri, Yalın üretim / Kaizen"
   ],
-  "score": 51,
+  "score": 57,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -62492,7 +62440,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -62508,13 +62456,12 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office",
    "Üretim süreçleri",
    "Yalın üretim / Kaizen"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "uretim",
   "role_label": "Üretim / proses",
   "sectors": [
@@ -63044,10 +62991,10 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: Felemenkçe",
-   "Örtüşen: SolidWorks, CAD / 3D modelleme",
-   "Profilinde görünmüyor: AutoCAD, Inventor"
+   "Örtüşen: SolidWorks, CAD / 3D modelleme, AutoCAD",
+   "Profilinde görünmüyor: Inventor"
   ],
-  "score": 58,
+  "score": 64,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -63073,7 +63020,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Inventor",
@@ -63086,10 +63033,10 @@
   ],
   "matches": [
    "SolidWorks",
-   "CAD / 3D modelleme"
+   "CAD / 3D modelleme",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "Inventor",
    "Felemenkçe"
   ],
@@ -64303,10 +64250,10 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: Fransızca",
-   "Örtüşen: SolidWorks",
-   "Profilinde görünmüyor: AutoCAD, CATIA"
+   "Örtüşen: SolidWorks, AutoCAD",
+   "Profilinde görünmüyor: CATIA"
   ],
-  "score": 25,
+  "score": 32,
   "scored_by": "kural",
   "education": {
    "level": "yl_zorunlu",
@@ -64328,7 +64275,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "CATIA",
@@ -64340,10 +64287,10 @@
    }
   ],
   "matches": [
-   "SolidWorks"
+   "SolidWorks",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "CATIA",
    "Fransızca"
   ],
@@ -64652,10 +64599,10 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: İtalyanca",
-   "Örtüşen: CAD / 3D modelleme, Excel / Office, Prototip ve test",
-   "Profilinde görünmüyor: AutoCAD, Inventor"
+   "Örtüşen: CAD / 3D modelleme, AutoCAD, Excel / Office, Prototip ve test",
+   "Profilinde görünmüyor: Inventor"
   ],
-  "score": 59,
+  "score": 65,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -64677,7 +64624,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -64698,11 +64645,11 @@
   ],
   "matches": [
    "CAD / 3D modelleme",
+   "AutoCAD",
    "Excel / Office",
    "Prototip ve test"
   ],
   "gaps": [
-   "AutoCAD",
    "Inventor",
    "İtalyanca"
   ],
@@ -65107,9 +65054,9 @@
   "category": "dusuk",
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD"
   ],
-  "score": 7,
+  "score": 14,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -65127,13 +65074,13 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
-  "matches": [],
-  "gaps": [
+  "matches": [
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -66943,10 +66890,10 @@
   "category": "dusuk",
   "category_reasons": [
    "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: SolidWorks, CAD / 3D modelleme",
-   "Profilinde görünmüyor: AutoCAD, Inventor, PLC / otomasyon"
+   "Örtüşen: SolidWorks, CAD / 3D modelleme, AutoCAD",
+   "Profilinde görünmüyor: Inventor, PLC / otomasyon"
   ],
-  "score": 26,
+  "score": 33,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -66972,7 +66919,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Inventor",
@@ -66985,10 +66932,10 @@
   ],
   "matches": [
    "SolidWorks",
-   "CAD / 3D modelleme"
+   "CAD / 3D modelleme",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "Inventor",
    "PLC / otomasyon"
   ],
@@ -67297,13 +67244,13 @@
   "last_seen": "2026-12-15T23:18:37+00:00",
   "category": "dogrudan",
   "category_reasons": [
-   "Örtüşen: Statik/yapısal analiz, Excel / Office",
+   "Örtüşen: Statik/yapısal analiz, AutoCAD, Excel / Office",
    "Lisans mezunu kabul ediliyor",
    "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, CFD"
+   "Profilinde görünmüyor: CFD"
   ],
-  "score": 79,
+  "score": 85,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -67325,7 +67272,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -67338,10 +67285,10 @@
   ],
   "matches": [
    "Statik/yapısal analiz",
+   "AutoCAD",
    "Excel / Office"
   ],
   "gaps": [
-   "AutoCAD",
    "CFD"
   ],
   "role_family": "cae",
@@ -67662,9 +67609,9 @@
   "category": "dusuk",
   "category_reasons": [
    "6-15 yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD"
   ],
-  "score": 15,
+  "score": 21,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -67682,13 +67629,13 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
-  "matches": [],
-  "gaps": [
+  "matches": [
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "cae",
   "role_label": "CAE / Analiz",
   "sectors": [
@@ -67943,13 +67890,12 @@
   "last_seen": "2026-12-16T14:53:07+00:00",
   "category": "dogrudan",
   "category_reasons": [
-   "Örtüşen: SolidWorks, CAD / 3D modelleme, Teknik resim, Hidrolik / Pnömatik",
+   "Örtüşen: SolidWorks, CAD / 3D modelleme, Teknik resim, AutoCAD",
    "Lisans mezunu kabul ediliyor",
    "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 97,
+  "score": 100,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -67979,7 +67925,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Hidrolik / Pnömatik",
@@ -67990,11 +67936,10 @@
    "SolidWorks",
    "CAD / 3D modelleme",
    "Teknik resim",
+   "AutoCAD",
    "Hidrolik / Pnömatik"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "tasarim",
   "role_label": "Tasarım",
   "sectors": [
@@ -68831,11 +68776,11 @@
   "category_reasons": [
    "3+ yıl deneyim isteniyor",
    "Lisans mezunu kabul ediliyor",
-   "Örtüşen: SolidWorks",
+   "Örtüşen: SolidWorks, AutoCAD",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, SAP / ERP"
+   "Profilinde görünmüyor: SAP / ERP"
   ],
-  "score": 47,
+  "score": 54,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -68857,7 +68802,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "SAP / ERP",
@@ -68865,10 +68810,10 @@
    }
   ],
   "matches": [
-   "SolidWorks"
+   "SolidWorks",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "SAP / ERP"
   ],
   "role_family": "tasarim",
@@ -68973,8 +68918,8 @@
   "category": "dusuk",
   "category_reasons": [
    "Pozisyon alanı profille zayıf örtüşüyor",
-   "Örtüşen: SolidWorks, CAD / 3D modelleme, Teknik resim, Talaşlı imalat / CNC",
-   "Profilinde görünmüyor: AutoCAD, CFD, PLM/PDM (Teamcenter, Windchill), SAP / ERP"
+   "Örtüşen: SolidWorks, CAD / 3D modelleme, Teknik resim, AutoCAD",
+   "Profilinde görünmüyor: CFD, PLM/PDM (Teamcenter, Windchill), SAP / ERP, Kaynak teknolojisi"
   ],
   "score": 56,
   "scored_by": "kural",
@@ -69006,7 +68951,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Talaşlı imalat / CNC",
@@ -69037,11 +68982,11 @@
    "SolidWorks",
    "CAD / 3D modelleme",
    "Teknik resim",
+   "AutoCAD",
    "Talaşlı imalat / CNC",
    "Üretim süreçleri"
   ],
   "gaps": [
-   "AutoCAD",
    "CFD",
    "PLM/PDM (Teamcenter, Windchill)",
    "SAP / ERP",
@@ -71857,9 +71802,9 @@
   "category": "stretch",
   "category_reasons": [
    "2-5 yıl deneyim isteniyor - staj ve projelerinle stretch",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD"
   ],
-  "score": 52,
+  "score": 58,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -71877,13 +71822,13 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
-  "matches": [],
-  "gaps": [
+  "matches": [
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "cae",
   "role_label": "CAE / Analiz",
   "sectors": [
@@ -74091,12 +74036,11 @@
   "last_seen": "2026-12-13T17:59:16+00:00",
   "category": "dogrudan",
   "category_reasons": [
-   "Örtüşen: CAD / 3D modelleme, Teknik resim, Excel / Office",
+   "Örtüşen: CAD / 3D modelleme, Teknik resim, AutoCAD, Excel / Office",
    "Deneyim: Staj / öğrenci - yeni mezun olarak uygun",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 80,
+  "score": 86,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -74122,7 +74066,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -74132,11 +74076,10 @@
   "matches": [
    "CAD / 3D modelleme",
    "Teknik resim",
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -74175,9 +74118,9 @@
   "last_seen": "2026-12-13T17:59:16+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD"
   ],
-  "score": 42,
+  "score": 48,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -74195,13 +74138,13 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
-  "matches": [],
-  "gaps": [
+  "matches": [
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "tasarim",
   "role_label": "Tasarım",
   "sectors": [
@@ -74313,9 +74256,9 @@
    "Lisans veya YL kabul ediliyor - YL'n artı",
    "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, CFD"
+   "Profilinde görünmüyor: CFD"
   ],
-  "score": 91,
+  "score": 94,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -74357,7 +74300,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "DFM",
@@ -74379,12 +74322,12 @@
    "CAD / 3D modelleme",
    "Teknik resim",
    "Tolerans / GD&T",
+   "AutoCAD",
    "DFM",
    "Üretim süreçleri",
    "Prototip ve test"
   ],
   "gaps": [
-   "AutoCAD",
    "CFD"
   ],
   "role_family": "makine",
@@ -74731,10 +74674,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Çalışma izni / vatandaşlık şartı (vize sponsorluğu yok)",
-   "Örtüşen: Excel / Office",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office"
   ],
-  "score": 56,
+  "score": 62,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -74752,7 +74694,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -74760,11 +74702,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "tasarim",
   "role_label": "Tasarım",
   "sectors": [
@@ -75396,10 +75337,10 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: İtalyanca",
-   "Örtüşen: CAD / 3D modelleme, Prototip ve test",
-   "Profilinde görünmüyor: AutoCAD, Siemens NX, PLM/PDM (Teamcenter, Windchill), SAP / ERP"
+   "Örtüşen: CAD / 3D modelleme, AutoCAD, Prototip ve test",
+   "Profilinde görünmüyor: Siemens NX, PLM/PDM (Teamcenter, Windchill), SAP / ERP"
   ],
-  "score": 49,
+  "score": 56,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -75421,7 +75362,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Siemens NX",
@@ -75446,10 +75387,10 @@
   ],
   "matches": [
    "CAD / 3D modelleme",
+   "AutoCAD",
    "Prototip ve test"
   ],
   "gaps": [
-   "AutoCAD",
    "Siemens NX",
    "PLM/PDM (Teamcenter, Windchill)",
    "SAP / ERP",
@@ -76655,10 +76596,10 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: Felemenkçe",
-   "Örtüşen: Prototip ve test",
-   "Profilinde görünmüyor: AutoCAD, Inventor"
+   "Örtüşen: AutoCAD, Prototip ve test",
+   "Profilinde görünmüyor: Inventor"
   ],
-  "score": 44,
+  "score": 51,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -76676,7 +76617,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Prototip ve test",
@@ -76692,10 +76633,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Prototip ve test"
   ],
   "gaps": [
-   "AutoCAD",
    "Inventor",
    "Felemenkçe"
   ],
@@ -78874,10 +78815,9 @@
   "category": "dusuk",
   "category_reasons": [
    "10+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: SolidWorks, FEA/FEM, Statik/yapısal analiz, CAD / 3D modelleme",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: SolidWorks, FEA/FEM, Statik/yapısal analiz, CAD / 3D modelleme"
   ],
-  "score": 49,
+  "score": 53,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -78911,7 +78851,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "DFM",
@@ -78927,12 +78867,11 @@
    "FEA/FEM",
    "Statik/yapısal analiz",
    "CAD / 3D modelleme",
+   "AutoCAD",
    "DFM",
    "Üretim süreçleri"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "tasarim",
   "role_label": "Tasarım",
   "sectors": [
@@ -79196,10 +79135,9 @@
   "category": "dusuk",
   "category_reasons": [
    "3-6 yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Excel / Office",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office"
   ],
-  "score": 11,
+  "score": 17,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -79217,7 +79155,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -79225,11 +79163,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -79668,10 +79605,9 @@
   "last_seen": "2026-12-11T20:00:41+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Örtüşen: Excel / Office",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office"
   ],
-  "score": 28,
+  "score": 35,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -79689,7 +79625,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -79697,11 +79633,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Teknik satış",
   "sectors": [
@@ -81174,10 +81109,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: Felemenkçe",
-   "Örtüşen: SolidWorks, CAD / 3D modelleme",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: SolidWorks, CAD / 3D modelleme, AutoCAD"
   ],
-  "score": 35,
+  "score": 41,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -81203,7 +81137,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Felemenkçe",
@@ -81212,10 +81146,10 @@
   ],
   "matches": [
    "SolidWorks",
-   "CAD / 3D modelleme"
+   "CAD / 3D modelleme",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "Felemenkçe"
   ],
   "role_family": "makine",
@@ -83006,7 +82940,7 @@
   "category_reasons": [
    "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: ANSYS, FEA/FEM, Statik/yapısal analiz, Modal/titreşim analizi",
-   "Profilinde görünmüyor: AutoCAD, Inventor, Abaqus, Python"
+   "Profilinde görünmüyor: Inventor, Abaqus, Python, C/C++"
   ],
   "score": 26,
   "scored_by": "kural",
@@ -83046,7 +82980,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "MATLAB/Simulink",
@@ -83071,11 +83005,11 @@
    "Statik/yapısal analiz",
    "Modal/titreşim analizi",
    "CAD / 3D modelleme",
+   "AutoCAD",
    "MATLAB/Simulink",
    "Excel / Office"
   ],
   "gaps": [
-   "AutoCAD",
    "Inventor",
    "Abaqus",
    "Python",
@@ -83493,11 +83427,11 @@
   "last_seen": "2026-12-10T18:27:25+00:00",
   "category": "uygun",
   "category_reasons": [
-   "Örtüşen: SolidWorks",
+   "Örtüşen: SolidWorks, AutoCAD",
    "Deneyim şartı belirtilmemiş",
-   "Profilinde görünmüyor: AutoCAD, CATIA, SAP / ERP"
+   "Profilinde görünmüyor: CATIA, SAP / ERP"
   ],
-  "score": 46,
+  "score": 53,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -83519,7 +83453,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "CATIA",
@@ -83531,10 +83465,10 @@
    }
   ],
   "matches": [
-   "SolidWorks"
+   "SolidWorks",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "CATIA",
    "SAP / ERP"
   ],
@@ -84181,11 +84115,11 @@
   "category_reasons": [
    "3-5 yıl deneyim isteniyor",
    "Lisans mezunu kabul ediliyor",
-   "Örtüşen: SolidWorks, Teknik resim, Tolerans / GD&T",
+   "Örtüşen: SolidWorks, Teknik resim, Tolerans / GD&T, AutoCAD",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, Inventor"
+   "Profilinde görünmüyor: Inventor"
   ],
-  "score": 59,
+  "score": 65,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -84215,7 +84149,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Inventor",
@@ -84225,10 +84159,10 @@
   "matches": [
    "SolidWorks",
    "Teknik resim",
-   "Tolerans / GD&T"
+   "Tolerans / GD&T",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "Inventor"
   ],
   "role_family": "tasarim",
@@ -84329,11 +84263,10 @@
   "last_seen": "2026-12-10T18:27:25+00:00",
   "category": "uygun",
   "category_reasons": [
-   "Örtüşen: SolidWorks",
-   "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: SolidWorks, AutoCAD",
+   "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun"
   ],
-  "score": 57,
+  "score": 63,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -84355,15 +84288,14 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
   "matches": [
-   "SolidWorks"
-  ],
-  "gaps": [
+   "SolidWorks",
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "tasarim",
   "role_label": "Teknik ressam",
   "sectors": [
@@ -84530,10 +84462,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Pozisyon alanı profille zayıf örtüşüyor",
-   "Örtüşen: Excel / Office",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office"
   ],
-  "score": 51,
+  "score": 57,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -84551,7 +84482,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -84559,11 +84490,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Teknisyen / operatör",
   "sectors": [
@@ -85195,10 +85125,9 @@
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Farklı bir bölüm isteniyor",
-   "Örtüşen: Statik/yapısal analiz",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: Statik/yapısal analiz, AutoCAD"
   ],
-  "score": 0,
+  "score": 1,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -85220,15 +85149,14 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
   "matches": [
-   "Statik/yapısal analiz"
-  ],
-  "gaps": [
+   "Statik/yapısal analiz",
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "cae",
   "role_label": "CAE / Analiz",
   "sectors": [
@@ -85824,10 +85752,10 @@
   "category_reasons": [
    "Dil şartı: Felemenkçe",
    "7+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: SolidWorks, FEA/FEM, CAD / 3D modelleme",
-   "Profilinde görünmüyor: AutoCAD, Inventor, SAP / ERP"
+   "Örtüşen: SolidWorks, FEA/FEM, CAD / 3D modelleme, AutoCAD",
+   "Profilinde görünmüyor: Inventor, SAP / ERP"
   ],
-  "score": 11,
+  "score": 17,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -85857,7 +85785,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Inventor",
@@ -85875,10 +85803,10 @@
   "matches": [
    "SolidWorks",
    "FEA/FEM",
-   "CAD / 3D modelleme"
+   "CAD / 3D modelleme",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "Inventor",
    "SAP / ERP",
    "Felemenkçe"
@@ -85920,10 +85848,10 @@
   "category_reasons": [
    "Dil şartı: Felemenkçe",
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: SolidWorks, FEA/FEM, CAD / 3D modelleme, Hidrolik / Pnömatik",
-   "Profilinde görünmüyor: AutoCAD, CFD"
+   "Örtüşen: SolidWorks, FEA/FEM, CAD / 3D modelleme, AutoCAD",
+   "Profilinde görünmüyor: CFD"
   ],
-  "score": 25,
+  "score": 32,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -85953,7 +85881,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "CFD",
@@ -85972,10 +85900,10 @@
    "SolidWorks",
    "FEA/FEM",
    "CAD / 3D modelleme",
+   "AutoCAD",
    "Hidrolik / Pnömatik"
   ],
   "gaps": [
-   "AutoCAD",
    "CFD",
    "Felemenkçe"
   ],
@@ -86017,10 +85945,9 @@
   "category": "dusuk",
   "category_reasons": [
    "2+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: SolidWorks, ANSYS, FEA/FEM, Prototip ve test",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: SolidWorks, ANSYS, FEA/FEM, AutoCAD"
   ],
-  "score": 42,
+  "score": 48,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -86050,7 +85977,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Prototip ve test",
@@ -86061,11 +85988,10 @@
    "SolidWorks",
    "ANSYS",
    "FEA/FEM",
+   "AutoCAD",
    "Prototip ve test"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "arge",
   "role_label": "Ar-Ge",
   "sectors": [
@@ -86330,10 +86256,10 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: İsveççe",
-   "Örtüşen: CAD / 3D modelleme",
-   "Profilinde görünmüyor: AutoCAD, Inventor, SAP / ERP"
+   "Örtüşen: CAD / 3D modelleme, AutoCAD",
+   "Profilinde görünmüyor: Inventor, SAP / ERP"
   ],
-  "score": 27,
+  "score": 34,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -86355,7 +86281,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Inventor",
@@ -86371,10 +86297,10 @@
    }
   ],
   "matches": [
-   "CAD / 3D modelleme"
+   "CAD / 3D modelleme",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "Inventor",
    "SAP / ERP",
    "İsveççe"
@@ -86415,10 +86341,9 @@
   "category": "dusuk",
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: SolidWorks, FEA/FEM, CAD / 3D modelleme",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: SolidWorks, FEA/FEM, CAD / 3D modelleme, AutoCAD"
   ],
-  "score": 26,
+  "score": 33,
   "scored_by": "kural",
   "education": {
    "level": "yl_tercih",
@@ -86448,17 +86373,16 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
   "matches": [
    "SolidWorks",
    "FEA/FEM",
-   "CAD / 3D modelleme"
-  ],
-  "gaps": [
+   "CAD / 3D modelleme",
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Genel mühendislik",
   "sectors": [
@@ -88556,10 +88480,10 @@
   "category": "dusuk",
   "category_reasons": [
    "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: CAD / 3D modelleme, DFM, Tolerans / GD&T, Kök neden analizi",
-   "Profilinde görünmüyor: AutoCAD, CATIA, FMEA, APQP/PPAP"
+   "Örtüşen: CAD / 3D modelleme, DFM, Tolerans / GD&T, AutoCAD",
+   "Profilinde görünmüyor: CATIA, FMEA, APQP/PPAP, Six Sigma"
   ],
-  "score": 27,
+  "score": 31,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -88585,7 +88509,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "DFM",
@@ -88619,12 +88543,12 @@
   "matches": [
    "CAD / 3D modelleme",
    "Tolerans / GD&T",
+   "AutoCAD",
    "DFM",
    "Kök neden analizi",
    "Üretim süreçleri"
   ],
   "gaps": [
-   "AutoCAD",
    "CATIA",
    "FMEA",
    "APQP/PPAP",
@@ -88670,11 +88594,10 @@
   "category": "stretch",
   "category_reasons": [
    "YL derecesi isteniyor - YL'n devam ediyor",
-   "Örtüşen: CAD / 3D modelleme, Teknik resim, Excel / Office, Üretim süreçleri",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: CAD / 3D modelleme, Teknik resim, AutoCAD, Excel / Office",
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 81,
+  "score": 87,
   "scored_by": "kural",
   "education": {
    "level": "yl_zorunlu",
@@ -88700,7 +88623,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -88714,12 +88637,11 @@
   "matches": [
    "CAD / 3D modelleme",
    "Teknik resim",
+   "AutoCAD",
    "Excel / Office",
    "Üretim süreçleri"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "tasarim",
   "role_label": "Tasarım",
   "sectors": [
@@ -89599,10 +89521,9 @@
   "category": "dusuk",
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: SolidWorks",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: SolidWorks, AutoCAD"
   ],
-  "score": 16,
+  "score": 22,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -89624,15 +89545,14 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
   "matches": [
-   "SolidWorks"
-  ],
-  "gaps": [
+   "SolidWorks",
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -90669,11 +90589,10 @@
   "category_reasons": [
    "3+ yıl deneyim isteniyor",
    "Lisans mezunu kabul ediliyor",
-   "Örtüşen: Statik/yapısal analiz, Excel / Office",
-   "İlgili mühendislik bölümleri kabul ediliyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: Statik/yapısal analiz, AutoCAD, Excel / Office",
+   "İlgili mühendislik bölümleri kabul ediliyor"
   ],
-  "score": 53,
+  "score": 59,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -90695,7 +90614,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -90704,11 +90623,10 @@
   ],
   "matches": [
    "Statik/yapısal analiz",
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "cae",
   "role_label": "CAE / Analiz",
   "sectors": [
@@ -91319,9 +91237,10 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: Felemenkçe",
-   "Profilinde görünmüyor: AutoCAD, Inventor"
+   "Örtüşen: AutoCAD",
+   "Profilinde görünmüyor: Inventor"
   ],
-  "score": 31,
+  "score": 37,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -91339,7 +91258,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Inventor",
@@ -91350,9 +91269,10 @@
     "have": false
    }
   ],
-  "matches": [],
+  "matches": [
+   "AutoCAD"
+  ],
   "gaps": [
-   "AutoCAD",
    "Inventor",
    "Felemenkçe"
   ],
@@ -91394,11 +91314,10 @@
   "last_seen": "2026-12-09T17:02:12+00:00",
   "category": "uygun",
   "category_reasons": [
-   "Örtüşen: Excel / Office, Hidrolik / Pnömatik",
-   "Deneyim şartı belirtilmemiş",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office, Hidrolik / Pnömatik",
+   "Deneyim şartı belirtilmemiş"
   ],
-  "score": 59,
+  "score": 65,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -91416,7 +91335,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -91428,12 +91347,11 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office",
    "Hidrolik / Pnömatik"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "tasarim",
   "role_label": "Tasarım",
   "sectors": [
@@ -91601,10 +91519,9 @@
   "category": "dusuk",
   "category_reasons": [
    "3+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Excel / Office",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office"
   ],
-  "score": 13,
+  "score": 19,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -91622,7 +91539,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -91630,11 +91547,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -92523,10 +92439,10 @@
   "category_reasons": [
    "Dil şartı: Felemenkçe",
    "4+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: FEA/FEM, CAD / 3D modelleme",
-   "Profilinde görünmüyor: AutoCAD, Inventor"
+   "Örtüşen: FEA/FEM, CAD / 3D modelleme, AutoCAD",
+   "Profilinde görünmüyor: Inventor"
   ],
-  "score": 5,
+  "score": 12,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -92552,7 +92468,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Inventor",
@@ -92565,10 +92481,10 @@
   ],
   "matches": [
    "FEA/FEM",
-   "CAD / 3D modelleme"
+   "CAD / 3D modelleme",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "Inventor",
    "Felemenkçe"
   ],
@@ -92608,10 +92524,10 @@
   "category_reasons": [
    "Dil şartı: Felemenkçe",
    "4+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: FEA/FEM, CAD / 3D modelleme",
-   "Profilinde görünmüyor: AutoCAD, Inventor"
+   "Örtüşen: FEA/FEM, CAD / 3D modelleme, AutoCAD",
+   "Profilinde görünmüyor: Inventor"
   ],
-  "score": 5,
+  "score": 12,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -92637,7 +92553,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Inventor",
@@ -92650,10 +92566,10 @@
   ],
   "matches": [
    "FEA/FEM",
-   "CAD / 3D modelleme"
+   "CAD / 3D modelleme",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "Inventor",
    "Felemenkçe"
   ],
@@ -92850,11 +92766,10 @@
   "category_reasons": [
    "1+ yıl deneyim isteniyor - staj ve projelerinle stretch",
    "Lisans mezunu kabul ediliyor",
-   "Örtüşen: Statik/yapısal analiz, CAD / 3D modelleme, Teknik resim, Talaşlı imalat / CNC",
-   "İlgili mühendislik bölümleri kabul ediliyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: Statik/yapısal analiz, CAD / 3D modelleme, Teknik resim, AutoCAD",
+   "İlgili mühendislik bölümleri kabul ediliyor"
   ],
-  "score": 82,
+  "score": 88,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -92884,7 +92799,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Talaşlı imalat / CNC",
@@ -92895,11 +92810,10 @@
    "Statik/yapısal analiz",
    "CAD / 3D modelleme",
    "Teknik resim",
+   "AutoCAD",
    "Talaşlı imalat / CNC"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "cae",
   "role_label": "CAE / Analiz",
   "sectors": [
@@ -94544,10 +94458,10 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: Felemenkçe",
-   "Örtüşen: CAD / 3D modelleme, Excel / Office",
-   "Profilinde görünmüyor: AutoCAD, CATIA, SAP / ERP"
+   "Örtüşen: CAD / 3D modelleme, AutoCAD, Excel / Office",
+   "Profilinde görünmüyor: CATIA, SAP / ERP"
   ],
-  "score": 40,
+  "score": 46,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -94569,7 +94483,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -94590,10 +94504,10 @@
   ],
   "matches": [
    "CAD / 3D modelleme",
+   "AutoCAD",
    "Excel / Office"
   ],
   "gaps": [
-   "AutoCAD",
    "CATIA",
    "SAP / ERP",
    "Felemenkçe"
@@ -95462,10 +95376,9 @@
   "category": "dusuk",
   "category_reasons": [
    "7+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Excel / Office",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office"
   ],
-  "score": 11,
+  "score": 17,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -95483,7 +95396,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -95491,11 +95404,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -95535,13 +95447,12 @@
   "last_seen": "2026-12-08T14:48:51+00:00",
   "category": "uygun",
   "category_reasons": [
-   "Alan: Makine mühendisliği",
+   "Örtüşen: AutoCAD",
    "Lisans mezunu kabul ediliyor",
    "Deneyim şartı belirtilmemiş",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 49,
+  "score": 56,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -95559,13 +95470,13 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
-  "matches": [],
-  "gaps": [
+  "matches": [
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -95709,10 +95620,9 @@
   "category": "dusuk",
   "category_reasons": [
    "7+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: CAD / 3D modelleme, Excel / Office",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: CAD / 3D modelleme, AutoCAD, Excel / Office"
   ],
-  "score": 14,
+  "score": 20,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -95734,7 +95644,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -95743,11 +95653,10 @@
   ],
   "matches": [
    "CAD / 3D modelleme",
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -95787,10 +95696,10 @@
   "last_seen": "2026-12-08T14:48:51+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Örtüşen: Excel / Office, Kök neden analizi, Yalın üretim / Kaizen",
-   "Profilinde görünmüyor: AutoCAD, SAP / ERP, Six Sigma"
+   "Örtüşen: AutoCAD, Excel / Office, Kök neden analizi, Yalın üretim / Kaizen",
+   "Profilinde görünmüyor: SAP / ERP, Six Sigma"
   ],
-  "score": 37,
+  "score": 43,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -95808,7 +95717,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -95832,12 +95741,12 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office",
    "Kök neden analizi",
    "Yalın üretim / Kaizen"
   ],
   "gaps": [
-   "AutoCAD",
    "SAP / ERP",
    "Six Sigma"
   ],
@@ -95879,10 +95788,9 @@
   "last_seen": "2026-12-08T14:48:51+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Örtüşen: Excel / Office",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office"
   ],
-  "score": 37,
+  "score": 43,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -95900,7 +95808,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -95908,11 +95816,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "uretim",
   "role_label": "Üretim / proses",
   "sectors": [
@@ -96032,10 +95939,9 @@
   "last_seen": "2026-12-08T14:48:51+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Örtüşen: SolidWorks",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: SolidWorks, AutoCAD"
   ],
-  "score": 33,
+  "score": 39,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -96057,15 +95963,14 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
   "matches": [
-   "SolidWorks"
-  ],
-  "gaps": [
+   "SolidWorks",
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "proje",
   "role_label": "Proje / uygulama",
   "sectors": [
@@ -96104,10 +96009,10 @@
   "last_seen": "2026-12-08T14:48:51+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Örtüşen: SolidWorks, Excel / Office, Kök neden analizi",
-   "Profilinde görünmüyor: AutoCAD, SAP / ERP"
+   "Örtüşen: SolidWorks, AutoCAD, Excel / Office, Kök neden analizi",
+   "Profilinde görünmüyor: SAP / ERP"
   ],
-  "score": 45,
+  "score": 52,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -96129,7 +96034,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -96146,11 +96051,11 @@
   ],
   "matches": [
    "SolidWorks",
+   "AutoCAD",
    "Excel / Office",
    "Kök neden analizi"
   ],
   "gaps": [
-   "AutoCAD",
    "SAP / ERP"
   ],
   "role_family": "makine",
@@ -96422,10 +96327,10 @@
   "last_seen": "2026-12-08T14:48:51+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Örtüşen: Excel / Office, Üretim süreçleri, Yalın üretim / Kaizen",
-   "Profilinde görünmüyor: AutoCAD, FMEA, APQP/PPAP"
+   "Örtüşen: AutoCAD, Excel / Office, Üretim süreçleri, Yalın üretim / Kaizen",
+   "Profilinde görünmüyor: FMEA, APQP/PPAP"
   ],
-  "score": 38,
+  "score": 44,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -96443,7 +96348,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -96467,12 +96372,12 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office",
    "Üretim süreçleri",
    "Yalın üretim / Kaizen"
   ],
   "gaps": [
-   "AutoCAD",
    "FMEA",
    "APQP/PPAP"
   ],
@@ -96862,10 +96767,9 @@
   "category": "dusuk",
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: SolidWorks, CAD / 3D modelleme, Teknik resim, Tolerans / GD&T",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: SolidWorks, CAD / 3D modelleme, Teknik resim, Tolerans / GD&T"
   ],
-  "score": 47,
+  "score": 51,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -96899,7 +96803,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -96911,11 +96815,10 @@
    "CAD / 3D modelleme",
    "Teknik resim",
    "Tolerans / GD&T",
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "tasarim",
   "role_label": "Tasarım",
   "sectors": [
@@ -97596,10 +97499,10 @@
   "last_seen": "2026-12-08T14:48:51+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Örtüşen: Excel / Office",
-   "Profilinde görünmüyor: AutoCAD, CFD"
+   "Örtüşen: AutoCAD, Excel / Office",
+   "Profilinde görünmüyor: CFD"
   ],
-  "score": 24,
+  "score": 31,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -97617,7 +97520,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -97629,10 +97532,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office"
   ],
   "gaps": [
-   "AutoCAD",
    "CFD"
   ],
   "role_family": "genel",
@@ -98577,10 +98480,9 @@
   "category": "stretch",
   "category_reasons": [
    "1-2 yıl deneyim isteniyor - staj ve projelerinle stretch",
-   "Örtüşen: Excel / Office",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office"
   ],
-  "score": 44,
+  "score": 51,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -98598,7 +98500,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -98606,11 +98508,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [],
@@ -100085,10 +99986,9 @@
   "category": "stretch",
   "category_reasons": [
    "Orta seviye (LinkedIn) deneyim isteniyor - staj ve projelerinle stretch",
-   "Örtüşen: Teknik resim",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: Teknik resim, AutoCAD"
   ],
-  "score": 60,
+  "score": 66,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -100110,15 +100010,14 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
   "matches": [
-   "Teknik resim"
-  ],
-  "gaps": [
+   "Teknik resim",
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "cae",
   "role_label": "CAE / Analiz",
   "sectors": [
@@ -102197,10 +102096,10 @@
   "last_seen": "2026-12-07T13:44:50+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Örtüşen: CAD / 3D modelleme, Excel / Office",
-   "Profilinde görünmüyor: AutoCAD, CATIA"
+   "Örtüşen: CAD / 3D modelleme, AutoCAD, Excel / Office",
+   "Profilinde görünmüyor: CATIA"
   ],
-  "score": 48,
+  "score": 55,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -102222,7 +102121,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -102235,10 +102134,10 @@
   ],
   "matches": [
    "CAD / 3D modelleme",
+   "AutoCAD",
    "Excel / Office"
   ],
   "gaps": [
-   "AutoCAD",
    "CATIA"
   ],
   "role_family": "proje",
@@ -102341,10 +102240,10 @@
   "last_seen": "2026-12-07T13:44:50+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Örtüşen: Teknik resim, Excel / Office, Üretim süreçleri, Prototip ve test",
-   "Profilinde görünmüyor: AutoCAD, Siemens NX, CATIA, PLM/PDM (Teamcenter, Windchill)"
+   "Örtüşen: Teknik resim, AutoCAD, Excel / Office, Üretim süreçleri",
+   "Profilinde görünmüyor: Siemens NX, CATIA, PLM/PDM (Teamcenter, Windchill)"
   ],
-  "score": 31,
+  "score": 37,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -102366,7 +102265,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Siemens NX",
@@ -102395,12 +102294,12 @@
   ],
   "matches": [
    "Teknik resim",
+   "AutoCAD",
    "Excel / Office",
    "Üretim süreçleri",
    "Prototip ve test"
   ],
   "gaps": [
-   "AutoCAD",
    "Siemens NX",
    "CATIA",
    "PLM/PDM (Teamcenter, Windchill)"
@@ -103583,10 +103482,10 @@
   "category": "stretch",
   "category_reasons": [
    "2+ yıl deneyim isteniyor - staj ve projelerinle stretch",
-   "Örtüşen: SolidWorks, Teknik resim, Excel / Office",
-   "Profilinde görünmüyor: AutoCAD, SAP / ERP"
+   "Örtüşen: SolidWorks, Teknik resim, AutoCAD, Excel / Office",
+   "Profilinde görünmüyor: SAP / ERP"
   ],
-  "score": 49,
+  "score": 56,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -103612,7 +103511,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -103626,10 +103525,10 @@
   "matches": [
    "SolidWorks",
    "Teknik resim",
+   "AutoCAD",
    "Excel / Office"
   ],
   "gaps": [
-   "AutoCAD",
    "SAP / ERP"
   ],
   "role_family": "genel",
@@ -103875,10 +103774,9 @@
   "category": "dusuk",
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Excel / Office",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office"
   ],
-  "score": 19,
+  "score": 25,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -103896,7 +103794,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -103904,11 +103802,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "tasarim",
   "role_label": "Tasarım",
   "sectors": [
@@ -103946,10 +103843,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Farklı bir bölüm isteniyor",
-   "Örtüşen: CAD / 3D modelleme, Teknik resim",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: CAD / 3D modelleme, Teknik resim, AutoCAD"
   ],
-  "score": 32,
+  "score": 38,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -103975,16 +103871,15 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
   "matches": [
    "CAD / 3D modelleme",
-   "Teknik resim"
-  ],
-  "gaps": [
+   "Teknik resim",
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [],
@@ -105648,9 +105543,9 @@
   "category": "dusuk",
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD"
   ],
-  "score": 15,
+  "score": 21,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -105668,13 +105563,13 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
-  "matches": [],
-  "gaps": [
+  "matches": [
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "cae",
   "role_label": "CAE / Analiz",
   "sectors": [],
@@ -106238,10 +106133,10 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: Almanca",
-   "Örtüşen: SolidWorks",
-   "Profilinde görünmüyor: AutoCAD, Creo / Pro-E, SAP / ERP"
+   "Örtüşen: SolidWorks, AutoCAD",
+   "Profilinde görünmüyor: Creo / Pro-E, SAP / ERP"
   ],
-  "score": 46,
+  "score": 53,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -106263,7 +106158,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Creo / Pro-E",
@@ -106279,10 +106174,10 @@
    }
   ],
   "matches": [
-   "SolidWorks"
+   "SolidWorks",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "Creo / Pro-E",
    "SAP / ERP",
    "Almanca"
@@ -106406,9 +106301,10 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: Felemenkçe",
-   "Profilinde görünmüyor: AutoCAD, SAP / ERP"
+   "Örtüşen: AutoCAD",
+   "Profilinde görünmüyor: SAP / ERP"
   ],
-  "score": 24,
+  "score": 31,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -106426,7 +106322,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "SAP / ERP",
@@ -106437,9 +106333,10 @@
     "have": false
    }
   ],
-  "matches": [],
+  "matches": [
+   "AutoCAD"
+  ],
   "gaps": [
-   "AutoCAD",
    "SAP / ERP",
    "Felemenkçe"
   ],
@@ -106950,11 +106847,10 @@
   "last_seen": "2026-12-06T12:25:37+00:00",
   "category": "dogrudan",
   "category_reasons": [
-   "Örtüşen: SolidWorks, Teknik resim",
-   "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: SolidWorks, Teknik resim, AutoCAD",
+   "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun"
   ],
-  "score": 72,
+  "score": 78,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -106980,16 +106876,15 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
   "matches": [
    "SolidWorks",
-   "Teknik resim"
-  ],
-  "gaps": [
+   "Teknik resim",
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [],
@@ -108679,9 +108574,9 @@
   "category": "dusuk",
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD"
   ],
-  "score": 7,
+  "score": 14,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -108699,13 +108594,13 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
-  "matches": [],
-  "gaps": [
+  "matches": [
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -108885,10 +108780,10 @@
   "last_seen": "2026-12-05T12:30:36+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Örtüşen: Excel / Office, Kök neden analizi, Talaşlı imalat / CNC, Yalın üretim / Kaizen",
-   "Profilinde görünmüyor: AutoCAD, SAP / ERP"
+   "Örtüşen: AutoCAD, Excel / Office, Kök neden analizi, Talaşlı imalat / CNC",
+   "Profilinde görünmüyor: SAP / ERP"
   ],
-  "score": 37,
+  "score": 43,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -108906,7 +108801,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -108930,13 +108825,13 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office",
    "Kök neden analizi",
    "Talaşlı imalat / CNC",
    "Yalın üretim / Kaizen"
   ],
   "gaps": [
-   "AutoCAD",
    "SAP / ERP"
   ],
   "role_family": "genel",
@@ -109095,8 +108990,8 @@
   "category_reasons": [
    "6+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Farklı bir bölüm isteniyor",
-   "Örtüşen: Statik/yapısal analiz, Excel / Office",
-   "Profilinde görünmüyor: AutoCAD, SAP / ERP"
+   "Örtüşen: Statik/yapısal analiz, AutoCAD, Excel / Office",
+   "Profilinde görünmüyor: SAP / ERP"
   ],
   "score": 0,
   "scored_by": "kural",
@@ -109120,7 +109015,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -109133,10 +109028,10 @@
   ],
   "matches": [
    "Statik/yapısal analiz",
+   "AutoCAD",
    "Excel / Office"
   ],
   "gaps": [
-   "AutoCAD",
    "SAP / ERP"
   ],
   "role_family": "genel",
@@ -110910,9 +110805,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: İsveççe",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD"
   ],
-  "score": 37,
+  "score": 43,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -110930,16 +110825,17 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "İsveççe",
     "have": false
    }
   ],
-  "matches": [],
+  "matches": [
+   "AutoCAD"
+  ],
   "gaps": [
-   "AutoCAD",
    "İsveççe"
   ],
   "role_family": "tasarim",
@@ -112905,10 +112801,9 @@
   "category": "dusuk",
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Excel / Office, Kök neden analizi",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office, Kök neden analizi"
   ],
-  "score": 14,
+  "score": 20,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -112926,7 +112821,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -112938,12 +112833,11 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office",
    "Kök neden analizi"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -112983,13 +112877,13 @@
   "last_seen": "2026-12-04T04:31:12+00:00",
   "category": "uygun",
   "category_reasons": [
-   "Örtüşen: SolidWorks, CAD / 3D modelleme, Excel / Office",
+   "Örtüşen: SolidWorks, CAD / 3D modelleme, AutoCAD, Excel / Office",
    "Lisans mezunu kabul ediliyor",
    "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, Inventor"
+   "Profilinde görünmüyor: Inventor"
   ],
-  "score": 68,
+  "score": 75,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -113015,7 +112909,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -113029,10 +112923,10 @@
   "matches": [
    "SolidWorks",
    "CAD / 3D modelleme",
+   "AutoCAD",
    "Excel / Office"
   ],
   "gaps": [
-   "AutoCAD",
    "Inventor"
   ],
   "role_family": "genel",
@@ -113402,11 +113296,11 @@
   "category_reasons": [
    "2-5 yıl deneyim isteniyor - staj ve projelerinle stretch",
    "Lisans mezunu kabul ediliyor",
-   "Örtüşen: Excel / Office, Hidrolik / Pnömatik",
+   "Örtüşen: AutoCAD, Excel / Office, Hidrolik / Pnömatik",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, CFD, PLC / otomasyon"
+   "Profilinde görünmüyor: CFD, PLC / otomasyon"
   ],
-  "score": 46,
+  "score": 53,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -113424,7 +113318,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -113444,11 +113338,11 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office",
    "Hidrolik / Pnömatik"
   ],
   "gaps": [
-   "AutoCAD",
    "CFD",
    "PLC / otomasyon"
   ],
@@ -113585,10 +113479,9 @@
   "category_reasons": [
    "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon",
    "Pozisyon alanı profille zayıf örtüşüyor",
-   "Örtüşen: Excel / Office, Hidrolik / Pnömatik",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office, Hidrolik / Pnömatik"
   ],
-  "score": 0,
+  "score": 4,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -113606,7 +113499,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -113618,12 +113511,11 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office",
    "Hidrolik / Pnömatik"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "satis",
   "role_label": "Teknik satış",
   "sectors": [
@@ -113662,11 +113554,10 @@
   "category_reasons": [
    "2+ yıl deneyim isteniyor - staj ve projelerinle stretch",
    "Lisans mezunu kabul ediliyor",
-   "Örtüşen: Teknik resim, Excel / Office",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: Teknik resim, AutoCAD, Excel / Office",
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 58,
+  "score": 64,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -113688,7 +113579,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -113697,11 +113588,10 @@
   ],
   "matches": [
    "Teknik resim",
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -114020,13 +113910,12 @@
   "last_seen": "2026-12-04T04:31:12+00:00",
   "category": "uygun",
   "category_reasons": [
-   "Örtüşen: SolidWorks, Teknik resim, Üretim süreçleri",
+   "Örtüşen: SolidWorks, Teknik resim, AutoCAD, Üretim süreçleri",
    "Lisans mezunu kabul ediliyor",
    "Deneyim: Staj / öğrenci - yeni mezun olarak uygun",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 74,
+  "score": 80,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -114052,7 +113941,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Üretim süreçleri",
@@ -114062,11 +113951,10 @@
   "matches": [
    "SolidWorks",
    "Teknik resim",
+   "AutoCAD",
    "Üretim süreçleri"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "tasarim",
   "role_label": "Teknik ressam",
   "sectors": [
@@ -115890,7 +115778,7 @@
    "Lisans veya YL kabul ediliyor - YL'n artı",
    "Deneyim şartı belirtilmemiş",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, Siemens NX, Nastran/Patran, LS-DYNA / crash"
+   "Profilinde görünmüyor: Siemens NX, Nastran/Patran, LS-DYNA / crash, Python"
   ],
   "score": 84,
   "scored_by": "kural",
@@ -115930,7 +115818,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Siemens NX",
@@ -115955,10 +115843,10 @@
    "Statik/yapısal analiz",
    "Modal/titreşim analizi",
    "CAD / 3D modelleme",
+   "AutoCAD",
    "MATLAB/Simulink"
   ],
   "gaps": [
-   "AutoCAD",
    "Siemens NX",
    "Nastran/Patran",
    "LS-DYNA / crash",
@@ -116417,10 +116305,10 @@
   "category": "dusuk",
   "category_reasons": [
    "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: SolidWorks, CAD / 3D modelleme, Excel / Office, Prototip ve test",
-   "Profilinde görünmüyor: AutoCAD, FMEA, Six Sigma"
+   "Örtüşen: SolidWorks, CAD / 3D modelleme, AutoCAD, Excel / Office",
+   "Profilinde görünmüyor: FMEA, Six Sigma"
   ],
-  "score": 27,
+  "score": 34,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -116446,7 +116334,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -116472,12 +116360,12 @@
   "matches": [
    "SolidWorks",
    "CAD / 3D modelleme",
+   "AutoCAD",
    "Excel / Office",
    "Prototip ve test",
    "Yalın üretim / Kaizen"
   ],
   "gaps": [
-   "AutoCAD",
    "FMEA",
    "Six Sigma"
   ],
@@ -117383,9 +117271,9 @@
    "3+ yıl deneyim isteniyor",
    "Örtüşen: SolidWorks, Teknik resim, DFM, Tolerans / GD&T",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, Sac metal"
+   "Profilinde görünmüyor: Sac metal"
   ],
-  "score": 71,
+  "score": 74,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -117415,7 +117303,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "DFM",
@@ -117442,13 +117330,13 @@
    "SolidWorks",
    "Teknik resim",
    "Tolerans / GD&T",
+   "AutoCAD",
    "DFM",
    "Talaşlı imalat / CNC",
    "Üretim süreçleri",
    "Hidrolik / Pnömatik"
   ],
   "gaps": [
-   "AutoCAD",
    "Sac metal"
   ],
   "role_family": "tasarim",
@@ -117899,9 +117787,9 @@
   "last_seen": "2026-12-03T02:26:55+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD"
   ],
-  "score": 42,
+  "score": 48,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -117919,13 +117807,13 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
-  "matches": [],
-  "gaps": [
+  "matches": [
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "tasarim",
   "role_label": "Tasarım",
   "sectors": [
@@ -118244,10 +118132,10 @@
   "last_seen": "2026-12-03T02:26:55+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Örtüşen: SolidWorks, Excel / Office",
-   "Profilinde görünmüyor: AutoCAD, SAP / ERP"
+   "Örtüşen: SolidWorks, AutoCAD, Excel / Office",
+   "Profilinde görünmüyor: SAP / ERP"
   ],
-  "score": 45,
+  "score": 52,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -118269,7 +118157,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -118282,10 +118170,10 @@
   ],
   "matches": [
    "SolidWorks",
+   "AutoCAD",
    "Excel / Office"
   ],
   "gaps": [
-   "AutoCAD",
    "SAP / ERP"
   ],
   "role_family": "proje",
@@ -118875,10 +118763,9 @@
    "Örtüşen: SolidWorks, Statik/yapısal analiz, CAD / 3D modelleme, Teknik resim",
    "Lisans mezunu kabul ediliyor",
    "Deneyim şartı belirtilmemiş",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 75,
+  "score": 78,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -118912,18 +118799,17 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
   "matches": [
    "SolidWorks",
    "Statik/yapısal analiz",
    "CAD / 3D modelleme",
-   "Teknik resim"
-  ],
-  "gaps": [
+   "Teknik resim",
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "tasarim",
   "role_label": "Teknik ressam",
   "sectors": [
@@ -119053,11 +118939,10 @@
   "last_seen": "2026-12-03T02:26:55+00:00",
   "category": "uygun",
   "category_reasons": [
-   "Alan: Makine mühendisliği",
-   "Deneyim şartı belirtilmemiş",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD",
+   "Deneyim şartı belirtilmemiş"
   ],
-  "score": 44,
+  "score": 51,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -119075,13 +118960,13 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
-  "matches": [],
-  "gaps": [
+  "matches": [
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [],
@@ -119117,10 +119002,9 @@
   "category": "dusuk",
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Excel / Office",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office"
   ],
-  "score": 0,
+  "score": 5,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -119138,7 +119022,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -119146,11 +119030,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "tasarim",
   "role_label": "Teknik ressam",
   "sectors": [
@@ -119191,10 +119074,9 @@
    "Örtüşen: SolidWorks, CAD / 3D modelleme, Teknik resim, Tolerans / GD&T",
    "Lisans mezunu kabul ediliyor",
    "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 85,
+  "score": 88,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -119228,7 +119110,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -119244,12 +119126,11 @@
    "CAD / 3D modelleme",
    "Teknik resim",
    "Tolerans / GD&T",
+   "AutoCAD",
    "Excel / Office",
    "Üretim süreçleri"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "tasarim",
   "role_label": "Teknik ressam",
   "sectors": [
@@ -120622,10 +120503,10 @@
   "category_reasons": [
    "Dil şartı: Felemenkçe",
    "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: SolidWorks, CAD / 3D modelleme",
-   "Profilinde görünmüyor: AutoCAD, Inventor, PLC / otomasyon, PLM/PDM (Teamcenter, Windchill)"
+   "Örtüşen: SolidWorks, CAD / 3D modelleme, AutoCAD",
+   "Profilinde görünmüyor: Inventor, PLC / otomasyon, PLM/PDM (Teamcenter, Windchill)"
   ],
-  "score": 0,
+  "score": 5,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -120651,7 +120532,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Inventor",
@@ -120672,10 +120553,10 @@
   ],
   "matches": [
    "SolidWorks",
-   "CAD / 3D modelleme"
+   "CAD / 3D modelleme",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "Inventor",
    "PLC / otomasyon",
    "PLM/PDM (Teamcenter, Windchill)",
@@ -121278,10 +121159,9 @@
   "category": "dusuk",
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Talaşlı imalat / CNC",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Talaşlı imalat / CNC"
   ],
-  "score": 11,
+  "score": 17,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -121299,7 +121179,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Talaşlı imalat / CNC",
@@ -121307,11 +121187,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Talaşlı imalat / CNC"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -121903,10 +121782,10 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: İsveççe",
-   "Örtüşen: FEA/FEM, CAD / 3D modelleme",
-   "Profilinde görünmüyor: AutoCAD, Inventor, Nastran/Patran"
+   "Örtüşen: FEA/FEM, CAD / 3D modelleme, AutoCAD",
+   "Profilinde görünmüyor: Inventor, Nastran/Patran"
   ],
-  "score": 47,
+  "score": 54,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -121932,7 +121811,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Inventor",
@@ -121949,10 +121828,10 @@
   ],
   "matches": [
    "FEA/FEM",
-   "CAD / 3D modelleme"
+   "CAD / 3D modelleme",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "Inventor",
    "Nastran/Patran",
    "İsveççe"
@@ -122443,7 +122322,7 @@
    "Lisans veya YL kabul ediliyor - YL'n artı",
    "Deneyim şartı belirtilmemiş",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, Siemens NX, Nastran/Patran, LS-DYNA / crash"
+   "Profilinde görünmüyor: Siemens NX, Nastran/Patran, LS-DYNA / crash, Python"
   ],
   "score": 84,
   "scored_by": "kural",
@@ -122479,7 +122358,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Siemens NX",
@@ -122507,10 +122386,10 @@
    "FEA/FEM",
    "Modal/titreşim analizi",
    "CAD / 3D modelleme",
+   "AutoCAD",
    "MATLAB/Simulink"
   ],
   "gaps": [
-   "AutoCAD",
    "Siemens NX",
    "Nastran/Patran",
    "LS-DYNA / crash",
@@ -123279,11 +123158,10 @@
   "category": "stretch",
   "category_reasons": [
    "YL derecesi isteniyor - YL'n devam ediyor",
-   "Örtüşen: CAD / 3D modelleme, Teknik resim, Excel / Office, Üretim süreçleri",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: CAD / 3D modelleme, Teknik resim, AutoCAD, Excel / Office",
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 81,
+  "score": 87,
   "scored_by": "kural",
   "education": {
    "level": "yl_zorunlu",
@@ -123309,7 +123187,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -123323,12 +123201,11 @@
   "matches": [
    "CAD / 3D modelleme",
    "Teknik resim",
+   "AutoCAD",
    "Excel / Office",
    "Üretim süreçleri"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "tasarim",
   "role_label": "Tasarım",
   "sectors": [
@@ -123499,13 +123376,12 @@
   "last_seen": "2026-12-15T23:18:37+00:00",
   "category": "dogrudan",
   "category_reasons": [
-   "Örtüşen: Statik/yapısal analiz",
+   "Örtüşen: Statik/yapısal analiz, AutoCAD",
    "Lisans veya YL kabul ediliyor - YL'n artı",
    "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
-   "İlgili mühendislik bölümleri kabul ediliyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "İlgili mühendislik bölümleri kabul ediliyor"
   ],
-  "score": 78,
+  "score": 84,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -123527,15 +123403,14 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
   "matches": [
-   "Statik/yapısal analiz"
-  ],
-  "gaps": [
+   "Statik/yapısal analiz",
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "cae",
   "role_label": "CAE / Analiz",
   "sectors": [],
@@ -124601,10 +124476,9 @@
   "last_seen": "2026-12-01T21:24:57+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Örtüşen: Excel / Office",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office"
   ],
-  "score": 37,
+  "score": 43,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -124622,7 +124496,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -124630,11 +124504,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -124673,10 +124546,9 @@
   "last_seen": "2026-12-01T21:24:57+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Örtüşen: Excel / Office",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office"
   ],
-  "score": 37,
+  "score": 43,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -124694,7 +124566,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -124702,11 +124574,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -124830,10 +124701,10 @@
   "last_seen": "2026-12-01T21:24:57+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Örtüşen: Kök neden analizi",
-   "Profilinde görünmüyor: AutoCAD, SAP / ERP"
+   "Örtüşen: AutoCAD, Kök neden analizi",
+   "Profilinde görünmüyor: SAP / ERP"
   ],
-  "score": 40,
+  "score": 46,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -124851,7 +124722,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Kök neden analizi",
@@ -124863,10 +124734,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Kök neden analizi"
   ],
   "gaps": [
-   "AutoCAD",
    "SAP / ERP"
   ],
   "role_family": "genel",
@@ -126153,9 +126024,9 @@
   "category_reasons": [
    "10+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: SolidWorks, ANSYS, FEA/FEM, Modal/titreşim analizi",
-   "Profilinde görünmüyor: AutoCAD, CFD, FMEA"
+   "Profilinde görünmüyor: CFD, FMEA"
   ],
-  "score": 35,
+  "score": 38,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -126197,7 +126068,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Prototip ve test",
@@ -126219,11 +126090,11 @@
    "Modal/titreşim analizi",
    "CAD / 3D modelleme",
    "Tolerans / GD&T",
+   "AutoCAD",
    "Prototip ve test",
    "Hidrolik / Pnömatik"
   ],
   "gaps": [
-   "AutoCAD",
    "CFD",
    "FMEA"
   ],
@@ -127099,9 +126970,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD"
   ],
-  "score": 7,
+  "score": 14,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -127119,13 +126990,13 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
-  "matches": [],
-  "gaps": [
+  "matches": [
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [],
@@ -128317,13 +128188,13 @@
   "last_seen": "2026-12-01T21:24:57+00:00",
   "category": "uygun",
   "category_reasons": [
-   "Örtüşen: SolidWorks, CAD / 3D modelleme, Teknik resim, Excel / Office",
+   "Örtüşen: SolidWorks, CAD / 3D modelleme, Teknik resim, AutoCAD",
    "Lisans mezunu kabul ediliyor",
    "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
    "İlgili mühendislik bölümleri kabul ediliyor",
-   "Profilinde görünmüyor: AutoCAD, CFD"
+   "Profilinde görünmüyor: CFD"
   ],
-  "score": 77,
+  "score": 80,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -128353,7 +128224,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -128372,11 +128243,11 @@
    "SolidWorks",
    "CAD / 3D modelleme",
    "Teknik resim",
+   "AutoCAD",
    "Excel / Office",
    "Üretim süreçleri"
   ],
   "gaps": [
-   "AutoCAD",
    "CFD"
   ],
   "role_family": "genel",
@@ -129849,13 +129720,12 @@
   "last_seen": "2026-11-30T14:06:37+00:00",
   "category": "uygun",
   "category_reasons": [
-   "Alan: Proje / uygulama",
+   "Örtüşen: AutoCAD",
    "Lisans mezunu kabul ediliyor",
    "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 54,
+  "score": 60,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -129873,13 +129743,13 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
-  "matches": [],
-  "gaps": [
+  "matches": [
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "proje",
   "role_label": "Proje / uygulama",
   "sectors": [
@@ -129918,10 +129788,10 @@
   "category": "dusuk",
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: SolidWorks, Teknik resim, Excel / Office, Üretim süreçleri",
-   "Profilinde görünmüyor: AutoCAD, SAP / ERP"
+   "Örtüşen: SolidWorks, Teknik resim, AutoCAD, Excel / Office",
+   "Profilinde görünmüyor: SAP / ERP"
   ],
-  "score": 27,
+  "score": 34,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -129947,7 +129817,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -129965,11 +129835,11 @@
   "matches": [
    "SolidWorks",
    "Teknik resim",
+   "AutoCAD",
    "Excel / Office",
    "Üretim süreçleri"
   ],
   "gaps": [
-   "AutoCAD",
    "SAP / ERP"
   ],
   "role_family": "makine",
@@ -130583,10 +130453,9 @@
   "category": "dusuk",
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Excel / Office, Hidrolik / Pnömatik",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office, Hidrolik / Pnömatik"
   ],
-  "score": 5,
+  "score": 12,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -130604,7 +130473,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -130616,12 +130485,11 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office",
    "Hidrolik / Pnömatik"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Genel mühendislik",
   "sectors": [
@@ -130739,11 +130607,11 @@
   "category_reasons": [
    "3-5 yıl deneyim isteniyor",
    "Lisans mezunu kabul ediliyor",
-   "Örtüşen: SolidWorks, Modal/titreşim analizi, Teknik resim, Excel / Office",
+   "Örtüşen: SolidWorks, Modal/titreşim analizi, Teknik resim, AutoCAD",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, SAP / ERP"
+   "Profilinde görünmüyor: SAP / ERP"
   ],
-  "score": 62,
+  "score": 65,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -130773,7 +130641,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -130800,13 +130668,13 @@
    "SolidWorks",
    "Modal/titreşim analizi",
    "Teknik resim",
+   "AutoCAD",
    "Excel / Office",
    "Kök neden analizi",
    "Yalın üretim / Kaizen",
    "Hidrolik / Pnömatik"
   ],
   "gaps": [
-   "AutoCAD",
    "SAP / ERP"
   ],
   "role_family": "makine",
@@ -131736,7 +131604,7 @@
   "category_reasons": [
    "12-15 yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Farklı bir bölüm isteniyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD"
   ],
   "score": 0,
   "scored_by": "kural",
@@ -131756,13 +131624,13 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
-  "matches": [],
-  "gaps": [
+  "matches": [
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "tasarim",
   "role_label": "Tasarım",
   "sectors": [
@@ -132445,9 +132313,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD"
   ],
-  "score": 0,
+  "score": 5,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -132465,13 +132333,13 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
-  "matches": [],
-  "gaps": [
+  "matches": [
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Genel mühendislik",
   "sectors": [
@@ -133335,10 +133203,10 @@
   "category": "dusuk",
   "category_reasons": [
    "YL derecesi ve 3+ yıl deneyim birlikte isteniyor",
-   "Örtüşen: CAD / 3D modelleme, Kök neden analizi, Üretim süreçleri, Yalın üretim / Kaizen",
-   "Profilinde görünmüyor: AutoCAD, Creo / Pro-E, SAP / ERP, Six Sigma"
+   "Örtüşen: CAD / 3D modelleme, AutoCAD, Kök neden analizi, Üretim süreçleri",
+   "Profilinde görünmüyor: Creo / Pro-E, SAP / ERP, Six Sigma"
   ],
-  "score": 20,
+  "score": 26,
   "scored_by": "kural",
   "education": {
    "level": "yl_zorunlu",
@@ -133360,7 +133228,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Kök neden analizi",
@@ -133389,12 +133257,12 @@
   ],
   "matches": [
    "CAD / 3D modelleme",
+   "AutoCAD",
    "Kök neden analizi",
    "Üretim süreçleri",
    "Yalın üretim / Kaizen"
   ],
   "gaps": [
-   "AutoCAD",
    "Creo / Pro-E",
    "SAP / ERP",
    "Six Sigma"
@@ -133783,10 +133651,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Farklı bir bölüm isteniyor",
-   "Örtüşen: CAD / 3D modelleme",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: CAD / 3D modelleme, AutoCAD"
   ],
-  "score": 47,
+  "score": 54,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -133808,15 +133675,14 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
   "matches": [
-   "CAD / 3D modelleme"
-  ],
-  "gaps": [
+   "CAD / 3D modelleme",
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "cae",
   "role_label": "CAE / Analiz",
   "sectors": [
@@ -133857,10 +133723,10 @@
   "category_reasons": [
    "Başlangıç-orta (LinkedIn: Associate) deneyim isteniyor - staj ve projelerinle stretch",
    "Lisans mezunu kabul ediliyor",
-   "İlgili mühendislik bölümleri kabul ediliyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD",
+   "İlgili mühendislik bölümleri kabul ediliyor"
   ],
-  "score": 52,
+  "score": 58,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -133878,13 +133744,13 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
-  "matches": [],
-  "gaps": [
+  "matches": [
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "tasarim",
   "role_label": "Tasarım",
   "sectors": [
@@ -133992,10 +133858,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: İtalyanca",
-   "Örtüşen: Excel / Office",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office"
   ],
-  "score": 39,
+  "score": 45,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -134013,7 +133878,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -134025,10 +133890,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office"
   ],
   "gaps": [
-   "AutoCAD",
    "İtalyanca"
   ],
   "role_family": "genel",
@@ -134717,10 +134582,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Farklı bir bölüm isteniyor",
-   "Örtüşen: Excel / Office",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office"
   ],
-  "score": 0,
+  "score": 5,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -134738,7 +134602,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -134746,11 +134610,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "proje",
   "role_label": "Proje / uygulama",
   "sectors": [
@@ -136639,10 +136502,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Farklı bir bölüm isteniyor",
-   "Örtüşen: CAD / 3D modelleme",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: CAD / 3D modelleme, AutoCAD"
   ],
-  "score": 28,
+  "score": 35,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -136664,15 +136526,14 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
   "matches": [
-   "CAD / 3D modelleme"
-  ],
-  "gaps": [
+   "CAD / 3D modelleme",
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Genel mühendislik",
   "sectors": [
@@ -136711,10 +136572,9 @@
   "last_seen": "2026-11-29T12:06:59+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Örtüşen: Excel / Office",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office"
   ],
-  "score": 42,
+  "score": 48,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -136732,7 +136592,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -136740,11 +136600,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "tasarim",
   "role_label": "Tasarım",
   "sectors": [],
@@ -136781,9 +136640,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: Felemenkçe",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD"
   ],
-  "score": 36,
+  "score": 42,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -136801,16 +136660,17 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Felemenkçe",
     "have": false
    }
   ],
-  "matches": [],
+  "matches": [
+   "AutoCAD"
+  ],
   "gaps": [
-   "AutoCAD",
    "Felemenkçe"
   ],
   "role_family": "genel",
@@ -137862,9 +137722,9 @@
    "Lisans mezunu kabul ediliyor",
    "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, Sac metal"
+   "Profilinde görünmüyor: Sac metal"
   ],
-  "score": 94,
+  "score": 100,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -137898,7 +137758,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Sac metal",
@@ -137909,10 +137769,10 @@
    "SolidWorks",
    "CAD / 3D modelleme",
    "Teknik resim",
-   "Tolerans / GD&T"
+   "Tolerans / GD&T",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "Sac metal"
   ],
   "role_family": "tasarim",
@@ -138080,11 +137940,10 @@
   "category_reasons": [
    "2+ yıl deneyim isteniyor - staj ve projelerinle stretch",
    "Lisans mezunu kabul ediliyor",
-   "Örtüşen: Teknik resim, Tolerans / GD&T, Excel / Office, Üretim süreçleri",
-   "İlgili mühendislik bölümleri kabul ediliyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: Teknik resim, Tolerans / GD&T, AutoCAD, Excel / Office",
+   "İlgili mühendislik bölümleri kabul ediliyor"
   ],
-  "score": 64,
+  "score": 71,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -138110,7 +137969,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -138128,13 +137987,12 @@
   "matches": [
    "Teknik resim",
    "Tolerans / GD&T",
+   "AutoCAD",
    "Excel / Office",
    "Üretim süreçleri",
    "Yalın üretim / Kaizen"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "uretim",
   "role_label": "Üretim / proses",
   "sectors": [
@@ -138172,13 +138030,12 @@
   "last_seen": "2026-11-28T12:12:30+00:00",
   "category": "uygun",
   "category_reasons": [
-   "Alan: Üretim / proses",
+   "Örtüşen: AutoCAD",
    "Lisans mezunu kabul ediliyor",
    "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
-   "İlgili mühendislik bölümleri kabul ediliyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "İlgili mühendislik bölümleri kabul ediliyor"
   ],
-  "score": 57,
+  "score": 63,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -138196,13 +138053,13 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
-  "matches": [],
-  "gaps": [
+  "matches": [
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "uretim",
   "role_label": "Üretim / proses",
   "sectors": [
@@ -139965,13 +139822,13 @@
   "last_seen": "2026-12-20T09:40:06+00:00",
   "category": "dogrudan",
   "category_reasons": [
-   "Örtüşen: SolidWorks, CAD / 3D modelleme, Teknik resim, Excel / Office",
+   "Örtüşen: SolidWorks, CAD / 3D modelleme, Teknik resim, AutoCAD",
    "Lisans mezunu kabul ediliyor",
    "Deneyim şartı belirtilmemiş",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, PLM/PDM (Teamcenter, Windchill), Sac metal"
+   "Profilinde görünmüyor: PLM/PDM (Teamcenter, Windchill), Sac metal"
   ],
-  "score": 75,
+  "score": 78,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -140001,7 +139858,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -140028,12 +139885,12 @@
    "SolidWorks",
    "CAD / 3D modelleme",
    "Teknik resim",
+   "AutoCAD",
    "Excel / Office",
    "Talaşlı imalat / CNC",
    "Üretim süreçleri"
   ],
   "gaps": [
-   "AutoCAD",
    "PLM/PDM (Teamcenter, Windchill)",
    "Sac metal"
   ],
@@ -141900,9 +141757,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: İtalyanca",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD"
   ],
-  "score": 47,
+  "score": 54,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -141920,16 +141777,17 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "İtalyanca",
     "have": false
    }
   ],
-  "matches": [],
+  "matches": [
+   "AutoCAD"
+  ],
   "gaps": [
-   "AutoCAD",
    "İtalyanca"
   ],
   "role_family": "tasarim",
@@ -142596,10 +142454,9 @@
   "category": "dusuk",
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: SolidWorks, Excel / Office, Kök neden analizi",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: SolidWorks, AutoCAD, Excel / Office, Kök neden analizi"
   ],
-  "score": 22,
+  "score": 28,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -142621,7 +142478,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -142634,12 +142491,11 @@
   ],
   "matches": [
    "SolidWorks",
+   "AutoCAD",
    "Excel / Office",
    "Kök neden analizi"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -142679,10 +142535,9 @@
   "category": "dusuk",
   "category_reasons": [
    "12+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Excel / Office, Üretim süreçleri",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office, Üretim süreçleri"
   ],
-  "score": 14,
+  "score": 20,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -142700,7 +142555,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -142712,12 +142567,11 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office",
    "Üretim süreçleri"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -142757,11 +142611,10 @@
   "category_reasons": [
    "2-3 yıl deneyim isteniyor - staj ve projelerinle stretch",
    "Lisans mezunu kabul ediliyor",
-   "Örtüşen: CAD / 3D modelleme, Teknik resim, Excel / Office",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: CAD / 3D modelleme, Teknik resim, AutoCAD, Excel / Office",
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 66,
+  "score": 73,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -142787,7 +142640,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -142797,11 +142650,10 @@
   "matches": [
    "CAD / 3D modelleme",
    "Teknik resim",
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -143074,7 +142926,7 @@
   "role_label": "CAE / Analiz",
   "sectors": [
    "Otomotiv",
-   "Robotik / otomasyon"
+   "Üretim"
   ],
   "loc_tier": 1,
   "loc_label": "İstanbul",
@@ -143574,10 +143426,10 @@
   "category": "dusuk",
   "category_reasons": [
    "6+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Excel / Office, Kök neden analizi",
-   "Profilinde görünmüyor: AutoCAD, SAP / ERP"
+   "Örtüşen: AutoCAD, Excel / Office, Kök neden analizi",
+   "Profilinde görünmüyor: SAP / ERP"
   ],
-  "score": 11,
+  "score": 17,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -143595,7 +143447,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -143611,11 +143463,11 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office",
    "Kök neden analizi"
   ],
   "gaps": [
-   "AutoCAD",
    "SAP / ERP"
   ],
   "role_family": "makine",
@@ -144299,10 +144151,10 @@
   "category": "dusuk",
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: CAD / 3D modelleme",
-   "Profilinde görünmüyor: AutoCAD, SAP / ERP"
+   "Örtüşen: CAD / 3D modelleme, AutoCAD",
+   "Profilinde görünmüyor: SAP / ERP"
   ],
-  "score": 9,
+  "score": 16,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -144324,7 +144176,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "SAP / ERP",
@@ -144332,10 +144184,10 @@
    }
   ],
   "matches": [
-   "CAD / 3D modelleme"
+   "CAD / 3D modelleme",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "SAP / ERP"
   ],
   "role_family": "uretim",
@@ -144819,10 +144671,10 @@
   "category_reasons": [
    "Dil şartı: Felemenkçe",
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: SolidWorks, CAD / 3D modelleme",
-   "Profilinde görünmüyor: AutoCAD, Siemens NX, Creo / Pro-E, Inventor"
+   "Örtüşen: SolidWorks, CAD / 3D modelleme, AutoCAD",
+   "Profilinde görünmüyor: Siemens NX, Creo / Pro-E, Inventor"
   ],
-  "score": 0,
+  "score": 5,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -144848,7 +144700,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Siemens NX",
@@ -144869,10 +144721,10 @@
   ],
   "matches": [
    "SolidWorks",
-   "CAD / 3D modelleme"
+   "CAD / 3D modelleme",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "Siemens NX",
    "Creo / Pro-E",
    "Inventor",
@@ -144914,10 +144766,10 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: Felemenkçe",
-   "Örtüşen: SolidWorks",
-   "Profilinde görünmüyor: AutoCAD, CATIA, Inventor"
+   "Örtüşen: SolidWorks, AutoCAD",
+   "Profilinde görünmüyor: CATIA, Inventor"
   ],
-  "score": 53,
+  "score": 59,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -144939,7 +144791,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "CATIA",
@@ -144955,10 +144807,10 @@
    }
   ],
   "matches": [
-   "SolidWorks"
+   "SolidWorks",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "CATIA",
    "Inventor",
    "Felemenkçe"
@@ -146291,11 +146143,11 @@
   "category_reasons": [
    "Başlangıç-orta (LinkedIn: Associate) deneyim isteniyor - staj ve projelerinle stretch",
    "Lisans mezunu kabul ediliyor",
-   "Örtüşen: SolidWorks, CAD / 3D modelleme, Eklemeli imalat / 3D baskı, Prototip ve test",
+   "Örtüşen: SolidWorks, CAD / 3D modelleme, Eklemeli imalat / 3D baskı, AutoCAD",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, Fusion 360, Creo / Pro-E"
+   "Profilinde görünmüyor: Fusion 360, Creo / Pro-E"
   ],
-  "score": 77,
+  "score": 83,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -146321,7 +146173,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Fusion 360",
@@ -146343,11 +146195,11 @@
   "matches": [
    "SolidWorks",
    "CAD / 3D modelleme",
+   "AutoCAD",
    "Eklemeli imalat / 3D baskı",
    "Prototip ve test"
   ],
   "gaps": [
-   "AutoCAD",
    "Fusion 360",
    "Creo / Pro-E"
   ],
@@ -147969,10 +147821,10 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: Fransızca",
-   "Örtüşen: SolidWorks",
-   "Profilinde görünmüyor: AutoCAD, CATIA"
+   "Örtüşen: SolidWorks, AutoCAD",
+   "Profilinde görünmüyor: CATIA"
   ],
-  "score": 31,
+  "score": 37,
   "scored_by": "kural",
   "education": {
    "level": "yl_zorunlu",
@@ -147994,7 +147846,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "CATIA",
@@ -148006,10 +147858,10 @@
    }
   ],
   "matches": [
-   "SolidWorks"
+   "SolidWorks",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "CATIA",
    "Fransızca"
   ],
@@ -148186,13 +148038,12 @@
   "last_seen": "2026-11-27T12:42:08+00:00",
   "category": "uygun",
   "category_reasons": [
-   "Örtüşen: CAD / 3D modelleme",
+   "Örtüşen: CAD / 3D modelleme, AutoCAD",
    "Lisans mezunu kabul ediliyor",
    "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 68,
+  "score": 75,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -148214,15 +148065,14 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
   "matches": [
-   "CAD / 3D modelleme"
-  ],
-  "gaps": [
+   "CAD / 3D modelleme",
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -148811,9 +148661,9 @@
    "Dil şartı: İspanyolca",
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: SolidWorks, ANSYS, FEA/FEM, Statik/yapısal analiz",
-   "Profilinde görünmüyor: AutoCAD, Abaqus"
+   "Profilinde görünmüyor: Abaqus"
   ],
-  "score": 25,
+  "score": 28,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -148847,7 +148697,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Abaqus",
@@ -148862,10 +148712,10 @@
    "SolidWorks",
    "ANSYS",
    "FEA/FEM",
-   "Statik/yapısal analiz"
+   "Statik/yapısal analiz",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "Abaqus",
    "İspanyolca"
   ],
@@ -149792,9 +149642,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD"
   ],
-  "score": 16,
+  "score": 22,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -149812,13 +149662,13 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
-  "matches": [],
-  "gaps": [
+  "matches": [
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "tasarim",
   "role_label": "Tasarım",
   "sectors": [],
@@ -151503,10 +151353,10 @@
   "category": "dusuk",
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Excel / Office, Kök neden analizi, Üretim süreçleri, Yalın üretim / Kaizen",
-   "Profilinde görünmüyor: AutoCAD, CATIA, SAP / ERP, FMEA"
+   "Örtüşen: AutoCAD, Excel / Office, Kök neden analizi, Üretim süreçleri",
+   "Profilinde görünmüyor: CATIA, SAP / ERP, FMEA, APQP/PPAP"
   ],
-  "score": 13,
+  "score": 16,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -151524,7 +151374,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -151564,13 +151414,13 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office",
    "Kök neden analizi",
    "Üretim süreçleri",
    "Yalın üretim / Kaizen"
   ],
   "gaps": [
-   "AutoCAD",
    "CATIA",
    "SAP / ERP",
    "FMEA",
@@ -152121,10 +151971,9 @@
   "category": "dusuk",
   "category_reasons": [
    "8-10 yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Excel / Office",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office"
   ],
-  "score": 11,
+  "score": 17,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -152142,7 +151991,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -152150,11 +151999,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -153456,9 +153304,9 @@
    "Lisans mezunu kabul ediliyor",
    "Örtüşen: SolidWorks, CAD / 3D modelleme, Teknik resim, DFM",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, Creo / Pro-E, Python"
+   "Profilinde görünmüyor: Creo / Pro-E, Python"
   ],
-  "score": 74,
+  "score": 77,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -153488,7 +153336,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "DFM",
@@ -153507,10 +153355,10 @@
    "SolidWorks",
    "CAD / 3D modelleme",
    "Teknik resim",
+   "AutoCAD",
    "DFM"
   ],
   "gaps": [
-   "AutoCAD",
    "Creo / Pro-E",
    "Python"
   ],
@@ -153662,13 +153510,12 @@
   "last_seen": "2026-12-16T14:53:07+00:00",
   "category": "uygun",
   "category_reasons": [
-   "Örtüşen: Teknik resim, Excel / Office",
+   "Örtüşen: Teknik resim, AutoCAD, Excel / Office",
    "Lisans mezunu kabul ediliyor",
    "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 72,
+  "score": 78,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -153690,7 +153537,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -153699,11 +153546,10 @@
   ],
   "matches": [
    "Teknik resim",
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -154402,10 +154248,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Farklı bir bölüm isteniyor",
-   "Örtüşen: CAD / 3D modelleme",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: CAD / 3D modelleme, AutoCAD"
   ],
-  "score": 45,
+  "score": 52,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -154427,15 +154272,14 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
   "matches": [
-   "CAD / 3D modelleme"
-  ],
-  "gaps": [
+   "CAD / 3D modelleme",
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "tasarim",
   "role_label": "Tasarım",
   "sectors": [],
@@ -154543,11 +154387,11 @@
   "category_reasons": [
    "3+ yıl deneyim isteniyor",
    "Lisans veya YL kabul ediliyor - YL'n artı",
-   "Örtüşen: SolidWorks, CAD / 3D modelleme, Teknik resim, Üretim süreçleri",
+   "Örtüşen: SolidWorks, CAD / 3D modelleme, Teknik resim, AutoCAD",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, Kaynak teknolojisi"
+   "Profilinde görünmüyor: Kaynak teknolojisi"
   ],
-  "score": 71,
+  "score": 74,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -154577,7 +154421,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Üretim süreçleri",
@@ -154596,11 +154440,11 @@
    "SolidWorks",
    "CAD / 3D modelleme",
    "Teknik resim",
+   "AutoCAD",
    "Üretim süreçleri",
    "Prototip ve test"
   ],
   "gaps": [
-   "AutoCAD",
    "Kaynak teknolojisi"
   ],
   "role_family": "arge",
@@ -154645,9 +154489,9 @@
    "Lisans veya YL kabul ediliyor - YL'n artı",
    "Örtüşen: ANSYS, FEA/FEM, CAD / 3D modelleme, Teknik resim",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, CATIA, Kaynak teknolojisi"
+   "Profilinde görünmüyor: CATIA, Kaynak teknolojisi"
   ],
-  "score": 82,
+  "score": 85,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -154681,7 +154525,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "DFM",
@@ -154705,11 +154549,11 @@
    "FEA/FEM",
    "CAD / 3D modelleme",
    "Teknik resim",
+   "AutoCAD",
    "DFM",
    "Talaşlı imalat / CNC"
   ],
   "gaps": [
-   "AutoCAD",
    "CATIA",
    "Kaynak teknolojisi"
   ],
@@ -154752,11 +154596,11 @@
   "last_seen": "2026-12-12T18:27:14+00:00",
   "category": "uygun",
   "category_reasons": [
-   "Örtüşen: CAD / 3D modelleme, Teknik resim, Tolerans / GD&T, Kök neden analizi",
+   "Örtüşen: CAD / 3D modelleme, Teknik resim, Tolerans / GD&T, AutoCAD",
    "Deneyim şartı belirtilmemiş",
-   "Profilinde görünmüyor: AutoCAD, CATIA, FMEA, APQP/PPAP"
+   "Profilinde görünmüyor: CATIA, FMEA, APQP/PPAP, Six Sigma"
   ],
-  "score": 61,
+  "score": 64,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -154786,7 +154630,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Kök neden analizi",
@@ -154817,11 +154661,11 @@
    "CAD / 3D modelleme",
    "Teknik resim",
    "Tolerans / GD&T",
+   "AutoCAD",
    "Kök neden analizi",
    "Üretim süreçleri"
   ],
   "gaps": [
-   "AutoCAD",
    "CATIA",
    "FMEA",
    "APQP/PPAP",
@@ -155237,9 +155081,9 @@
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: SolidWorks, CAD / 3D modelleme, Teknik resim, Eklemeli imalat / 3D baskı",
-   "Profilinde görünmüyor: AutoCAD, Creo / Pro-E, PLM/PDM (Teamcenter, Windchill)"
+   "Profilinde görünmüyor: Creo / Pro-E, PLM/PDM (Teamcenter, Windchill)"
   ],
-  "score": 35,
+  "score": 38,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -155273,7 +155117,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Eklemeli imalat / 3D baskı",
@@ -155301,13 +155145,13 @@
    "CAD / 3D modelleme",
    "Teknik resim",
    "Tolerans / GD&T",
+   "AutoCAD",
    "Eklemeli imalat / 3D baskı",
    "DFM",
    "Üretim süreçleri",
    "Prototip ve test"
   ],
   "gaps": [
-   "AutoCAD",
    "Creo / Pro-E",
    "PLM/PDM (Teamcenter, Windchill)"
   ],
@@ -155539,11 +155383,11 @@
   "category_reasons": [
    "Başlangıç-orta (LinkedIn: Associate) deneyim isteniyor - staj ve projelerinle stretch",
    "YL derecesi isteniyor - YL'n devam ediyor",
-   "Örtüşen: FEA/FEM, DFM, Prototip ve test, Hidrolik / Pnömatik",
+   "Örtüşen: FEA/FEM, DFM, AutoCAD, Prototip ve test",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, Siemens NX, CATIA, Creo / Pro-E"
+   "Profilinde görünmüyor: Siemens NX, CATIA, Creo / Pro-E, Inventor"
   ],
-  "score": 58,
+  "score": 61,
   "scored_by": "kural",
   "education": {
    "level": "yl_zorunlu",
@@ -155565,7 +155409,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Siemens NX",
@@ -155602,12 +155446,12 @@
   ],
   "matches": [
    "FEA/FEM",
+   "AutoCAD",
    "DFM",
    "Prototip ve test",
    "Hidrolik / Pnömatik"
   ],
   "gaps": [
-   "AutoCAD",
    "Siemens NX",
    "CATIA",
    "Creo / Pro-E",
@@ -155878,7 +155722,8 @@
   "category_reasons": [
    "Dil şartı: Felemenkçe",
    "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon",
-   "Profilinde görünmüyor: AutoCAD, Siemens NX"
+   "Örtüşen: AutoCAD",
+   "Profilinde görünmüyor: Siemens NX"
   ],
   "score": 0,
   "scored_by": "kural",
@@ -155898,7 +155743,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Siemens NX",
@@ -155909,9 +155754,10 @@
     "have": false
    }
   ],
-  "matches": [],
+  "matches": [
+   "AutoCAD"
+  ],
   "gaps": [
-   "AutoCAD",
    "Siemens NX",
    "Felemenkçe"
   ],
@@ -160241,8 +160087,7 @@
   "category_reasons": [
    "8+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Farklı bir bölüm isteniyor",
-   "Örtüşen: Excel / Office",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office"
   ],
   "score": 0,
   "scored_by": "kural",
@@ -160262,7 +160107,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -160270,11 +160115,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "tasarim",
   "role_label": "Tasarım",
   "sectors": [
@@ -160642,9 +160486,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD"
   ],
-  "score": 7,
+  "score": 14,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -160662,13 +160506,13 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
-  "matches": [],
-  "gaps": [
+  "matches": [
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -160706,13 +160550,12 @@
   "last_seen": "2026-12-09T17:02:12+00:00",
   "category": "uygun",
   "category_reasons": [
-   "Alan: Makine mühendisliği",
+   "Örtüşen: AutoCAD",
    "Lisans mezunu kabul ediliyor",
    "Deneyim şartı belirtilmemiş",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 49,
+  "score": 56,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -160730,13 +160573,13 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
-  "matches": [],
-  "gaps": [
+  "matches": [
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -160776,9 +160619,9 @@
   "category_reasons": [
    "Pozisyon alanı profille zayıf örtüşüyor",
    "Örtüşen: SolidWorks, CAD / 3D modelleme, Teknik resim, Tolerans / GD&T",
-   "Profilinde görünmüyor: AutoCAD, Inventor, PLC / otomasyon"
+   "Profilinde görünmüyor: Inventor, PLC / otomasyon"
   ],
-  "score": 56,
+  "score": 59,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -160812,7 +160655,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Talaşlı imalat / CNC",
@@ -160840,12 +160683,12 @@
    "CAD / 3D modelleme",
    "Teknik resim",
    "Tolerans / GD&T",
+   "AutoCAD",
    "Talaşlı imalat / CNC",
    "Üretim süreçleri",
    "Hidrolik / Pnömatik"
   ],
   "gaps": [
-   "AutoCAD",
    "Inventor",
    "PLC / otomasyon"
   ],
@@ -160959,9 +160802,10 @@
   "category": "dusuk",
   "category_reasons": [
    "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon",
-   "Profilinde görünmüyor: AutoCAD, Inventor"
+   "Örtüşen: AutoCAD",
+   "Profilinde görünmüyor: Inventor"
   ],
-  "score": 13,
+  "score": 19,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -160979,16 +160823,17 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Inventor",
     "have": false
    }
   ],
-  "matches": [],
+  "matches": [
+   "AutoCAD"
+  ],
   "gaps": [
-   "AutoCAD",
    "Inventor"
   ],
   "role_family": "tasarim",
@@ -161028,13 +160873,12 @@
   "last_seen": "2026-12-08T14:48:51+00:00",
   "category": "dogrudan",
   "category_reasons": [
-   "Alan: CAE / Analiz",
+   "Örtüşen: AutoCAD",
    "Lisans yeterli, YL tercih sebebi - YL'n devam ediyor",
    "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
-   "İlgili mühendislik bölümleri kabul ediliyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "İlgili mühendislik bölümleri kabul ediliyor"
   ],
-  "score": 69,
+  "score": 76,
   "scored_by": "kural",
   "education": {
    "level": "yl_tercih",
@@ -161052,13 +160896,13 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
-  "matches": [],
-  "gaps": [
+  "matches": [
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "cae",
   "role_label": "CAE / Analiz",
   "sectors": [],
@@ -163947,11 +163791,11 @@
   "last_seen": "2026-12-10T18:27:25+00:00",
   "category": "uygun",
   "category_reasons": [
-   "Örtüşen: SolidWorks, Teknik resim, Excel / Office, Kök neden analizi",
+   "Örtüşen: SolidWorks, Teknik resim, AutoCAD, Excel / Office",
    "Lisans mezunu kabul ediliyor",
    "Deneyim şartı belirtilmemiş",
    "İlgili mühendislik bölümleri kabul ediliyor",
-   "Profilinde görünmüyor: AutoCAD, CATIA, SAP / ERP, FMEA"
+   "Profilinde görünmüyor: CATIA, SAP / ERP, FMEA, APQP/PPAP"
   ],
   "score": 60,
   "scored_by": "kural",
@@ -163979,7 +163823,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -164013,6 +163857,7 @@
   "matches": [
    "SolidWorks",
    "Teknik resim",
+   "AutoCAD",
    "Excel / Office",
    "Kök neden analizi",
    "Talaşlı imalat / CNC",
@@ -164020,7 +163865,6 @@
    "Yalın üretim / Kaizen"
   ],
   "gaps": [
-   "AutoCAD",
    "CATIA",
    "SAP / ERP",
    "FMEA",
@@ -165109,13 +164953,13 @@
   "last_seen": "2026-12-27T10:40:30+00:00",
   "category": "uygun",
   "category_reasons": [
-   "Örtüşen: SolidWorks, Üretim süreçleri, Yalın üretim / Kaizen",
+   "Örtüşen: SolidWorks, AutoCAD, Üretim süreçleri, Yalın üretim / Kaizen",
    "Lisans mezunu kabul ediliyor",
    "Deneyim şartı belirtilmemiş",
    "İlgili mühendislik bölümleri kabul ediliyor",
-   "Profilinde görünmüyor: AutoCAD, CATIA, Six Sigma"
+   "Profilinde görünmüyor: CATIA, Six Sigma"
   ],
-  "score": 55,
+  "score": 61,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -165137,7 +164981,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Üretim süreçleri",
@@ -165158,11 +165002,11 @@
   ],
   "matches": [
    "SolidWorks",
+   "AutoCAD",
    "Üretim süreçleri",
    "Yalın üretim / Kaizen"
   ],
   "gaps": [
-   "AutoCAD",
    "CATIA",
    "Six Sigma"
   ],
@@ -165732,10 +165576,9 @@
   "category": "dusuk",
   "category_reasons": [
    "10+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: CAD / 3D modelleme, Excel / Office",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: CAD / 3D modelleme, AutoCAD, Excel / Office"
   ],
-  "score": 25,
+  "score": 32,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -165757,7 +165600,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -165766,11 +165609,10 @@
   ],
   "matches": [
    "CAD / 3D modelleme",
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "arge",
   "role_label": "Ar-Ge",
   "sectors": [
@@ -165811,10 +165653,9 @@
   "category": "dusuk",
   "category_reasons": [
    "1+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Excel / Office",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office"
   ],
-  "score": 0,
+  "score": 5,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -165832,7 +165673,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -165840,11 +165681,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "proje",
   "role_label": "Teknik satış",
   "sectors": [
@@ -166343,10 +166183,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Çalışma izni / vatandaşlık şartı (vize sponsorluğu yok)",
-   "Örtüşen: CAD / 3D modelleme, Excel / Office",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: CAD / 3D modelleme, AutoCAD, Excel / Office"
   ],
-  "score": 65,
+  "score": 72,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -166368,7 +166207,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -166377,11 +166216,10 @@
   ],
   "matches": [
    "CAD / 3D modelleme",
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Genel mühendislik",
   "sectors": [
@@ -167135,10 +166973,10 @@
   "category": "dusuk",
   "category_reasons": [
    "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Teknik resim, Excel / Office, Üretim süreçleri",
-   "Profilinde görünmüyor: AutoCAD, Creo / Pro-E, Six Sigma"
+   "Örtüşen: Teknik resim, AutoCAD, Excel / Office, Üretim süreçleri",
+   "Profilinde görünmüyor: Creo / Pro-E, Six Sigma"
   ],
-  "score": 13,
+  "score": 19,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -167160,7 +166998,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -167181,11 +167019,11 @@
   ],
   "matches": [
    "Teknik resim",
+   "AutoCAD",
    "Excel / Office",
    "Üretim süreçleri"
   ],
   "gaps": [
-   "AutoCAD",
    "Creo / Pro-E",
    "Six Sigma"
   ],
@@ -168308,13 +168146,13 @@
   "last_seen": "2026-12-11T20:00:41+00:00",
   "category": "uygun",
   "category_reasons": [
-   "Örtüşen: CAD / 3D modelleme, DFM, Üretim süreçleri",
+   "Örtüşen: CAD / 3D modelleme, DFM, AutoCAD, Üretim süreçleri",
    "Lisans mezunu kabul ediliyor",
    "Deneyim şartı belirtilmemiş",
    "İlgili mühendislik bölümleri kabul ediliyor",
-   "Profilinde görünmüyor: AutoCAD, Siemens NX, FMEA, Sac metal"
+   "Profilinde görünmüyor: Siemens NX, FMEA, Sac metal"
   ],
-  "score": 57,
+  "score": 63,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -168336,7 +168174,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Siemens NX",
@@ -168361,11 +168199,11 @@
   ],
   "matches": [
    "CAD / 3D modelleme",
+   "AutoCAD",
    "DFM",
    "Üretim süreçleri"
   ],
   "gaps": [
-   "AutoCAD",
    "Siemens NX",
    "FMEA",
    "Sac metal"
@@ -168711,10 +168549,9 @@
   "category": "dusuk",
   "category_reasons": [
    "7+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Excel / Office",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office"
   ],
-  "score": 11,
+  "score": 17,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -168732,7 +168569,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -168740,11 +168577,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -170786,10 +170622,9 @@
   "category": "dusuk",
   "category_reasons": [
    "10+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Excel / Office, Hidrolik / Pnömatik",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD, Excel / Office, Hidrolik / Pnömatik"
   ],
-  "score": 14,
+  "score": 20,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -170807,7 +170642,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -170819,12 +170654,11 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office",
    "Hidrolik / Pnömatik"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "uretim",
   "role_label": "Üretim / proses",
   "sectors": [
@@ -170935,13 +170769,12 @@
   "last_seen": "2026-12-24T10:31:27+00:00",
   "category": "uygun",
   "category_reasons": [
-   "Örtüşen: Teknik resim, Talaşlı imalat / CNC",
+   "Örtüşen: Teknik resim, AutoCAD, Talaşlı imalat / CNC",
    "Lisans mezunu kabul ediliyor",
    "Deneyim şartı belirtilmemiş",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 61,
+  "score": 67,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -170963,7 +170796,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Talaşlı imalat / CNC",
@@ -170972,11 +170805,10 @@
   ],
   "matches": [
    "Teknik resim",
+   "AutoCAD",
    "Talaşlı imalat / CNC"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -171708,11 +171540,11 @@
   "category": "stretch",
   "category_reasons": [
    "YL derecesi isteniyor - YL'n devam ediyor",
-   "Örtüşen: ANSYS, FEA/FEM, Teknik resim, Excel / Office",
+   "Örtüşen: ANSYS, FEA/FEM, Teknik resim, AutoCAD",
    "İlgili mühendislik bölümleri kabul ediliyor",
-   "Profilinde görünmüyor: AutoCAD, Inventor, CFD"
+   "Profilinde görünmüyor: Inventor, CFD"
   ],
-  "score": 60,
+  "score": 66,
   "scored_by": "kural",
   "education": {
    "level": "yl_zorunlu",
@@ -171742,7 +171574,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -171761,10 +171593,10 @@
    "ANSYS",
    "FEA/FEM",
    "Teknik resim",
+   "AutoCAD",
    "Excel / Office"
   ],
   "gaps": [
-   "AutoCAD",
    "Inventor",
    "CFD"
   ],
@@ -172471,9 +172303,9 @@
   "category_reasons": [
    "3+ yıl deneyim isteniyor",
    "Örtüşen: SolidWorks, Teknik resim, DFM, Tolerans / GD&T",
-   "Profilinde görünmüyor: AutoCAD, Kaynak teknolojisi"
+   "Profilinde görünmüyor: Kaynak teknolojisi"
   ],
-  "score": 57,
+  "score": 60,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -172503,7 +172335,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "DFM",
@@ -172530,13 +172362,13 @@
    "SolidWorks",
    "Teknik resim",
    "Tolerans / GD&T",
+   "AutoCAD",
    "DFM",
    "Talaşlı imalat / CNC",
    "Üretim süreçleri",
    "Yalın üretim / Kaizen"
   ],
   "gaps": [
-   "AutoCAD",
    "Kaynak teknolojisi"
   ],
   "role_family": "uretim",
@@ -173368,13 +173200,12 @@
   "last_seen": "2026-12-26T10:11:08+00:00",
   "category": "uygun",
   "category_reasons": [
-   "Örtüşen: Excel / Office",
+   "Örtüşen: AutoCAD, Excel / Office",
    "Lisans veya YL kabul ediliyor - YL'n artı",
    "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 57,
+  "score": 63,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -173392,7 +173223,7 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -173400,11 +173231,10 @@
    }
   ],
   "matches": [
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Genel mühendislik",
   "sectors": [
@@ -173442,10 +173272,10 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: Fransızca",
-   "Örtüşen: SolidWorks",
-   "Profilinde görünmüyor: AutoCAD, Inventor"
+   "Örtüşen: SolidWorks, AutoCAD",
+   "Profilinde görünmüyor: Inventor"
   ],
-  "score": 25,
+  "score": 32,
   "scored_by": "kural",
   "education": {
    "level": "yl_zorunlu",
@@ -173467,7 +173297,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Inventor",
@@ -173479,10 +173309,10 @@
    }
   ],
   "matches": [
-   "SolidWorks"
+   "SolidWorks",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "Inventor",
    "Fransızca"
   ],
@@ -176219,13 +176049,13 @@
   "last_seen": "2026-11-27T12:42:08+00:00",
   "category": "dogrudan",
   "category_reasons": [
-   "Örtüşen: CAD / 3D modelleme",
+   "Örtüşen: CAD / 3D modelleme, AutoCAD",
    "Lisans mezunu kabul ediliyor",
    "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, Inventor"
+   "Profilinde görünmüyor: Inventor"
   ],
-  "score": 74,
+  "score": 80,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -176247,7 +176077,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Inventor",
@@ -176255,10 +176085,10 @@
    }
   ],
   "matches": [
-   "CAD / 3D modelleme"
+   "CAD / 3D modelleme",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "Inventor"
   ],
   "role_family": "tasarim",
@@ -177774,10 +177604,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Farklı bir bölüm isteniyor",
-   "Örtüşen: CAD / 3D modelleme",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: CAD / 3D modelleme, AutoCAD"
   ],
-  "score": 37,
+  "score": 43,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -177799,15 +177628,14 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
   "matches": [
-   "CAD / 3D modelleme"
-  ],
-  "gaps": [
+   "CAD / 3D modelleme",
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "cae",
   "role_label": "CAE / Analiz",
   "sectors": [
@@ -178800,13 +178628,12 @@
   "last_seen": "2026-12-16T14:53:07+00:00",
   "category": "dogrudan",
   "category_reasons": [
-   "Örtüşen: CAD / 3D modelleme, Teknik resim, Excel / Office",
+   "Örtüşen: CAD / 3D modelleme, Teknik resim, AutoCAD, Excel / Office",
    "Lisans mezunu kabul ediliyor",
    "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
-   "İlgili mühendislik bölümleri kabul ediliyor",
-   "Profilinde görünmüyor: AutoCAD"
+   "İlgili mühendislik bölümleri kabul ediliyor"
   ],
-  "score": 87,
+  "score": 94,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -178832,7 +178659,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -178842,11 +178669,10 @@
   "matches": [
    "CAD / 3D modelleme",
    "Teknik resim",
+   "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "AutoCAD"
-  ],
+  "gaps": [],
   "role_family": "cae",
   "role_label": "CAE / Analiz",
   "sectors": [
@@ -180261,13 +180087,13 @@
   "last_seen": "2026-12-16T14:53:07+00:00",
   "category": "uygun",
   "category_reasons": [
-   "Alan: Proje / uygulama",
+   "Örtüşen: AutoCAD",
    "Lisans mezunu kabul ediliyor",
    "Deneyim: 0-5 yıl - yeni mezun olarak uygun",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: AutoCAD, CFD"
+   "Profilinde görünmüyor: CFD"
   ],
-  "score": 51,
+  "score": 57,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -180285,16 +180111,17 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "CFD",
     "have": false
    }
   ],
-  "matches": [],
+  "matches": [
+   "AutoCAD"
+  ],
   "gaps": [
-   "AutoCAD",
    "CFD"
   ],
   "role_family": "proje",
@@ -181749,8 +181576,8 @@
   "category": "dusuk",
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Statik/yapısal analiz",
-   "Profilinde görünmüyor: AutoCAD, Python"
+   "Örtüşen: Statik/yapısal analiz, AutoCAD",
+   "Profilinde görünmüyor: Python"
   ],
   "score": 0,
   "scored_by": "kural",
@@ -181774,7 +181601,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Python",
@@ -181782,10 +181609,10 @@
    }
   ],
   "matches": [
-   "Statik/yapısal analiz"
+   "Statik/yapısal analiz",
+   "AutoCAD"
   ],
   "gaps": [
-   "AutoCAD",
    "Python"
   ],
   "role_family": "genel",
@@ -182305,9 +182132,9 @@
   "category": "dusuk",
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Profilinde görünmüyor: AutoCAD"
+   "Örtüşen: AutoCAD"
   ],
-  "score": 7,
+  "score": 14,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -182325,13 +182152,13 @@
   "requirements": [
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    }
   ],
-  "matches": [],
-  "gaps": [
+  "matches": [
    "AutoCAD"
   ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -182440,9 +182267,9 @@
    "Lisans mezunu kabul ediliyor",
    "Örtüşen: SolidWorks, FEA/FEM, CAD / 3D modelleme, Teknik resim",
    "İlgili mühendislik bölümleri kabul ediliyor",
-   "Profilinde görünmüyor: AutoCAD, Abaqus"
+   "Profilinde görünmüyor: Abaqus"
   ],
-  "score": 67,
+  "score": 71,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -182476,7 +182303,7 @@
    },
    {
     "label": "AutoCAD",
-    "have": false
+    "have": true
    },
    {
     "label": "Excel / Office",
@@ -182496,11 +182323,11 @@
    "FEA/FEM",
    "CAD / 3D modelleme",
    "Teknik resim",
+   "AutoCAD",
    "Excel / Office",
    "Prototip ve test"
   ],
   "gaps": [
-   "AutoCAD",
    "Abaqus"
   ],
   "role_family": "tasarim",

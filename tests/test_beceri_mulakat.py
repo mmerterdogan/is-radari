@@ -27,9 +27,9 @@ APPLIED = {"tarih": "2026-12-01", "tur": "basvuru", "sirket": "Örnek Makina", "
 
 # ---- skills
 def test_missing_skills_are_counted_by_how_hard_they_are_asked():
-    jobs = [ad(1, "AutoCAD is required."), ad(2, "AutoCAD is required. CATIA is required."), ad(3, "Python is a plus.")]
+    jobs = [ad(1, "Inventor is required."), ad(2, "Inventor is required. CATIA is required."), ad(3, "Python is a plus.")]
     rows = {r["beceri"]: r for r in beceri.measure(jobs)["satirlar"]}
-    assert (rows["autocad"]["gecen"], rows["autocad"]["zorunlu"], rows["autocad"]["tek"]) == (2, 2, 1)
+    assert (rows["inventor"]["gecen"], rows["inventor"]["zorunlu"], rows["inventor"]["tek"]) == (2, 2, 1)
     assert rows["python"]["zorunlu"] == 0 and "solidworks" not in rows
 
 

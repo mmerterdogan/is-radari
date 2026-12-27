@@ -9,9 +9,9 @@ profile:
     - "Yüksek lisans: Makine Mühendisliği (tezli), İstanbul Üniversitesi-Cerrahpaşa (2026-devam ediyor)"
   # Profilinde olan beceriler (radar/match.py > SKILLS içindeki anahtarlar). İlanlarda bunlar "✓ var" görünür,
   # listede olmayan araçlar "profilinde görünmüyor" olarak gösterilir. Yeni bir şey öğrendiğinde ekle.
-  skills: [solidworks, ansys, fea, statik, modal, topoloji, cad, teknik_resim, tolerans,
+  skills: [solidworks, autocad, ansys, fea, statik, modal, topoloji, cad, teknik_resim, tolerans,
            matlab, excel, eklemeli, dfm, rca, cnc, uretim, prototip, ingilizce, hidrolik, enjeksiyon, lean]
-  # AutoCAD ve Fusion 360 bilerek yok (kullanıcı kararı, 2026-12-27).
+  # AutoCAD kullanıcı teyidiyle eklendi (2026-12-27). Fusion 360, NX ve CATIA bilerek yok.
   # CV'de geçmeyen, senden teyit bekleyen beceriler: uygunluk sınıfında (radar/uygunluk.py) "var" sayılmaz.
   # Gerçekten kullanabiliyorsan CV'ye ekleyip buradan sil, değilse skills listesinden de çıkar.
   unconfirmed: []
