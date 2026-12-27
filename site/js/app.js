@@ -1410,6 +1410,7 @@ function renderCompanies() {
 // Weekly company news (cloud routine) and the salary table. Both are web-sourced text, shown escaped.
 const webLink = (u, label) => (/^https:\/\//.test(u || "") ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(label)}</a>` : esc(label));
 async function loadMarket() {
+  if (!$("#signals") || !$("#salaries")) return;   // an older cached page
   const get = async (f) => { try { return await (await fetch(f, { cache: "no-store" })).json(); } catch { return null; } };
   const [sig, pay] = await Promise.all([get("sinyaller.json"), get("maaslar.json")]);
   const fresh = (sig?.sinyaller || []).filter((s) => daysAgo(s.eklendi) <= 90).sort((a, b) => b.eklendi.localeCompare(a.eklendi));
