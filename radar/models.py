@@ -66,7 +66,7 @@ class Job:
     @property
     def easy_apply(self) -> bool:
         """LinkedIn Easy Apply only: the ad was not found on the company's own site."""
-        return self.extra.get("apply") == "easy" and not self.extra.get("site_id")
+        return self.extra.get("apply") == "easy" and not self.extra.get("site_id") and not self.extra.get("linkedin_url")
 
     def to_dict(self) -> dict:
         d = asdict(self)

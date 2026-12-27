@@ -15,13 +15,13 @@ linkedin:
   tarih: 2026-12-27
   kaynak: https://www.linkedin.com/help/linkedin/answer/a1341387
   not: >-
-    LinkedIn kazımayı ve işlem otomasyonunu yasaklıyor, hesabı kısıtlayabilir. Girişsiz ilan okuma ve onaylı ilanın
-    linkini izleme, riski bilerek verilmiş kullanıcı kararı (2026-12-27).
+    LinkedIn kazımayı ve işlem otomasyonunu yasaklıyor, hesabı kısıtlayabilir. Girişsiz ilan okuma, riski bilerek
+    verilmiş kullanıcı kararı (2026-12-27). Hesapla otomatik giriş yapılmaz.
   sinir: { gunluk: 5, ara_saniye: 120 }     # hesapla açılan ilan sayfası
   islem:
     ilan_okuma: ALLOWED                     # girişsiz, hesaba bağlı değil, 429'da durur
     alarm_maili: ALLOWED                    # kullanıcının kendi posta kutusu
-    basvuru: REQUIRES_APPROVAL              # yalnız "Başvur" linkini izleyip şirket sitesine geçmek
+    basvuru: MANUAL_ONLY                    # hesapla otomatik giriş yok (kullanıcı kararı, 2026-12-27, ikinci karar)
     kolay_basvuru: MANUAL_ONLY
     mesaj: MANUAL_ONLY
     baglanti_istegi: MANUAL_ONLY

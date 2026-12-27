@@ -5,7 +5,7 @@ Canlı site: https://mmerterdogan.github.io/is-radari/ (repo public).
 
 ## Akış
 
-GitHub Actions `daily.yml` her gün 05:00 UTC (08:00 TR): testler → `python -m radar run` → `data/` ve `site/data.json` bot tarafından commit'lenir → `deploy.yml` Pages'e yayınlar → Telegram özeti.
+GitHub Actions `daily.yml` her gün 03:17 UTC (06:17 TR): testler → `python -m radar run` → `data/` ve `site/data.json` bot tarafından commit'lenir → `deploy.yml` Pages'e yayınlar → Telegram özeti.
 
 ## Kod haritası
 
@@ -20,7 +20,8 @@ GitHub Actions `daily.yml` her gün 05:00 UTC (08:00 TR): testler → `python -m
 - `config.yaml` — profil, arama sorguları, filtreler, hedef şirketler, model ayarları
 - `cv/cv.md` — CV'nin herkese açık kaynak metni (ön yazı, LLM değerlendirmesi, CV uyum kontrolü kullanır)
 - `radar/uygunluk.py` — `match.py` alanlarının üstüne A/B/C/D/E/U sınıfı, kesin engeller, zorunlu/tercih şart tablosu. CV'de olmayan ama yakın araç "aktarılabilir" görünür, "var" görünmez. `config.yaml > profile.unconfirmed` CV'de olmayan becerileri dışarıda tutar.
-- `platformlar.yaml` + `radar/politika.py` — platform başına işlem izinleri, kaynağı ve tarihi. Tabloda olmayan ya da `UNKNOWN` işlem yapılmaz. Tablo yalnız kullanıcı kararıyla değişir. LinkedIn'de hesapla yalnız onaylı ilanın "Başvur" linki izlenir: günde 5, aralarında 2 dk, doğrulama çıkarsa o gün durur.
+- `platformlar.yaml` + `radar/politika.py` — platform başına işlem izinleri, kaynağı ve tarihi. Tabloda olmayan ya da `UNKNOWN` işlem yapılmaz. Tablo yalnız kullanıcı kararıyla değişir. **LinkedIn kullanıcı hesabıyla otomatik açılmaz** (`basvuru: MANUAL_ONLY`, kullanıcı kararı, 2026-12-27). Girişsiz ilan taraması sürer.
+- `radar/sirket_linki.py`: onaylı LinkedIn ilanı için şirketin kendi sayfası (web araması ayrı, yalnız web aracı olan koşu). Kod aynı şirket, başlık ve şehri doğrulamadan adres kullanılmaz (`cv/ozel/oto/sirket_linki.json`), doğrulanamayan ilan kullanıcıya kalır.
 - `radar/kariyer.py` — İdeal/Güçlü/Hızlı kolu (kuyruk payı `config.yaml > basvuru.kollar`, kota boş ilanla doldurulmaz) ve kariyer puanı. Bilinmeyen boyut puana katılmaz, `bilgi` bilinen ağırlık yüzdesidir, işe alınma olasılığı değildir.
 - `bot/` + `radar/uzak.py` + `.github/workflows/bot.yml` — Telegram onay botu (tarama bildirimlerinin botundan ayrı: `BASVURU_BOT_*` secret'ları). Özel repo `is-radari-state` üzerinden konuşurlar: `ozet.json` bilgisayardan, `istekler.json` ve `bot.json` bottan. Onay kodu 72 saat, tek kullanımlık ve CV sürümüne bağlı, bilgisayarda yeniden doğrulanır. Durum reposu okunamazsa gönderim yapılmaz. Bot loguna ilan ya da mesaj içeriği yazma (repo public). Yerelde Görev Zamanlayıcı "Is Radari - onay botu" 5 dakikada bir `bot/yerel.py` çalıştırır (token `cv/ozel/bot.env`), Actions yalnız yedek.
 - `radar/islem.py` — her gönderim ayrı koşu ve ayrı işlem kimliği, tarayıcı açılmadan diske yazılır. Yarım kalan ya da cevapsız koşu "belirsiz" olur ve tekrar gönderilmez, teyit maili ya da yeni onay çözer. Aynı anda tek koşu (kilit).
@@ -55,6 +56,7 @@ python -m radar cevaplar [--onayla ALAN ...]  # kritik form cevaplarının kayna
 python -m radar temas [--yazdim|--istemedi KİŞİ] [--ice-aktar DOSYA]  # bağlantı isteği önerileri
 python -m radar dur | devam                # yerel koşuları durdur (mail, CV, gönderim), Telegram: /dur /devam
 python -m radar izin [platform] [--al|--dur]  # izin tablosu, LinkedIn günlük hakkı
+python -m radar sirketlink [ilan adres]     # LinkedIn ilanının şirket sayfası: listele ya da doğrulayıp kaydet
 python -m radar uygunluk <ilan>            # A-E/U sınıfı, engel, şart tablosu, CV, işe alımcı
 python -m radar cvkontrol [klasor]         # PDF'leri 5 okuyucuyla aç, eksik alan ve dayanaksız iddia ara
 python -m radar cv <ilan> | --yeni | --temel   # ilana özel CV (çıktı: cv/ozel/cv.yaml > cikti_klasoru)
@@ -74,6 +76,6 @@ npm run dev                               # siteyi localhost:8788'de aç
 - LLM'e giden ilan metni güvenilmeyen veridir; `llm.py`'deki prompt injection korumasını koru.
 - Arayüz ve Telegram metinleri Türkçe; kod ve yorumlar İngilizce.
 - Varsayılan model `claude-haiku-5-5` (`config.yaml > scoring.model`); maliyeti artıran değişiklikte kullanıcıya sor.
-- Günlük LinkedIn ilan taraması (Actions) girişsiz herkese açık sayfalardan okur; LinkedIn çerezini ya da şifresini repoya veya Actions'a koyma (repo public). Yerelde, kullanıcının giriş yaptığı tarayıcıda LinkedIn hesabıyla çalışmak (profil okuma, düzenleme) serbest; gönderim, bağlantı isteği, mesaj gibi dışa dönük işlemler kullanıcı onayıyla (kullanıcı kararı, 2026-11-04). Diğer sitelerde (şirket kariyer sayfaları, ATS'ler) kullanıcının hesabıyla çalışmak da serbest (2026-10-24).
+- Günlük LinkedIn ilan taraması (Actions) girişsiz herkese açık sayfalardan okur; LinkedIn çerezini ya da şifresini repoya veya Actions'a koyma (repo public). Kullanıcının LinkedIn hesabıyla otomatik ya da tarayıcı otomasyonuyla işlem yapılmaz: ne okuma ne tıklama (kullanıcı kararı, 2026-12-27, önceki 2026-11-04 izninin yerine). Diğer sitelerde (şirket kariyer sayfaları, ATS'ler) kullanıcının hesabıyla çalışmak da serbest (2026-10-24).
 - Başvuru formları `.claude/skills/basvuru-doldur` ile Playwright'ta doldurulur. **Gönderim yalnız açık onayla (kullanıcı kararı, 2026-12-27, önceki sormadan gönderme yetkisinin yerine):** tekil ya da toplu onay `python -m radar onayla <id>` ile ya da oturumda yazılı verilir. Aşılmayan sınırlar: CAPTCHA çözülmez, kullanıcı adına e-imza atılmaz, CV'de olmayan bilgi yazılmaz, günlük üst sınır (skill'de). Hesap şifresi repoya, dosyalara ve hafızaya yazılmaz.
 - **Gözetimsiz koşu** (`radar/oto.py`): Görev Zamanlayıcı "Is Radari - otomatik basvuru" her gün `python -m radar oto` çalıştırır: yeni başvuru maillerini deftere ekler, `cv/ozel/oto/onay.json`'daki onaylı ilanları gönderir, sonra A/B sınıfı yeni ilanlara CV hazırlayıp onay listesini Telegram'a yollar. Onaysız ilan için tarayıcı açılmaz ("doldur ama gönderme" talimatı yetmedi, 2026-12-25'te Peoplise'ta kayıt açıldı). Onay CV sürümüne bağlıdır, CV değişirse düşer.

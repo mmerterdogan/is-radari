@@ -14,6 +14,9 @@ from . import defter
 
 OPEN, DONE = "basladi", "bitti"
 UNSURE = {"belirsiz", "teyitsiz"}
+# the only answers that say for certain what happened in a submission run; anything else, "hata" included, may have sent
+CLEAR = {"gonderildi", "teyitsiz", "eksik", "sende", "atlandi", "dogrulama"}
+NO_ANSWER = "koşu yarıda kaldı"
 
 
 class Busy(RuntimeError):
@@ -55,7 +58,12 @@ def result_name(no: str) -> str:
 def outcome(results, job_id: str) -> dict:
     """The run's own answer for this ad, or "belirsiz" when there is none."""
     rows = [r for r in results if isinstance(r, dict) and r.get("id") == job_id and r.get("durum")] if isinstance(results, list) else []
-    return rows[-1] if rows else {"id": job_id, "durum": "belirsiz", "not": "koşu yarıda kaldı, gönderilip gönderilmediği bilinmiyor"}
+    if not rows:
+        return {"id": job_id, "durum": "belirsiz", "not": f"{NO_ANSWER}, gönderilip gönderilmediği bilinmiyor"}
+    row = rows[-1]
+    if row["durum"] not in CLEAR:
+        return {**row, "durum": "belirsiz", "not": f"koşu '{str(row['durum'])[:30]}' dedi, gönderilmiş olabilir. {row.get('not', '')}"}
+    return row
 
 
 def unfinished(state: dict) -> list[tuple[str, dict]]:

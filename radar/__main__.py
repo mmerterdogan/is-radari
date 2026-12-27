@@ -768,6 +768,13 @@ def main(argv=None) -> int:
     d.add_argument("--csv", help="export to this file")
     d.add_argument("--vazgec", metavar="NO", help="the user withdrew: close it without counting it as a rejection")
     d.add_argument("--sil", metavar="NO", help="delete one application by its number, or 'hepsi'")
+    sl = sub.add_parser("sirketlink", help="company page of a LinkedIn ad: list, or check and remember one")
+    sl.add_argument("ilan", nargs="?", help="ad id (linkedin:123)")
+    sl.add_argument("url", nargs="?")
+    gm = sub.add_parser("gecmis", help="analysis of past applications and the ads behind them")
+    gm.add_argument("--topla", action="store_true", help="recover ad texts from git history")
+    gm.add_argument("--mail", nargs=2, metavar=("BAS", "SON"), help="read application mails of a period")
+    gm.add_argument("--ekle", action="store_true", help="add what --mail found to the ledger (backs it up first)")
     u = sub.add_parser("uygunluk", help="fit class, blockers and requirement table of one ad")
     u.add_argument("ilan", help="ad id or a word from the title/company")
     pf = sub.add_parser("portfoy", help="one-page PDF with the projects that fit one ad best")
@@ -781,6 +788,8 @@ def main(argv=None) -> int:
     mu.add_argument("sirket", help="company name as in the ledger")
     k = sub.add_parser("cvkontrol", help="can the generated CVs be read, and do they claim only what cv.yaml says?")
     k.add_argument("klasor", nargs="?", help="folder (default: the base CVs)")
+    cf = sub.add_parser("cvfark", help="what the generated CVs left out, added or changed against cv.yaml")
+    cf.add_argument("klasor", nargs="?")
     q = sub.add_parser("kuyruk", help="today's application queue (changes nothing)")
     q.add_argument("--sayi", type=int, default=oto.PER_RUN)
     o = sub.add_parser("oto", help="unattended applications with Claude Code (radar/oto.py)")
@@ -834,6 +843,15 @@ def main(argv=None) -> int:
     if args.cmd == "portfoy":
         from . import portfoy
         return portfoy.run_cli(args, Store(ROOT / "data").jobs)
+    if args.cmd == "sirketlink":
+        from . import sirket_linki
+        return sirket_linki.run_cli(args, Store(ROOT / "data").jobs)
+    if args.cmd == "gecmis":
+        from . import gecmis
+        return gecmis.run_cli(args)
+    if args.cmd == "cvfark":
+        from . import cvfark
+        return cvfark.run_cli(args)
     if args.cmd == "temas":
         from . import temas
         return temas.run_cli(args)

@@ -27,7 +27,7 @@ BANK = ROOT / "cv" / "sorular.yaml"
 INVITES = ("gorusme", "video")
 FEWEST_QUESTIONS, MOST_QUESTIONS, MOST_FACTS = 6, 8, 6
 CORE = ("statik", "fea", "tolerans", "dfm", "solidworks", "teknik_resim")      # asked of any mechanical engineer
-WEB = ["WebSearch", "WebFetch", "Edit(cv/ozel/oto/**)"]
+WEB = ["WebSearch", "WebFetch"]
 # the run reads foreign web pages, so it gets no way to read files or mail on this computer
 NO_FILES = ["Bash", "PowerShell", "Agent", "Workflow", "Read", "Grep", "Glob", "ToolSearch"]
 CSS = portfoy.CSS.replace("article {", "article.x {") + """
@@ -79,7 +79,8 @@ def facts(company: str, title: str, day: str) -> list[dict]:
     folder.mkdir(parents=True, exist_ok=True)
     name = f"sirket-{re.sub(r'[^a-z0-9]+', '-', defter.company_key(company))}.json"
     (folder / name).unlink(missing_ok=True)
-    oto.run_claude(prompt(company, title, f"cv/ozel/oto/{day}/{name}"), folder / "mulakat.log", WEB, NO_FILES, 10 * 60)
+    oto.run_claude(prompt(company, title, f"cv/ozel/oto/{day}/{name}"), folder / "mulakat.log",
+                   oto.writes(WEB, f"cv/ozel/oto/{day}/{name}"), NO_FILES, 10 * 60)
     return clean(oto.read_json(folder / name, []))
 
 

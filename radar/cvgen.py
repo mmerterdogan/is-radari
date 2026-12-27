@@ -315,7 +315,7 @@ def clean_old(out_root: Path, keep_days: int, file_stem: str) -> int:
     for d in out_root.iterdir() if out_root.exists() else []:
         if d.is_dir() and DATE_DIR.fullmatch(d.name) and d.name < cutoff:
             files = [p for p in d.rglob("*") if p.is_file()]
-            if all(p.name in ours for p in files):
+            if all(p.name in ours or p.name == "degisiklik.txt" for p in files):
                 shutil.rmtree(d)
                 removed += 1
     return removed

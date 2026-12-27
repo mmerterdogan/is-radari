@@ -113,7 +113,9 @@ def run_pass(monkeypatch, tmp_path, status):
 
 
 def test_10_failed_submission_is_not_recorded_as_sent(monkeypatch, tmp_path):
-    assert run_pass(monkeypatch, tmp_path, "hata") == ([], {"linkedin:1": {"cv": "v"}})
+    assert run_pass(monkeypatch, tmp_path, "sende") == ([], {"linkedin:1": {"cv": "v"}})
+    # "hata" may come after the button was pressed: it is not proof that nothing went, so the approval is used up
+    assert run_pass(monkeypatch, tmp_path, "hata") == ([], {})
     assert run_pass(monkeypatch, tmp_path, "gonderildi") == (["linkedin:1"], {})
 
 

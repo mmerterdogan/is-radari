@@ -922,13 +922,12 @@ const APPLICANT_FIELDS = [
 ];
 const PROMPT_SKIP = new Set(["cv_root", "answers"]);   // not personal form data
 const applicant = () => ls.get(LS_APPLICANT, {});
-const canAutofill = (j) => Boolean(j.url) && j.apply !== "easy" && !j.closed;
+// never on a LinkedIn page: the user's account is not driven by automation (user decision, 2026-12-27)
+const canAutofill = (j) => Boolean(j.url) && j.apply !== "easy" && !j.closed && !/^https?:\/\/([a-z-]+\.)?linkedin\.com\//i.test(j.url);
 
 function fillPrompt(j, info, A, letter) {
   const personal = APPLICANT_FIELDS.filter(([k]) => A[k] && !PROMPT_SKIP.has(k)).map(([k, l]) => `- ${l}: ${A[k]}`).join("\n");
-  const via = j.apply === "offsite" || j.source === "linkedin"
-    ? "Bu sekme bir LinkedIn ilanı. \"Başvur / Apply\" butonuna bas ve şirketin başvuru sayfasına geç (yeni sekmede açılırsa oradan devam et). \"Kolay Başvuru / Easy Apply\" formu açılırsa hiçbir şey doldurma, dur ve bana söyle - onu ben yapacağım."
-    : "Bu sekme şirketin kariyer sayfasındaki ilan. \"Başvur / Apply\" butonuna basıp başvuru formuna geç.";
+  const via = "Bu sekme şirketin kariyer sayfasındaki ilan. \"Başvur / Apply\" butonuna basıp başvuru formuna geç. LinkedIn'e geçme, oraya yönlenirsen dur.";
   return [
     "Bu sekmedeki iş ilanına benim adıma başvuru formunu doldur. Kurallar:",
     `1. ${via}`,
@@ -962,9 +961,7 @@ async function openFill(j) {
   const missing = ["name", "email", "phone"].filter((k) => !A[k]);
   const letter = letterOf(j);
   const prompt = fillPrompt(j, info, A, letter);
-  const via = j.apply === "offsite" ? "LinkedIn şirketin kendi sitesine yönlendiriyor: Claude önce \"Başvur\"a basıp oraya geçecek (LinkedIn'de oturumun açık olmalı)."
-    : j.source === "linkedin" ? "Başvuru türü henüz bilinmiyor: Kolay Başvuru çıkarsa Claude durur, onu sen yaparsın."
-    : "Şirketin kendi başvuru sayfası.";
+  const via = "Şirketin kendi başvuru sayfası.";
   openDialog(`<h2>🤖 Otomatik doldur</h2>
     <div class="meta">${esc(j.title)} · ${esc(j.company)}</div>
     <ul class="checks">

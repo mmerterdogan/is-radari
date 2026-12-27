@@ -1,3 +1,4 @@
+import copy
 from datetime import datetime, timedelta
 from types import SimpleNamespace
 
@@ -22,8 +23,20 @@ def test_linkedin_actions_stay_manual_even_with_approval(action):
     assert not politika.allowed("linkedin", action, approved=True)
 
 
+def test_linkedin_is_never_opened_with_the_account():
+    assert politika.status("linkedin", "basvuru") == "MANUAL_ONLY"
+    assert not politika.can_apply(LI.format(1), approved=True)
+
+
+@pytest.fixture
+def paced_linkedin(monkeypatch):
+    """The limit and pause code still has to work if the permission is ever given again."""
+    table = copy.deepcopy(politika.table())
+    table["linkedin"]["islem"]["basvuru"] = "REQUIRES_APPROVAL"
+    monkeypatch.setattr(politika, "table", lambda: table)
+
+
 def test_applying_needs_approval_and_unknown_platforms_are_refused():
-    assert not politika.can_apply(LI.format(1)) and politika.can_apply(LI.format(1), approved=True)
     assert not politika.can_apply("https://jobs.example.com/1") and politika.can_apply("https://jobs.example.com/1", approved=True)
     assert not politika.can_apply("https://www.kariyer.net/is-ilani/1", approved=True)
     assert politika.platform("https://tr.linkedin.com/jobs/view/1") == "linkedin"
@@ -60,7 +73,7 @@ def submit(monkeypatch, tmp_path, jobs, status="gonderildi"):
     return runs, sleeps
 
 
-def test_linkedin_ads_run_one_by_one_with_a_pause_and_the_sixth_waits(monkeypatch, tmp_path):
+def test_linkedin_ads_run_one_by_one_with_a_pause_and_the_sixth_waits(monkeypatch, tmp_path, paced_linkedin):
     jobs = [job(n, url=LI.format(n)) for n in range(1, 8)] + [job(8), job(9)]
     runs, sleeps = submit(monkeypatch, tmp_path, jobs)
     assert runs == [["8"], ["9"], ["1"], ["2"], ["3"], ["4"], ["5"]]
@@ -68,7 +81,7 @@ def test_linkedin_ads_run_one_by_one_with_a_pause_and_the_sixth_waits(monkeypatc
     assert oto.read_json(tmp_path / "durum.json", {})["platform"]["linkedin"]["sayi"] == 5
 
 
-def test_security_check_stops_linkedin_for_the_day(monkeypatch, tmp_path):
+def test_security_check_stops_linkedin_for_the_day(monkeypatch, tmp_path, paced_linkedin):
     runs, _ = submit(monkeypatch, tmp_path, [job(n, url=LI.format(n)) for n in (1, 2)], "dogrulama")
     assert runs == [["1"]]
 
