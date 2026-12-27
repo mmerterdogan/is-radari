@@ -26,6 +26,7 @@ GitHub Actions `daily.yml` her gün 05:00 UTC (08:00 TR): testler → `python -m
 - `radar/mod.py` — onay modu: elle / tekil (A sınıfı, hedef şirket) / toplu / ön yetki. Ön yetki `cv/ozel/on_yetki.yaml` tam ve süresi geçerli olmadıkça kapalı. Bu dosyayı yalnız kullanıcı açıkça isterse oluştur.
 - `radar/cevap.py` — kritik form cevaplarının kaynağı ve tarihi (`cv/ozel/cevap_kaynak.json`). Onaysız ya da eski cevap forma yazılmaz. Onayı yalnız kullanıcı verir.
 - `radar/takvim.py` — mailden çıkan test/görüşme tarihi için `.ics`, Telegram'a dosya olarak gider.
+- `radar/temas.py` — kime yazılacağı: `site/isealimci.json` + gizli `cv/ozel/temas.json` (LinkedIn'in kendi veri dışa aktarımı, geçmiş, taslaklar). Haftada 5 yeni mesaj, şirket başına 14 gün ara, tek hatırlatma. Mesajı kullanıcı gönderir, kodda gönderme yolu yok ve olmayacak. Bağlantı dosyasındaki kişiler ve e-postalar public repoya girmez. Taslakta CV özeti, noktalı virgül ve NDA ayrıntısı olmaz.
 - `radar/defter.py` — gizli `cv/ozel/defter.json` olay defteri. Başvuru, ret, test, video ve insanla görüşme ayrı olaydır, otomatik onay maili yanıt sayılmaz.
 - `radar/cvkontrol.py` — CV PDF denetimi, okuyucular `requirements-local.txt`'te (Actions'ta gerekmez).
 - `radar/cvgen.py` — ilana özel tek sayfalık Word/PDF CV: dil/versiyon seçimi (`pick`, site `data.json`'a `cv` alanı olarak gider) ve maddeleri ilan anahtar kelimelerine göre sıralama. İçerik gizli `cv/ozel/cv.yaml` + `cv/ozel/sablon.docx`'ten gelir (gitignore'da); PDF Word COM ile, kullanıcının açık Word'ü kapatılmaz. Kullanıcının bilgisayarında Görev Zamanlayıcı "Is Radari - gunluk CV" her sabah `cv/ozel/gunluk_cv.ps1` → `git pull` + `cv --yeni --gun 7` çalıştırır; bu yüzden `data/` ve `site/data.json`'u yerelde değiştirilmiş bırakma (pull --ff-only bozulur).
@@ -44,6 +45,7 @@ python -m radar onayla <id...> [--iptal]   # gönderim onayı (onaysız hiçbir 
 python -m radar oto [--mod doldur|gonder]  # onaylıları gönder, CV + onay listesi hazırla, yeni mailleri oku
 python -m radar defter [--liste|--csv|--sil NO]  # başvuru defteri ve gerçek görüşme oranı
 python -m radar cevaplar [--onayla ALAN ...]  # kritik form cevaplarının kaynağı ve tarihi
+python -m radar temas [--yazdim|--cevap|--istemedi KİŞİ] [--ice-aktar DOSYA]  # kime, neden, taslak
 python -m radar dur | devam                # yerel koşuları durdur (mail, CV, gönderim), Telegram: /dur /devam
 python -m radar izin [platform] [--al|--dur]  # izin tablosu, LinkedIn günlük hakkı
 python -m radar uygunluk <ilan>            # A-E/U sınıfı, engel, şart tablosu, CV, işe alımcı

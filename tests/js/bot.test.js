@@ -96,3 +96,16 @@ test('single-decision ads never share a message with the approve-all button', as
   const data = w.sent.map(([, m]) => m.keyboard.flat().map((b) => b.callback_data));
   assert.deepEqual(data, [['o:a1', 'g:a1'], ['o:t1', 'g:t1', 'o:t2', 'g:t2', 'h']]);
 });
+
+test('/temas shows a draft per person and "Yazdım" is stored', async () => {
+  const t = { kod: 'c1', adim: 'ilk', ad: 'Ada', sirket: 'Acme', unvan: '', neden: 'A sınıfı ilan', pozisyon: 'CAE', bag: '', dogrulandi: false, taslak: 'Merhaba <b>', linkedin: 'https://www.linkedin.com/in/ada/' };
+  const files = { 'ozet.json': { ...digest([]), temas: [t, { ...t, kod: 'c2', linkedin: 'javascript:alert(1)' }] }, 'bot.json': seen };
+  const w = world([text('/temas'), button('y:c1'), button('y:zz')], files);
+  await run(w.args);
+  assert.ok(w.sent[0][1].text.includes('Merhaba &lt;b&gt;') && w.sent[0][1].text.includes('Doğrulanmadı'));
+  assert.equal(w.sent[1][1].keyboard[0].length, 1);
+  assert.deepEqual(Object.keys(w.files['istekler.json'].temas), ['c1']);
+  const next = world([text('/temas')], w.files);
+  await run(next.args);
+  assert.equal(next.sent.length, 1);
+});

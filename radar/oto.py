@@ -24,7 +24,7 @@ from datetime import datetime, timedelta, timezone
 from html import escape
 from pathlib import Path
 
-from . import cevap, cvgen, cvkontrol, defter, islem, kariyer, mod, notify, politika, takvim, uygunluk, uzak
+from . import cevap, cvgen, cvkontrol, defter, islem, kariyer, mod, notify, politika, takvim, temas, uygunluk, uzak
 from .http import Fetcher
 from .models import Job, _norm
 from .sources import linkedin
@@ -415,7 +415,18 @@ def take_answers(jobs: list[Job], state: dict, requests: dict | None) -> None:
     if stale:
         notify.send("Onayın geçersiz kaldı (süre doldu, ilan kapandı ya da CV değişti), yeniden sorulacak: "
                     + escape(", ".join(f"{by_id[i].company} - {by_id[i].title}" if i in by_id else i for i in stale))[:600])
+    book = temas.load()
+    if temas.take(book, temas.people(book, read_json(temas.PUBLIC, {})), (requests or {}).get("temas")):
+        temas.save(book)
     save_state(state)
+
+
+def contact_list() -> list[dict]:
+    try:
+        return temas.current()[0]
+    except Exception:                            # a convenience: must not stop the approval list
+        log.exception("contact list failed")
+        return []
 
 
 def digest(queue: list[Job], hand: list[tuple[Job, str]], fit: dict[str, dict], state: dict) -> dict:
@@ -437,6 +448,7 @@ def digest(queue: list[Job], hand: list[tuple[Job, str]], fit: dict[str, dict], 
                         "son": [{"sirket": a["sirket"], "pozisyon": a["pozisyon"], "tarih": a["basvuru"], "durum": defter.STAGES[last(a)["tur"]]}
                                 for a in sorted(sent, key=lambda a: last(a)["tarih"], reverse=True)[:10]]},
             "adim": sorted(steps, key=lambda s: s["zaman"] or s["tarih"], reverse=True)[:10],
+            "temas": contact_list(),
             "rapor": {"olgun": k["olgun"], "gorusme": k["gorusme"], "bekleyen": k["bekleyen"], "ust": round(100 * k["ust"], 1)}}
 
 

@@ -2,7 +2,7 @@
 // The bot only records what was pressed. radar/uzak.py checks every code again before anything is submitted.
 export const COMMANDS = [
   ['bugun', 'Bugünün özeti'], ['onay', 'Onayını bekleyen ilanlar'], ['basvurular', 'Son başvurular'],
-  ['mulakat', 'Test, video ve görüşmeler'], ['rapor', 'Görüşme oranı'], ['dur', 'Her şeyi durdur'], ['devam', 'Durdurmayı kaldır'],
+  ['temas', 'Yazabileceğin kişiler'], ['mulakat', 'Test, video ve görüşmeler'], ['rapor', 'Görüşme oranı'], ['dur', 'Her şeyi durdur'], ['devam', 'Durdurmayı kaldır'],
 ];
 
 export const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -32,6 +32,22 @@ export function approvalMessages(ctx) {
   return out;
 }
 
+/** One message per person, so the draft can be copied. The user writes, the bot only notes it. */
+export function contactMessages({ digest, requests }) {
+  const list = (digest?.temas ?? []).filter((t) => !requests.temas?.[t.kod]);
+  if (!list.length) return [say('Bu hafta yazacağın kişi kalmadı.')];
+  const step = { ilk: '', takip: 'Cevap gelmedi, tek hatırlatma', referans: 'Cevap verdi, yönlendirme isteyebilirsin' };
+  return list.map((t) => say([
+    `<b>${esc(t.ad)}</b>, ${esc(t.sirket)}${t.unvan ? `\n${esc(t.unvan)}` : ''}`,
+    esc([step[t.adim], t.neden, t.pozisyon, t.bag].filter(Boolean).join(' · ')),
+    t.dogrulandi ? '' : '⚠️ Doğrulanmadı, önce profilinde hâlâ orada çalıştığına bak.',
+    t.uyari ? `💡 ${esc(t.uyari)}` : '',
+    t.taslak ? `<code>${esc(t.taslak)}</code>` : 'Taslak yok, Claude\'dan iste.',
+  ].filter(Boolean).join('\n\n'), [[
+    ...(/^https:\/\/www\.linkedin\.com\/in\//.test(t.linkedin ?? '') ? [{ text: 'Profili aç', url: t.linkedin }] : []),
+    { text: '✓ Yazdım', callback_data: `y:${t.kod}` }]]));
+}
+
 export function command(text, ctx) {
   const { digest, requests, now } = ctx;
   const name = text.trim().split(/\s+/)[0].toLocaleLowerCase('tr').replace(/^\//, '').split('@')[0]
@@ -51,10 +67,11 @@ export function command(text, ctx) {
 
   const asOf = `\n\n<i>Veri: ${esc(digest.zaman.replace('T', ' '))}${requests.dur ? ', sistem durdurulmuş' : ''}</i>`;
   if (name === 'onay') return approvalMessages(ctx);
+  if (name === 'temas') return contactMessages(ctx);
   if (name === 'bugun') {
     const hand = digest.elle.map((j) => `• ${link(j)} (${esc(j.neden)})`).join('\n');
     const b = digest.basvuru;
-    return [say(`<b>Bugün</b>\nOnayını bekleyen: ${waiting(ctx).length} (/onay)\nAçık başvuru: ${b.acik}, toplam ${b.toplam}${hand ? `\n\n<b>En uygunlar, sen göndereceksin</b>\n${hand}` : ''}${asOf}`)];
+    return [say(`<b>Bugün</b>\nOnayını bekleyen: ${waiting(ctx).length} (/onay)\nAçık başvuru: ${b.acik}, toplam ${b.toplam}\nYazabileceğin kişi: ${(digest.temas ?? []).filter((t) => !requests.temas?.[t.kod]).length} (/temas)${hand ? `\n\n<b>En uygunlar, sen göndereceksin</b>\n${hand}` : ''}${asOf}`)];
   }
   if (name === 'basvurular') {
     return [say(`<b>Son hareketler</b>\n${digest.basvuru.son.map((a) => `• ${esc(a.sirket)}${a.pozisyon ? ` - ${esc(a.pozisyon)}` : ''}: ${esc(a.durum)}${a.tarih ? ` (başvuru ${esc(a.tarih)})` : ''}`).join('\n') || 'Kayıt yok.'}${asOf}`)];
@@ -69,6 +86,11 @@ export function command(text, ctx) {
 /** Record a button press once. Returns the text the pressed row should show. */
 export function press(data, { digest, requests, now }) {
   const [code, kod] = String(data).split(':');
+  if (code === 'y') {
+    if (!(digest?.temas ?? []).some((t) => t.kod === kod)) return 'Eski liste, /temas yaz';
+    requests.temas = { ...requests.temas, [kod]: requests.temas?.[kod] ?? { zaman: now } };
+    return '✓ Yazdın';
+  }
   if ((code !== 'o' && code !== 'g') || !kod) return null;
   if (requests.cevaplar[kod]) return 'Bu düğme kullanılmış';
   const job = (digest?.onay ?? []).find((j) => j.kod === kod);
@@ -87,4 +109,6 @@ export function pressAll(rows, ctx) {
 export function prune(requests, now) {
   const limit = new Date(Date.parse(`${now}Z`) - 7 * 864e5).toISOString().slice(0, 16);
   for (const [kod, a] of Object.entries(requests.cevaplar)) if (a.son < limit) delete requests.cevaplar[kod];
+  const old = new Date(Date.parse(`${now}Z`) - 60 * 864e5).toISOString().slice(0, 16);
+  for (const [kod, t] of Object.entries(requests.temas ?? {})) if (t.zaman < old) delete requests.temas[kod];
 }

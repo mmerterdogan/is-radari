@@ -779,6 +779,12 @@ def main(argv=None) -> int:
     y = sub.add_parser("onayla", help="approve ads for submission; nothing is submitted without this")
     y.add_argument("ids", nargs="*", help="ad ids (none: list the current approvals)")
     y.add_argument("--iptal", action="store_true", help="withdraw the given approvals (none given: all)")
+    n = sub.add_parser("temas", help="who to write to about the best ads; records what the user sent")
+    n.add_argument("--ice-aktar", metavar="DOSYA", help="LinkedIn Connections.csv or the site's backup .json")
+    n.add_argument("--yazdim", metavar="KISI")
+    n.add_argument("--cevap", metavar="KISI")
+    n.add_argument("--istemedi", metavar="KISI", help="never suggest this person again")
+    n.add_argument("--not", metavar="METIN", help="note for the record")
     v = sub.add_parser("cevaplar", help="source and date of the critical form answers")
     v.add_argument("--onayla", nargs="+", metavar="ALAN", help="confirm these values as they stand today")
     sub.add_parser("dur", help="stop mail reading, CV building and submissions on this computer")
@@ -807,6 +813,9 @@ def main(argv=None) -> int:
         return cvkontrol.run_cli(args)
     if args.cmd == "uygunluk":
         return show_fit(args.ilan)
+    if args.cmd == "temas":
+        from . import temas
+        return temas.run_cli(args)
     if args.cmd == "cevaplar":
         return cevap.run_cli(args)
     if args.cmd in ("dur", "devam"):

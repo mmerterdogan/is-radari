@@ -135,7 +135,7 @@ python -m pytest tests -q; npm test      # testler
 1. Telegram'da @BotFather → `/newbot`, bir ad ve `bot` ile biten bir kullanıcı adı ver.
 2. PowerShell'de: `python C:\Users\muham\projects\is-radari\bot\kur.py`. Token'ı ve GitHub anahtarını yalnız o pencereye yapıştırırsın.
 
-Komutlar: `/bugun /onay /basvurular /mulakat /rapor /dur /devam`. Bilgisayar açıkken bot 5 dakikada bir çalışır (Görev Zamanlayıcı: "Is Radari - onay botu"). Bilgisayar kapalıyken yalnız GitHub anahtarını girdiysen ve birkaç saatte bir yanıt verir. Acil durdurma için bilgisayarda `python -m radar dur`.
+Komutlar: `/bugun /onay /basvurular /temas /mulakat /rapor /dur /devam`. Bilgisayar açıkken bot 5 dakikada bir çalışır (Görev Zamanlayıcı: "Is Radari - onay botu"). Bilgisayar kapalıyken yalnız GitHub anahtarını girdiysen ve birkaç saatte bir yanıt verir. Acil durdurma için bilgisayarda `python -m radar dur`.
 
 ### Ön yetki (isteğe bağlı, kapalı gelir)
 
