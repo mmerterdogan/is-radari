@@ -59,6 +59,12 @@ EXPERIENCED = (r"(deneyimli|tecrubeli)\b|(deneyim|tecrube)(i|e|ye|si)? (olan|sah
                r"(solid|extensive|strong|hands-on|previous|prior|good|relevant) (\w+ ){0,2}experience|experienced (\w+ ){0,2}(engineer|designer|professional)")
 NEW_GRAD = r"yeni mezun|new(ly)? grad|recent grad|\bgraduate (program|scheme|engineer|trainee)|\bjunior\b|entry[- ]level|deneyimsiz|\binterns?(hips?)?\b|stajyer|trainee"
 OTHER_TOOL = r"\bblender\b|3ds ?max|\bmaya\b|zbrush|\bplc\b[^.;\n]{0,40}(programlama|programming)"
+# the main tool or the main work is something the CV does not have
+OTHER_WORK = r"(performed|using|experience (with|in)|deneyim)[^.;\n]{0,90}(moldex|moldflow)|\bjavascript\b|\bgodot\b"
+# one closed list of degrees without mechanical engineering: "Ziraat Mühendisliği bölümlerinden mezun"
+OTHER_DEGREE = (r"\b(ziraat|malzeme|metalurji|insaat|elektrik|elektronik|bilgisayar|yazilim|endustri|kimya|gida|cevre|harita|maden|jeoloji|"
+                r"orman|tekstil|biyomedikal|gemi|ucak|uzay)\b")
+OPEN_DEGREE = r"makin|mekatronik|mekanik|mechanic|mechatronic|ilgili|benzer|muhendislik (bolum|fakulte|alan|disiplin)|tercihen|\bvb\b|related|similar"
 NON_MECH_TITLE = r"\baudit|denetim|\bsales|satis|marketing|pazarlama|\bhr\b|insan kaynak|finans|muhasebe|logistic|lojistik|satin alma|purchas|haberlesme|yazilim|software"
 WEAK = {"genel", "kalite", "bakim", "destek", "satis", "teknisyen", "proje"}
 
@@ -99,6 +105,13 @@ def requirements(job: Job, own: frozenset | set) -> list[dict]:
     return sorted(rows, key=lambda r: order[r["onem"]])
 
 
+def other_degree(text: str) -> bool:
+    """Every sentence that names the wanted degree names other departments only."""
+    wanted = [p for p in re.split(r"[.;\n•*]", text) if re.search(r"muhendisli[gk]", p) and re.search(r"mezun", p)]
+    return bool(wanted) and all(re.search(OTHER_DEGREE, p) and not re.search(OPEN_DEGREE, p) for p in wanted) \
+        and match._degree_field(text) != "makine"
+
+
 def blockers(job: Job, text: str) -> list[str]:
     """Requirements that cannot be met, each stated by the ad itself."""
     out = []
@@ -111,6 +124,8 @@ def blockers(job: Job, text: str) -> list[str]:
     m = re.search(RESIDENT, text)
     if m and job.work_mode == "uzaktan" and not re.search(HOME, m.group(0)):
         out.append("Uzaktan ama yalnız belirli ülkelerde oturanlara açık")
+    if other_degree(text):
+        out.append("Yalnız başka bir bölümün mezunu isteniyor")
     out += [f"Zorunlu dil: {g}" for g in match.language_gaps(text)]
     exp = job.experience or {}
     if exp.get("fit") == "uzak":
@@ -171,6 +186,9 @@ def assess(job: Job, own: frozenset | set | None = None) -> dict:
         if re.search(OTHER_TOOL, text) and any(re.search(REQUIRED, part) for part in text.split(".") if re.search(OTHER_TOOL, part)):
             cls = worst(cls, "C")
             risk.append("Asıl istenen araç CV'de yok (ör. Blender, PLC)")
+        if any(re.search(OTHER_WORK, p) and not re.search(OPTIONAL, p) for p in re.split(r"[.;\n•*]", text)):
+            cls = worst(cls, "C")
+            risk.append("Asıl istenen iş CV'de yok (ör. Moldflow simülasyonu, yazılım geliştirme)")
         if missing:
             cls = worst(cls, "C" if len(missing) >= 2 else "B")
             risk.append("CV'de olmayan zorunlu şart: " + ", ".join(missing))

@@ -273,3 +273,36 @@ def test_best_ads_that_need_an_account_stay_visible(monkeypatch):
     ("Military service completed or postponed for at least 2 years.", False), ("Askerliğini yapmış ya da en az 2 yıl tecilli.", False)])
 def test_completed_military_service_blocks_in_both_languages(line, blocked):
     assert (fit("Bachelor's degree in mechanical engineering. New graduates welcome. " + line)["sinif"] == "E") is blocked
+
+
+PAD = " Üretim süreçlerini planlayan, saha ekipleriyle çalışan ve sonuçları raporlayan bir mühendis arıyoruz." * 5
+
+
+def test_ad_for_graduates_of_another_department_is_a_hard_no(monkeypatch):
+    monkeypatch.setitem(globals(), "FILL", "")       # the filler names mechanical engineering, which keeps an ad open
+    assert fit("Üniversitelerin Ziraat Mühendisliği bölümlerinden mezun. SolidWorks." + PAD, title="Production Engineer")["sinif"] == "E"
+    assert fit("Malzeme Mühendisliği veya Metalurji Mühendisliği mezunu olmak. SolidWorks." + PAD, title="Production Engineer")["sinif"] == "E"
+    # a mechanical title contradicts the degree line: left to the user
+    assert fit("Üniversitelerin Ziraat Mühendisliği bölümlerinden mezun. SolidWorks." + PAD)["engel"] == []
+    for ok in ("Makine veya Malzeme Mühendisliği mezunu.", "Malzeme Mühendisliği veya ilgili bölümlerden mezun.",
+               "Tercihen Endüstri Mühendisliği mezunu.", "Mühendislik fakültelerinden mezun."):
+        assert fit(ok + " SolidWorks." + PAD, title="Production Engineer")["engel"] == [], ok
+
+
+def test_ad_whose_main_work_is_not_in_the_cv_is_not_queued():
+    assert fit("Performed injection-moulding simulations using Moldex3D or Moldflow. SolidWorks, ANSYS." + PAD)["sinif"] not in ("A", "B")
+
+
+def test_approval_from_telegram_does_not_count_when_the_ad_turns_out_unsuitable(monkeypatch, tmp_path):
+    monkeypatch.setitem(globals(), "FILL", "")
+    bad = ad("Üniversitelerin Ziraat Mühendisliği bölümlerinden mezun. SolidWorks." + PAD, title="Production Engineer")
+    monkeypatch.setattr(oto, "STATE_DIR", tmp_path)
+    monkeypatch.setattr(oto.cvgen, "load_private", dict)
+    monkeypatch.setattr(oto.cvgen, "cv_version", lambda c, j: "v")
+    monkeypatch.setattr(oto.temas, "load", lambda: {"kisiler": {}})
+    sent = []
+    monkeypatch.setattr(oto.notify, "send", sent.append)
+    state = {}
+    kod = oto.uzak.issue(state, [{"id": bad.id, "cv": "v"}], datetime.now())[0]["kod"]
+    oto.take_answers([bad], state, {"cevaplar": {kod: {"karar": "onay"}}})
+    assert oto.approvals() == {} and "gönderilmeyecek" in sent[0]

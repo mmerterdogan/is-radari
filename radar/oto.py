@@ -405,7 +405,11 @@ def run_stop(args) -> int:
 def take_answers(jobs: list[Job], state: dict, requests: dict | None) -> None:
     """Turn the buttons pressed on Telegram into approvals."""
     by_id, content = {j.id: j for j in jobs}, cvgen.load_private()
-    version = lambda i: cvgen.cv_version(content, by_id[i]) if i in by_id and not by_id[i].closed else None   # noqa: E731
+
+    def version(i: str) -> str | None:               # None: closed, or the ad is no longer worth an application
+        j = by_id.get(i)
+        return cvgen.cv_version(content, j) if j and not j.closed and uygunluk.assess(j)["sinif"] in uygunluk.QUEUE else None
+
     yes, no, stale = uzak.redeem(state, requests, version, datetime.now())
     if yes:
         day = datetime.now().date().isoformat()
@@ -413,7 +417,7 @@ def take_answers(jobs: list[Job], state: dict, requests: dict | None) -> None:
     for i in no:
         state.setdefault("ilanlar", {})[i] = {"durum": "istemedi", "tarih": datetime.now().date().isoformat()}
     if stale:
-        notify.send("Onayın geçersiz kaldı (süre doldu, ilan kapandı ya da CV değişti), yeniden sorulacak: "
+        notify.send("Onayın geçersiz kaldı (süre doldu, ilan kapandı, CV değişti ya da ilan artık uygun görünmüyor), gönderilmeyecek: "
                     + escape(", ".join(f"{by_id[i].company} - {by_id[i].title}" if i in by_id else i for i in stale))[:600])
     book = temas.load()
     if temas.take(book, temas.people(book, read_json(temas.PUBLIC, {})), (requests or {}).get("temas")):
