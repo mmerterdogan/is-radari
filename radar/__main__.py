@@ -287,6 +287,16 @@ def _print_result(name: str, res: dict) -> None:
         print(f"  {a:15s}" + "".join(f"{res['confusion'].get((a, b), 0):>9}" for b in cols))
 
 
+def rule_predictions(cfg: dict, labels: list[dict]) -> tuple[list, match.Profile]:
+    """The labelled ads as the daily run would class them."""
+    profile = match.Profile.from_config(cfg.get("profile"), cfg.get("filters"))
+    jobs = [match.analyze(Job.from_dict(r["ilan"]), profile) for r in labels if r.get("dogru") in LABELS]
+    for j in jobs:      # an ad the relevance gate drops is never shown, which counts as "dusuk"
+        if not match.is_relevant(j, profile):
+            j.category = "dusuk"
+    return jobs, profile
+
+
 def evaluate(args) -> int:
     """Measure the rules (with --llm also rules + Claude, as in the daily run) against the hand-labelled ads."""
     cfg = load_config()
@@ -298,15 +308,10 @@ def evaluate(args) -> int:
               "sonra komutu tekrar çalıştır.")
         return 0
     labels = json.loads(ANSWER_KEY.read_text(encoding="utf-8"))
-    profile = match.Profile.from_config(cfg.get("profile"), cfg.get("filters"))
-    jobs = [match.analyze(Job.from_dict(r["ilan"]), profile) for r in labels if r.get("dogru") in LABELS]
+    jobs, profile = rule_predictions(cfg, labels)
     if not jobs:
         print(f"{ANSWER_KEY.relative_to(ROOT)} içinde etiketli satır yok: \"dogru\" alanlarını doldur.")
         return 1
-    # as in the daily run: an ad the relevance gate drops is never shown, which counts as "dusuk"
-    for j in jobs:
-        if not match.is_relevant(j, profile):
-            j.category = "dusuk"
     predicted = {j.id: j.category for j in jobs}
     _print_result("Kural", compare_labels(labels, predicted))
     for part, name in (("gelistirme", "geliştirme"), ("test", "kilitli test")):
@@ -793,6 +798,9 @@ def main(argv=None) -> int:
     bc = sub.add_parser("beceri", help="missing skills by demand in the open ads, and a study plan")
     bc.add_argument("--saat", type=int, default=40, help="hours to plan")
     sub.add_parser("teklif", help="compare offers in cv/ozel/teklifler.yaml with your weights")
+    pn = sub.add_parser("panel", help="one private page with what the data says (cv/ozel/panel.html)")
+    pn.add_argument("--hizli", action="store_true", help="skip the what-if scenarios (they take minutes)")
+    pn.add_argument("--acma", action="store_true", help="do not open the page in the browser")
     mu = sub.add_parser("mulakat", help="preparation sheet for a company that invited you")
     mu.add_argument("sirket", help="company name as in the ledger")
     k = sub.add_parser("cvkontrol", help="can the generated CVs be read, and do they claim only what cv.yaml says?")
@@ -852,6 +860,9 @@ def main(argv=None) -> int:
     if args.cmd == "teklif":
         from . import teklif
         return teklif.run_cli(args)
+    if args.cmd == "panel":
+        from . import panel
+        return panel.run_cli(args)
     if args.cmd == "beceri":
         from . import beceri
         return beceri.run_cli(args)
