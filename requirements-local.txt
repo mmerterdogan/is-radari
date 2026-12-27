@@ -1,0 +1,4 @@
+# only for the local CV check (radar/cvkontrol.py); GitHub Actions does not need these
+pdfplumber>=0.11
+PyMuPDF>=1.24
+pypdf>=4

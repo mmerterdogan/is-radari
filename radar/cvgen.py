@@ -10,6 +10,7 @@ only reordered so that the ones matching the ad's keywords come first.
 """
 from __future__ import annotations
 
+import hashlib
 import os
 import re
 import subprocess
@@ -36,13 +37,16 @@ VARIANT_BOOST = {"tasarim": set(),
                  "uretim": {"uretim", "rca", "lean", "dfm", "cnc", "kalite"},
                  "cae": {"cae", "fea", "ansys", "statik", "modal", "topoloji"},
                  "arge": {"arge", "urun", "prototip", "topoloji", "fea"}}
+# an ad in Turkish may still ask for an English CV
+CV_IN_ENGLISH = (r"ingilizce (hazirlanmis |guncel )?(cv|ozgecmis)|(cv|ozgecmis)\w*[^.;\n]{0,25} ingilizce (olarak|hazirla|gonder|ilet)|"
+                 r"(cv|resume|application)s? (must be |should be |written )?in english")
 MAX_DROP = 3   # highest "opsiyonel" level that may be dropped to keep one page
 
 
 # ------------------------------------------------------------------ choosing
 def pick(job: Job) -> dict:
     """{"lang": "tr"|"en", "variant": "tasarim"|"uretim"} for an ad (no private data needed)."""
-    lang = match.ad_language(job)
+    lang = "en" if re.search(CV_IN_ENGLISH, match._lite(f"{job.title}\n{job.description}")) else match.ad_language(job)
     if lang == "unknown":
         lang = "tr" if re.search(r"[çğışöüÇĞİŞÖÜ]", job.title or "") else "en"
     fam = job.role_family or match.primary_family(match.role_families(job))
@@ -63,11 +67,12 @@ def job_tags(job: Job | None) -> set[str]:
 
 
 def rank(items: list[dict], tags: set[str], boost: set[str]) -> list[dict]:
-    """Stable order: items sharing tags with the ad first, then items the variant favours."""
+    """Stable order: items sharing tags with the ad first, then items the variant favours. A project without a
+    description (NDA) never goes above one that says what was done."""
     def score(it):
         own = set(it.get("etiket") or [])
         return 2 * len(own & tags) + len(own & boost)
-    return sorted(items, key=lambda it: -score(it))
+    return sorted(items, key=lambda it: ("baslik" in it and not it.get("madde"), -score(it)))
 
 
 # ------------------------------------------------------------------ docx xml
@@ -186,6 +191,14 @@ def compose(content: dict, lang: str, variant: str, tags: set[str], drop: int = 
         for ref in c["referanslar"]:
             d.p([d.r(ref["ad"], b=True), d.r(sep + ref["detay"])])
     return d
+
+
+def cv_version(content: dict, job: Job | None, choice: dict | None = None) -> str:
+    """Short fingerprint of the CV text an ad gets; changes whenever that text would change."""
+    ch = choice or pick(job)
+    d = compose(content, ch["lang"], ch["variant"], job_tags(job))
+    raw = "".join(d.parts) + "|".join(d.links)
+    return f"{ch['lang']}_{ch['variant']}_{hashlib.sha1(raw.encode()).hexdigest()[:8]}"
 
 
 def write_docx(d: _Doc, template: Path, out: Path, title: str) -> None:

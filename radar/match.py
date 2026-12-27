@@ -173,8 +173,8 @@ DRAFTER = r"teknik ressam|draughts?man|draftsman|drafter|cad operator|cad teknis
 @dataclass
 class Profile:
     skills: set[str] = field(default_factory=lambda: {
-        "solidworks", "ansys", "fea", "statik", "modal", "topoloji", "cad", "teknik_resim", "tolerans", "autocad",
-        "fusion", "nx", "matlab", "excel", "eklemeli", "dfm", "rca", "cnc", "uretim", "prototip", "ingilizce"})
+        "solidworks", "ansys", "fea", "statik", "modal", "topoloji", "cad", "teknik_resim", "tolerans",
+        "matlab", "excel", "eklemeli", "dfm", "rca", "cnc", "uretim", "prototip", "ingilizce"})
     languages: set[str] = field(default_factory=lambda: set(PROFILE_LANGS))
     block_companies: list[str] = field(default_factory=list)     # config.yaml > filters (normalized)
     block_title_words: list[str] = field(default_factory=list)
@@ -200,7 +200,7 @@ def _has_phrase(text: str, phrase: str) -> bool:
 # ============================================================================ role families
 # (key, label, weight, regex on _norm(title))
 FAMILIES = [
-    ("cae", "CAE / Analiz", 30, r"\bfea\b|\bfem\b|finite element|sonlu eleman|\bcae\b|simulat|simulasyon|structural (analysis|analyst|engineer|integrity|design)|yapisal|\bstress\b|mukavemet|analysis engineer|analiz muhendis|calcul|berechnung|berakning|durability|dayanim|fatigue|yorulma|crash|\bnvh\b|mechanical analysis|computational|numerical|\bstructures?\b"),
+    ("cae", "CAE / Analiz", 30, r"\bloads? engineer|(static|dynamic|structural) loads|\bfea\b|\bfem\b|finite element|sonlu eleman|\bcae\b|simulat|simulasyon|structural (analysis|analyst|engineer|integrity|design)|yapisal|\bstress\b|mukavemet|analysis engineer|analiz muhendis|calcul|berechnung|berakning|durability|dayanim|fatigue|yorulma|crash|\bnvh\b|mechanical analysis|computational|numerical|\bstructures?\b"),
     ("eklemeli", "Eklemeli imalat", 30, r"additive|eklemeli|3d print|3b baski|\blpbf\b|\bslm\b|\bam (engineer|specialist|process)"),
     ("tasarim", "Tasarım", 28, r"design|tasarim|\bcad\b|konstrukt|conception|disenador|diseno|progettist|ontwerp|drafting|teknik ressam"),
     ("arge", "Ar-Ge", 26, r"\br d\b|\bar ge\b|\barge\b|research|arastirma|forschung|recherche|investigac|ricerca|\binnovation"),

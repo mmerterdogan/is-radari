@@ -12,13 +12,16 @@ const STAGES = [
   ["", "Durum seç…"],
   ["kaydedildi", "⭐ Kaydedildi"],
   ["basvuruldu", "📨 Başvuruldu"],
-  ["mulakat", "🗣 Mülakat"],
+  ["test", "🎥 Test / video mülakat"],
+  ["mulakat", "🗣 İnsanla mülakat"],
   ["teklif", "🎉 Teklif"],
   ["red", "✕ Olumsuz"],
   ["gizli", "🙈 İlgilenmiyorum"],
 ];
+// fit class from radar/uygunluk.py
+const FIT = { A: "Öncelikli başvur", B: "Başvur", C: "Referansla dene", D: "Zayıf", E: "Kesin engel", U: "Bilgi eksik" };
 const STAGE_LABEL = Object.fromEntries(STAGES);
-const PIPELINE = ["mulakat", "basvuruldu", "kaydedildi", "teklif", "red"];
+const PIPELINE = ["mulakat", "test", "basvuruldu", "kaydedildi", "teklif", "red"];
 const CAT = { dogrudan: "Doğrudan uygun", uygun: "Uygun", stretch: "Stretch", belirsiz: "Değerlendirilemedi", dusuk: "Düşük uygunluk" };
 const CAT_ORDER = { dogrudan: 0, uygun: 1, stretch: 2, belirsiz: 3, dusuk: 4 };
 const SRC = { linkedin: "LinkedIn", euraxess: "EURAXESS", youthall: "Youthall", kariyerkapisi: "Kariyer Kapısı", manual: "Elle eklendi" };   // everything else: company career site
@@ -156,7 +159,9 @@ function card(j) {
   const badge = j.source === "manual"
     ? `<span class="badge manual">✎ Elle eklendi</span>`
     : `<span class="badge ${esc(j.category)}">${esc(CAT[j.category] || "")}<span class="sc">${j.score ?? ""}</span></span>`;
+  const fit = j.fit;
   const tags = [
+    fit ? `<span class="tag" title="${esc([FIT[fit.s], ...fit.engel, ...fit.risk].join(" · "))}">${esc(fit.s)}: ${esc(FIT[fit.s])}</span>` : "",
     st ? `<span class="tag stage">${esc(STAGE_LABEL[st])}${e.applied_at && st !== "kaydedildi" ? " · " + fmtDate(e.applied_at) : ""}</span>` : "",
     followDue(j) ? `<span class="tag due">Takip zamanı</span>` : "",
     isNew ? `<span class="tag new">Yeni</span>` : "",
@@ -186,8 +191,13 @@ function card(j) {
   ].filter(Boolean).join("");
   const reasons = j.category_reasons || [];
   const showAll = expanded.has(j.id);
-  const why = reasons.slice(0, showAll ? 9 : 3).map((r) => `<li>${esc(r)}</li>`).join("");
-  const reqs = (j.requirements || []).map((r) => `<span class="req ${r.have ? "have" : "miss"}" title="${r.have ? "Profilinde var" : "Profilinde görünmüyor"}">${r.have ? "✓" : "✗"} ${esc(r.label)}</span>`).join("");
+  const blocks = [...(fit?.engel || []).map((x) => `<li>⛔ ${esc(x)}</li>`), ...(fit?.risk || []).map((x) => `<li>⚠ ${esc(x)}</li>`)].join("");
+  const why = blocks + reasons.slice(0, showAll ? 9 : 3).map((r) => `<li>${esc(r)}</li>`).join("");
+  const MARK = { var: ["have", "✓", "CV'de var"], aktarilabilir: ["", "~", "CV'de yok, benzer aracı biliyorsun"], yok: ["miss", "✗", "CV'de yok"] };
+  const reqs = fit?.sart?.length ? fit.sart.map((r) => {
+    const [cls, sign, tip] = MARK[r.durum] || MARK.yok;
+    return `<span class="req ${cls}" title="${esc(tip)}${r.dayanak ? `: ${esc(r.dayanak.join(", "))}` : ""}">${sign} ${esc(r.sart)}${r.onem === "zorunlu" ? " *" : r.onem === "tercih" ? " (artı)" : ""}</span>`;
+  }).join("") : (j.requirements || []).map((r) => `<span class="req ${r.have ? "have" : "miss"}" title="${r.have ? "Profilinde var" : "Profilinde görünmüyor"}">${r.have ? "✓" : "✗"} ${esc(r.label)}</span>`).join("");
   const opts = STAGES.map(([v, l]) => `<option value="${v}" ${v === st ? "selected" : ""}>${l}</option>`).join("");
   const noteOpen = openNotes.has(j.id);
   return `<article class="card2 ${esc(j.category || "manual")} ${st === "gizli" ? "hidden-job" : ""} ${j.closed ? "is-closed" : ""}" data-id="${esc(j.id)}">
@@ -197,7 +207,7 @@ function card(j) {
     <div class="facts">${facts}</div>
     ${why ? `<ul class="why2">${why}</ul>` : ""}
     ${reasons.length > 3 ? `<button class="btn link" data-act="more">${showAll ? "Daha az" : `+${reasons.length - 3} gerekçe`}</button>` : ""}
-    ${reqs ? `<div class="reqs" aria-label="Ana gereksinimler">${reqs}</div>` : ""}
+    ${reqs ? `<div class="reqs" aria-label="Ana gereksinimler" title="* ilanda zorunlu yazıyor, (artı) tercih sebebi">${reqs}</div>` : ""}
     ${j.sectors?.length ? `<div class="sectors">Sektör: ${j.sectors.map(esc).join(", ")}</div>` : ""}
     ${(e.notes || e.contact) && !noteOpen ? `<div class="note-view">${e.contact ? `👤 ${esc(e.contact)}${e.notes ? "\n" : ""}` : ""}${esc(e.notes || "")}</div>` : ""}
     <div class="actions">
@@ -677,7 +687,7 @@ function openCardDialog(id) {
 }
 
 // ------------------------------------------------------------------ analytics
-const RESPONDED = ["mulakat", "teklif", "red"];
+const RESPONDED = ["test", "mulakat", "teklif", "red"];
 function statsView(pool) {
   const byId = Object.fromEntries(pool.map((j) => [j.id, j]));
   const rows = Object.entries(S.entries).filter(([id, e]) => byId[id] && e.stage && e.stage !== "gizli");
@@ -688,7 +698,7 @@ function statsView(pool) {
   const offer = applied.filter(([, e]) => reached(e, "teklif"));
   const pct = (a, b) => (b ? Math.round((100 * a) / b) : 0);
   const funnel = [["Kaydedilen", rows.length], ["Başvurulan", applied.length], ["Yanıt alınan", responded.length],
-    ["Mülakat", interview.length], ["Teklif", offer.length]];
+    ["Test / video", applied.filter(([, e]) => reached(e, "test")).length], ["İnsanla mülakat", interview.length], ["Teklif", offer.length]];
   const max = Math.max(1, ...funnel.map(([, n]) => n));
   // response time (days from application to the first reply)
   const waits = responded.map(([, e]) => {
@@ -717,7 +727,7 @@ function statsView(pool) {
     <div class="card2 stat-card"><h3>Bu hafta</h3>
       <div class="goal"><b>${thisWeek}</b> / ${goal} başvuru <span class="hint">(hedefi Ayarlar'dan değiştir)</span></div>
       <div class="skill-bar"><span style="width:${Math.min(100, pct(thisWeek, goal))}%"></span></div>
-      <p class="hint">Yanıt oranı: <b>%${pct(responded.length, applied.length)}</b> · Mülakata dönüşüm: <b>%${pct(interview.length, applied.length)}</b>${median !== null ? ` · Ortanca yanıt süresi: <b>${median} gün</b>` : ""}</p>
+      <p class="hint">Yanıt oranı: <b>%${pct(responded.length, applied.length)}</b> (ret dahil) · İnsanla mülakat: <b>%${pct(interview.length, applied.length)}</b>${median !== null ? ` · Ortanca yanıt süresi: <b>${median} gün</b>` : ""}</p>
     </div>
     <div class="card2 stat-card"><h3>Başvuru hunisi</h3>
       ${funnel.map(([l, n]) => `<div class="funnel-row"><span>${l}</span><div class="skill-bar"><span style="width:${Math.max(2, (100 * n) / max)}%"></span></div><b>${n}</b></div>`).join("")}

@@ -9,6 +9,7 @@
     python -m radar recheck             # only look for closed ads among older promising ones
     python -m radar health              # try every source on a small live sample (parser check, writes nothing)
     python -m radar eval [--llm]        # accuracy against the hand-labelled ads in data/cevap_anahtari.json
+    python -m radar kuyruk | onayla | oto   # local applications: queue, approval, form filling (radar/oto.py)
     python -m radar cv <ilan> | --yeni | --temel   # one-page CV for an ad from the private cv/ozel/ (radar/cvgen.py)
 """
 from __future__ import annotations
@@ -26,7 +27,7 @@ from pathlib import Path
 
 import yaml
 
-from . import cvgen, match, notify
+from . import cvgen, cvkontrol, defter, match, notify, oto, uygunluk
 from .http import Fetcher
 from .models import Job, _norm, now_iso
 from .sources import SOURCES, linkedin
@@ -184,6 +185,8 @@ def export_site(store: Store, out: Path, keep_days: int, stats: dict, cfg: dict 
             d["cv_missing"] = match.cv_missing_keywords(j, cv_text, profile.skills)
         if j.category in ("dogrudan", "uygun", "stretch", "belirsiz"):
             # which CV to send (language + design/production variant); "folder" = where the daily job puts it
+            fit = uygunluk.assess(j)
+            d["fit"] = {"s": fit["sinif"], "engel": fit["engel"], "risk": fit["risk"], "sart": fit["sartlar"]}
             d["cv"] = {**cvgen.pick(j), **({"folder": cvgen.ad_folder(j)} if j.category in cvgen.AUTO_CATEGORIES else {})}
         d["description"] = (j.description or "")[: DESC_LEN.get(j.category, 300)]
         jobs.append(d)
@@ -629,6 +632,39 @@ def health(args) -> int:
     return 1 if bad else 0
 
 
+def show_fit(query: str) -> int:
+    hits = cvgen.find_jobs(Store(ROOT / "data").jobs, query)
+    if len(hits) != 1:
+        print("İlan bulunamadı." if not hits else f"{len(hits)} ilan eşleşti, kimliğiyle tekrar dene:")
+        for j in hits[:15]:
+            print(f"  {j.id}  {j.title[:60]} - {j.company[:30]}")
+        return 1
+    j, mark = hits[0], {"var": "✓", "aktarilabilir": "~", "yok": "✗"}
+    f = uygunluk.assess(j)
+    print(f"{j.title} - {j.company}\nSınıf {f['sinif']}: {uygunluk.LABEL[f['sinif']]}   CV: {cvgen.label(cvgen.pick(j))}")
+    for title, key in (("Engel", "engel"), ("Risk", "risk"), ("Neden", "neden")):
+        for x in f[key]:
+            print(f"  {title}: {x}")
+    for r in f["sartlar"]:
+        via = f" (dayanak: {', '.join(r['dayanak'])})" if r.get("dayanak") else ""
+        print(f"  {mark[r['durum']]} {r['sart']} [{r['onem']}]{via}")
+    people = recruiters(j.company)
+    print("Kişiler:" if people else "Kişiler: listede yok, LinkedIn'de şirket adı + 'recruiter' ara")
+    for k in people:
+        print(f"  {k.get('ad', '')} - {k.get('unvan', '')} {k.get('linkedin', '')}{'' if k.get('dogrulandi', True) else ' (doğrulanmadı)'}")
+    print(f"İlan: {j.url}\nOnaylamak için: python -m radar onayla {j.id}")
+    return 0
+
+
+def recruiters(company: str) -> list[dict]:
+    """Known contacts at the employer, from the hand-made list behind the "İşe alımcılar" tab."""
+    data = json.loads((ROOT / "site" / "isealimci.json").read_text(encoding="utf-8"))
+    for c in data["companies"]:
+        if re.search(c["match"], company, re.I):
+            return c.get("kisiler") or []
+    return []
+
+
 def record_applied(path: Path, ids: list[str], when: datetime, followup_days: int = 7) -> int:
     """Append submitted applications to a tracker file in the site's backup format (site/js/merge.js),
     so one "Yedek yükle" marks them all as "Başvuruldu". The file is private (cv/ozel/)."""
@@ -641,7 +677,24 @@ def record_applied(path: Path, ids: list[str], when: datetime, followup_days: in
                                  "history": [{"stage": "basvuruldu", "at": day}], "updated": stamp}
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
+    log_applications(path.with_name("defter.json"), ids, day)
     return len(ids)
+
+
+def log_applications(path: Path, ids: list[str], day: str) -> None:
+    """The same applications in the ledger, with what was known at submission time."""
+    jobs = Store(ROOT / "data").jobs
+    content = cvgen.load_private() if (cvgen.PRIVATE / "cv.yaml").exists() else None
+    new = []
+    for jid in ids:
+        j = jobs.get(jid)
+        if j:
+            new.append({"tarih": day, "tur": "basvuru", "sirket": j.company, "pozisyon": j.title, "ilan": jid,
+                        "ulke": "Türkiye" if j.loc_tier <= 3 else j.loc_label, "kanal": "şirket sitesi", "kaynak": f"radar:{jid}",
+                        "sinif": uygunluk.assess(j)["sinif"], "cv": cvgen.cv_version(content, j) if content else ""})
+    events = defter.load(path)
+    if defter.add(events, new):
+        defter.save(events, path)
 
 
 def main(argv=None) -> int:
@@ -673,6 +726,22 @@ def main(argv=None) -> int:
     a = sub.add_parser("basvurdum", help="record submitted applications in cv/ozel/basvuru_kaydi.json "
                                           "(import it on the site: Settings > Yedek yükle)")
     a.add_argument("ids", nargs="+", help="ad ids, e.g. linkedin:123 smartrecruiters:Bosch-1")
+    d = sub.add_parser("defter", help="application ledger and KPI (private file cv/ozel/defter.json)")
+    d.add_argument("--liste", action="store_true", help="one line per application")
+    d.add_argument("--csv", help="export to this file")
+    d.add_argument("--sil", metavar="NO", help="delete one application by its number, or 'hepsi'")
+    u = sub.add_parser("uygunluk", help="fit class, blockers and requirement table of one ad")
+    u.add_argument("ilan", help="ad id or a word from the title/company")
+    k = sub.add_parser("cvkontrol", help="can the generated CVs be read, and do they claim only what cv.yaml says?")
+    k.add_argument("klasor", nargs="?", help="folder (default: the base CVs)")
+    q = sub.add_parser("kuyruk", help="today's application queue (changes nothing)")
+    q.add_argument("--sayi", type=int, default=oto.PER_RUN)
+    o = sub.add_parser("oto", help="unattended applications with Claude Code (radar/oto.py)")
+    o.add_argument("--sayi", type=int, default=oto.PER_RUN, help="forms per run")
+    o.add_argument("--mod", choices=["doldur", "gonder"], help="only fill the queue, or only submit approved ads")
+    y = sub.add_parser("onayla", help="approve ads for submission; nothing is submitted without this")
+    y.add_argument("ids", nargs="*", help="ad ids (none: list the current approvals)")
+    y.add_argument("--iptal", action="store_true", help="withdraw the given approvals (none given: all)")
     args = p.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s", datefmt="%H:%M:%S")
     if hasattr(sys.stdout, "reconfigure"):
@@ -687,6 +756,18 @@ def main(argv=None) -> int:
         return health(args)
     if args.cmd == "eval":
         return evaluate(args)
+    if args.cmd == "defter":
+        return defter.run_cli(args)
+    if args.cmd == "cvkontrol":
+        return cvkontrol.run_cli(args)
+    if args.cmd == "uygunluk":
+        return show_fit(args.ilan)
+    if args.cmd == "kuyruk":
+        return oto.run_queue(args)
+    if args.cmd == "onayla":
+        return oto.run_approve(args)
+    if args.cmd == "oto":
+        return oto.run_auto(args)
     if args.cmd == "cv":
         return cvgen.run_cli(args, Store(ROOT / "data").jobs)
     if args.cmd == "basvurdum":

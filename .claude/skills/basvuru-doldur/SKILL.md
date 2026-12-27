@@ -1,6 +1,6 @@
 ---
 name: basvuru-doldur
-description: İş Radarı'ndaki ilanların şirket sitesindeki başvurularını Playwright tarayıcısında yapar. Gerekirse hesap açar, formu doldurur, ilana özel CV'yi yükler, onay kutularını işaretler, koşullar sağlanıyorsa GÖNDERİR ve Gmail'den teyit alıp kaydeder. CAPTCHA ve e-imzada durur. Kullanıcı "Bugün" görünümünden "Claude Code'a doldurt" listesini yapıştırdığında, "başvuruları doldur / gönder" ya da /basvuru-doldur dediğinde kullan.
+description: İş Radarı'ndaki ilanların şirket sitesindeki başvurularını Playwright tarayıcısında yapar. Gerekirse hesap açar, formu doldurur, ilana özel CV'yi yükler, onay kutularını işaretler, YALNIZ kullanıcının açıkça onayladığı ilanları gönderir ve Gmail'den teyit alıp kaydeder. CAPTCHA ve e-imzada durur. Kullanıcı "Bugün" görünümünden "Claude Code'a doldurt" listesini yapıştırdığında, "başvuruları doldur / gönder" ya da /basvuru-doldur dediğinde kullan.
 model: sonnet
 ---
 
@@ -9,18 +9,29 @@ model: sonnet
 Girdi: sitedeki "Bugün" görünümünün kopyaladığı liste (`<sıra>. <pozisyon> - <şirket> | id: <id> | <link>`).
 Liste yoksa kullanıcıya hangi ilanlar olduğunu sor; kendi başına ilan seçme.
 
-## Yetkiler (kullanıcı kararı, 2026-11-16)
+## Yetkiler (kullanıcı kararı, 2026-11-16, gönderim 2026-12-27'de onaya bağlandı)
 
-Kullanıcı şunları açıkça verdi: hesap açmak (e-posta mmert1erdogan@gmail.com), KVKK / gizlilik / şartlar / ihracat-yaptırım onay kutularını işaretlemek, formu **göndermek**. Her ilanda tek tek sorma.
+Kullanıcı şunları açıkça verdi: hesap açmak (e-posta: `cv/ozel/hazir_cevaplar.yaml`), KVKK / gizlilik / şartlar / ihracat-yaptırım onay kutularını işaretlemek. **Göndermek için açık onay şart** (tekil ya da toplu): onay `python -m radar onayla <id>` ile kaydedilir ya da kullanıcı aynı oturumda hangi ilanların gönderileceğini yazar. Yalnız liste yapıştırmak ya da "doldur" demek onay değildir: formları hazırla, özet tabloyu göster, onay iste.
 
 **Gönderme koşulları** (hepsi sağlanmalı, biri eksikse gönderme, formu hazır bırak ve raporla):
-1. İlan "Bugün" listesinden geldi, kapanmamış, kategori doğrudan/uygun/stretch.
+1. İlanı kullanıcı onayladı, ilan kapanmamış, kategori doğrudan/uygun/stretch.
 2. Yurt dışı ilanda `permit` "gerekli" değil (vize desteği yok + çalışma izni gerekli ilanlara başvurma, listeden geldiyse rapora "izin gerekli, atlandı" yaz). Formda "çalışma izni var mı" sorusuna dürüst cevap ver: yok.
 3. Zorunlu alanların hepsi `hazir_cevaplar.yaml` / CV'den dolduruldu. Boş kalan zorunlu alan varsa gönderme.
 4. Cevaplar CV ile çelişmiyor, uydurma yok.
-5. Günlük üst sınır: **5 gönderim** (kullanıcı tarih değiştirmedikçe). Fazlasını hazır bırak.
+5. Günlük üst sınır: **20 gönderim** (kullanıcı 2026-12-17: 5 idi, arttırılsın dedi; kullanıcı tekrar değiştirmedikçe). Fazlasını hazır bırak.
 
 **Gönderdikten sonra:** teyit sayfası ya da e-postayı gör, ilanı "Gmail teyidi" adımıyla kaydet (aşağıda). Gönderim teyit edilmediyse "gönderildi" yazma.
+
+## Otomatik koşu (`python -m radar oto`, kullanıcı kararı 2026-12-25)
+
+Prompt "gözetimsiz günlük başvuru koşusu" diyorsa:
+- Günlük koşu form açmaz: onaylıları gönderir, yeni ilanlara CV hazırlar, onay listesini Telegram'a yollar. Bu bölüm GÖNDER geçişi ve elle başlatılan `--mod doldur` içindir.
+- Liste gönderim onayı sayılmaz. CV'ler hazır (satırdaki `cv:` yolu), komut çalıştırma, Bash kullanma.
+- **DOLDUR** modunda hiçbir şey gönderilmez. "Şimdi Başvur / Apply / Devam" gibi ilk düğme de başvuru kaydı açabilir (Peoplise, 2026-12-25), ona basma. **GÖNDER** modunun listesinde yalnız `radar onayla` ile onaylanmış ilanlar olur. Hangi mod olduğu prompt'ta yazar ve bu skill'deki gönderim talimatlarından önce gelir.
+- Soru sorma, şifre isteme, hesap açma: şifre ya da kayıt isteyen ilanı "sende" yaz. Playwright profilinde açık oturum varsa kullan.
+- LinkedIn oturumu yalnız ilan sayfasındaki "Başvur / Apply" bağlantısını izlemek için. Kolay Başvuru formu açılırsa kapat, "atlandi" yaz. Giriş ya da güvenlik doğrulaması çıkarsa LinkedIn ilanlarını bırak.
+- `hazir_cevaplar.yaml`'ı değiştirme, eksik alanları sonuç dosyasının `eksik` listesine yaz.
+- `radar basvurdum` çalıştırma, kayıt ve Telegram özetini `radar oto` yapar. Tek yazacağın dosya prompt'taki `sonuc.json`.
 
 ## Kırmızı çizgiler (kullanıcı da kaldıramaz, teknik/etik sınır)
 
@@ -42,7 +53,7 @@ Maliyetin asıl kaynağı tam sayfa erişilebilirlik görüntüleri (her biri 10
 - Bir formu tek bir `browser_run_code_unsafe` çağrısında doldur (ad, e-posta, telefon, CV, eğitim). Alan alan tıklama yapma.
 - Başta, tek çağrıda: bütün LinkedIn ilanlarını tek bir arka plan sekmesinde sırayla açıp şirket linklerini çöz (`safety/go?url=` parametresi ya da `code#applyUrl`) ve Kolay Başvuru / kapanmış ilanları ayıkla.
 - Başta: CV PDF'lerini `.playwright-mcp/cv/<sıra>/` klasörüne kopyala. Playwright sadece proje klasöründen dosya yükleyebiliyor (Masaüstü yolu reddediliyor). Klasör gitignore'da.
-- Tek turda en fazla 5 ilan. Fazlası varsa ilk 5'i bitir, kullanıcıya "ikinci tur" de.
+- Aynı anda en fazla 4-5 sekme açık tut (Chrome donuyor), sırayla turlar halinde çalış; günlük sınır 20.
 - Bir ilanda 3 denemede ilerleme yoksa "hata" yaz ve geç.
 
 ## Bilinen akışlar
@@ -80,4 +91,4 @@ Maliyetin asıl kaynağı tam sayfa erişilebilirlik görüntüleri (her biri 10
 - Playwright tarayıcısı kullanıcının normal Chrome'undan ayrı bir profil kullanır (`~/.claude/playwright-profile`); şirket sitelerindeki oturumlar orada kalır. Açılan hesapların oturumu burada durur.
 - Her şirkete ayrı hesap isteyen sistemlerde (Workday, Siemens, Oracle) hesabı bir kez aç, sonraki başvurularda giriş yap. Oracle ve bazı Workday sitelerinde telefon (SMS) doğrulaması istenebilir: dur.
 - Bir sayfa 2-3 denemede yüklenmiyor ya da form bozuksa o ilanı "hata" diye raporla, takılma.
-- Sonuçlar tek turda en fazla 5 gönderim. Ek tur için kullanıcı "devam" der.
+- Günlük gönderim sınırı 20, onaylı ilanlar içinde.
