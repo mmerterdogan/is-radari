@@ -71,7 +71,7 @@ SKILLS: dict[str, tuple[str, str]] = {
     "hypermesh": ("HyperMesh/HyperWorks", r"hypermesh|hyperworks"),
     "lsdyna": ("LS-DYNA / crash", r"ls ?-? ?dyna|radioss|pam ?-?crash"),
     # a bare "fluent" is nearly always "fluent English": only count it next to another solver or as a program
-    "cfd": ("CFD", r"\bcfd\b|star ?-?ccm|openfoam|computational fluid|\bcfx\b|ansys[ /,()-]{0,4}fluent|"
+    "cfd": ("CFD", r"\bcfd\b|star ?-?ccm|openfoam|computational fluid|\bcfx\b|ansys[ /,()-]{0,4}fluent\b(?! (in |english|german|french))|"
                    r"(ansys|openfoam|comsol|cfx|star-ccm\+?)[^.;\n]{0,25}\bfluent\b(?![^.;\n]{0,20}(english|german|french|in ))|"
                    r"\bfluent ?[/&] ?cfx|\bfluent (cfd|solver|simulation|program|yazilim|analiz)"),
     "python": ("Python", r"\bpython\b"),
@@ -255,7 +255,7 @@ OTHER_DISCIPLINE = (r"electrical|elektrik|electronic|elektronik|embedded|gomulu|
 DIGITAL_DESIGN = (r"wireframe|figma|user research|usability|user flows?|user experience|\bui ?/ ?ux\b|\bux\b|"
                   r"mobile (and|&) web app|web and mobile app|digital (product|experience)|design system")
 MECH_TITLE = r"mechanical|makine|makina|mekanik|mechanik|maschinenbau|mecanique|\bfea\b|simulat|structural|additive|eklemeli|mechatron|mekatronik"
-CIVIL_TITLE = r"\bcivil\b|insaat|geotechnic"       # "structural" there is about buildings
+CIVIL_TITLE = r"\bcivil\b(?![ -](aero|aviation|aircraft|aerospace|nuclear))|insaat|geotechnic"       # "structural" there is about buildings
 
 # Research / PhD / generic titles must show a mechanical-engineering domain somewhere in the ad
 DOMAIN = (r"mechanic|makine|makina|mekanik|structural|yapisal|solid mechanic|material|malzeme|manufactur|imalat|uretim|"

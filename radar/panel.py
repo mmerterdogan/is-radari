@@ -9,6 +9,7 @@ the page says so; nothing is filled in. The file is private and is never publish
 from __future__ import annotations
 
 import json
+import re
 import webbrowser
 from collections import Counter
 from datetime import date, timedelta
@@ -25,6 +26,7 @@ OUT = PRIVATE / "panel.html"
 HISTORY = PRIVATE / "deney" / "isabet.json"
 KIND = {"olculen": "Ölçülen", "tahmin": "Tahmin", "hipotez": "Hipotez", "sentetik": "Sentetik"}
 STALE_DAYS = 2
+INTERN = re.compile(r"staj|\bintern", re.IGNORECASE)
 
 
 def pct(k: int, n: int) -> str:
@@ -45,18 +47,20 @@ def history(entry: dict, path: Path | None = None) -> list[dict]:
     return rows
 
 
-def accuracy(today: date) -> tuple[dict | None, int, int]:
-    """(history entry, ads the user calls suitable, of those the rules drop)"""
+def accuracy(today: date) -> tuple[dict | None, int, int, int]:
+    """(history entry, ads the user calls suitable, of those the rules drop, of those not class A or B)"""
     from .__main__ import ANSWER_KEY, compare_labels, load_config, rule_predictions
     labels = deney.read(ANSWER_KEY, [])
     jobs, _ = rule_predictions(load_config(), labels)
     predicted = {j.id: j.category for j in jobs}
     res = compare_labels(labels, predicted)
     if not res["n"]:
-        return None, 0, 0
+        return None, 0, 0, 0
     good = [r for r in labels if r.get("dogru") in ("dogrudan", "uygun") and r["ilan"]["id"] in predicted]
     lost = sum(predicted[r["ilan"]["id"]] == "dusuk" for r in good)
-    return {"tarih": today.isoformat(), "dogru": res["exact"], "etiket": res["n"], "yakin": res["near"]}, len(good), lost
+    by_id = {j.id: j for j in jobs}
+    unqueued = sum(uygunluk.assess(by_id[r["ilan"]["id"]])["sinif"] not in uygunluk.QUEUE for r in good)
+    return {"tarih": today.isoformat(), "dogru": res["exact"], "etiket": res["n"], "yakin": res["near"]}, len(good), lost, unqueued
 
 
 def collect(today: date, quick: bool = False) -> dict:
@@ -78,6 +82,9 @@ def collect(today: date, quick: bool = False) -> dict:
     out["ana"] = {"gorusme": k["gorusme"], "olgun": k["olgun"], "alt": k["alt"], "ust": k["ust"], "bekleyen": k["bekleyen"],
                   "huni": [("Başvuru", len(apps)), ("Test ya da video", stage("test", "video")),
                            ("İnsanla görüşme", stage("gorusme")), ("Teklif", stage("teklif"))]}
+    interns = sum(defter.reached(a, "gorusme") and bool(INTERN.search(a["pozisyon"] or "")) for a in apps)
+    out["ana"]["not"] = (f"Görüşmelerin {interns} tanesi staj programı. Mühendislik işi için kayıtlı görüşme: "
+                         f"{stage('gorusme') - interns}.") if interns else ""
     runs = deney.read(ROOT / "data" / "runs.json", [])
     health = []
     if runs:
@@ -107,7 +114,7 @@ def collect(today: date, quick: bool = False) -> dict:
     open_apps = [r for r in past if r["ilan"] and r["ilan"]["sinif"] in uygunluk.QUEUE and not defter.closed(r["a"])]
     open_ab = sum(uygunluk.assess(j)["sinif"] in uygunluk.QUEUE for j in jobs)
     ask("Hangi başvurularım gerçekten uygun?",
-        block("olculen", [f"Sonuçlanmamış ve A/B sınıfında {len(open_apps)} başvuru. Açık ilanlarda A/B: {open_ab}."],
+        block("olculen", [f"Sonuçlanmamış ve A/B sınıfında {len(open_apps)} başvuru. Açık ilanlarda A/B: {open_ab}.", f"Aşağıda en yeni {min(15, len(open_apps))} tanesi."],
               ["Şirket", "Pozisyon", "Tarih"],
               [(r["a"]["sirket"], r["a"]["pozisyon"], r["a"]["basvuru"]) for r in sorted(open_apps, key=lambda r: r["a"]["basvuru"], reverse=True)[:15]]))
 
@@ -130,12 +137,13 @@ def collect(today: date, quick: bool = False) -> dict:
                     block("tahmin", [f"{r['saat']} saat: {r['ad']}" for r in beceri.plan(demand["satirlar"], 40)] or ["Plan için yeterli talep yok."])]
     if not quick:
         what = beceri.scenarios(jobs)
-        skill_blocks.append(block("tahmin", [f"Bir şey eklenseydi kaç ilan daha A/B olurdu (bugün {what['ab']}). İşe alınma tahmini değil."],
+        skill_blocks.append(block("tahmin", [f"Bir şey eklenseydi kaç ilan daha A/B olurdu (bugün {what['ab']}). İşe alınma tahmini değil.", beceri.STRUCTURAL,
+                                             "CATIA, NX, HyperMesh, Abaqus kurallarda aktarılabilir sayılır, +0 işverenin görüşü değildir."],
                                   ["Eklenen", "Ek ilan"], [(r["ad"], "CV'de var" if r["var"] else f"+{r['kazanc']}") for r in what["satirlar"]]))
     ask("Hangi beceriyi öğrenmeliyim?", *skill_blocks)
 
     # ---- 6
-    buildable = {"python": "otomasyon çalışması", "fmea": "FMEA örneği", "cfd": "CFD vaka çalışması", "tolerans": "tolerans analizi örneği"}
+    buildable = {"python": "otomasyon çalışması", "fmea": "FMEA örneği", "tolerans": "tolerans analizi örneği"}
     rows = {r["beceri"]: r for r in demand["satirlar"]}
     ask("Hangi projeyi geliştirmeliyim?",
         block("olculen", ["Projeyle gösterilebilecek eksik becerilerin talebi. CV'de olanlar burada görünmez."], ["Proje", "İsteyen ilan", "Zorunlu"],
@@ -144,15 +152,17 @@ def collect(today: date, quick: bool = False) -> dict:
 
     # ---- 7
     channel_rows, verdict = haftalik.channels(apps, today)
+    tested = Counter(a["kanal"] or "bilinmiyor" for a in apps if defter.reached(a, "test") or defter.reached(a, "video"))
     ask("Hangi başvuru kanalı daha etkili?",
-        block("olculen", [verdict, "Kanallarda şirketler ve ilanlar farklı: bu bir deney değil."], ["Kanal", "Sonuçlanan", "Görüşme"],
-              [(c, x["olgun"], x["gorusme"]) for c, x in channel_rows]))
+        block("olculen", ["Yalnız görüşme sayısına göre: " + verdict, "Kanallarda şirketler ve ilanlar farklı: bu bir deney değil."], ["Kanal", "Sonuçlanan", "Test/video (tüm başvurular)", "Görüşme"],
+              [(c, x["olgun"], tested.get(c, 0), x["gorusme"]) for c, x in channel_rows]))
 
     # ---- 8
-    entry, suitable, lost = accuracy(today)
+    entry, suitable, lost, unqueued = accuracy(today)
     missed = deney.read(PRIVATE / "deney" / "kacan.json", {})
     ask("Hangi fırsatları yanlışlıkla kaçırıyorum?",
         block("olculen", [f"Senin uygun dediğin {suitable} etiketli ilanın {lost} tanesini kurallar eliyor ({pct(lost, suitable)}).",
+                          f"Başvuru kuyruğu açısından {unqueued} tanesi A/B değil ({pct(unqueued, suitable)}).",
                           *(deney.missed_summary(missed).split("\n") if missed else ["Elenenlerden haftalık örnek henüz etiketlenmedi (radar deney kacan)."])]))
 
     # ---- 9
@@ -200,7 +210,7 @@ def render(data: dict) -> str:
     out = [f'<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
            f"<title>İş Radarı paneli</title><style>{CSS}</style><h1>İş Radarı paneli</h1><p>{escape(data['tarih'])} · özel dosya, paylaşma</p>",
            f'<p>İnsanla görüşme oranı (süresi dolan başvurular)</p><p class="kpi">{escape(rate)}</p>'
-           f"<p>%95 aralık {100 * a['alt']:.1f} - {100 * a['ust']:.1f}. Bekleyen {a['bekleyen']}.</p><p class=\"huni\">"
+           f"<p>%95 aralık {100 * a['alt']:.1f} - {100 * a['ust']:.1f}. Bekleyen {a['bekleyen']}.</p><p><b>{escape(a.get('not', ''))}</b></p><p class=\"huni\">"
            + "".join(f"<span><b>{v}</b>{escape(k)}</span>" for k, v in a["huni"]) + "</p>",
            "<p>" + " ".join(f"<span class='tag'>{v}</span>" for v in KIND.values()) + "</p>"]
     for i, q in enumerate(data["sorular"], 1):

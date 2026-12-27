@@ -69,9 +69,14 @@ def scenarios(jobs: list[Job], own: frozenset | None = None) -> dict:
             "akici": len(fluent), "akici_ab": sum(now[j.id] for j in fluent)}
 
 
+STRUCTURAL = ("+0 çoğunlukla kuralın yapısından: tek bir zorunlu becerisi eksik ilan zaten B sayılır. "
+              "Öğrenmenin işe yaramadığı anlamına gelmez.")
+
+
 def scenario_report(s: dict) -> str:
     out = [f"Senaryo: bugün A/B {s['ab']} ilan. Tek bir şey eklenseydi kaç ilan daha A/B olurdu (işe alınma vaadi değil):"]
     out += [f"  {r['ad']:<34}{'CV\'de zaten var' if r['var'] else '+' + str(r['kazanc'])}" for r in s["satirlar"]]
+    out.append(f"  {STRUCTURAL}")
     out.append("  CATIA, NX, HyperMesh, Abaqus gibi araçlar kurallarda 'aktarılabilir' sayılır, sınıfı zaten düşürmez: "
                "+0, işverenin de öyle gördüğü anlamına gelmez.")
     out.append(f"  Akıcı ya da ileri İngilizce isteyen ilan: {s['akici']} ({s['akici_ab']} tanesi A/B). Kurallar bunu engel saymıyor.")

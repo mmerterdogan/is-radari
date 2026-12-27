@@ -177,11 +177,12 @@ def make_server(items: list[dict], save, token: str | None = None) -> ThreadingH
             self.reply(200, html.encode()) if self.local() and self.path == "/" else self.reply(404)
 
         def do_POST(self):
+            size = self.headers.get("Content-Length") or "0"
+            sent = self.rfile.read(min(int(size), 10_000)) if size.isdigit() else b""    # unread data would reset the connection
             if not self.local() or self.headers.get("X-Token") != token or self.path != "/kaydet":
                 return self.reply(403)
             try:
-                size = int(self.headers.get("Content-Length") or 0)
-                body = json.loads(self.rfile.read(min(size, 10_000)))
+                body = json.loads(sent)
                 if body.get("bitti"):
                     self.server.done = True
                 elif body["id"] in known and body["dogru"] in (*LABELS, ""):

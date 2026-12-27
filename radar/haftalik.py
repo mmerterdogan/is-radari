@@ -58,9 +58,11 @@ def monthly(counts: dict, jobs: list[Job], today: date) -> dict:
     while it lasts; a season can only be read after a year of these."""
     month = today.isoformat()[:7]
     new = [j for j in jobs if (j.first_seen or "").startswith(month)]
-    ab = sum(uygunluk.assess(j)["sinif"] in uygunluk.QUEUE for j in new)
     old = counts.get(month, {})
-    return {**counts, month: {"yeni": max(len(new), old.get("yeni", 0)), "ab": max(ab, old.get("ab", 0)), "son": today.isoformat()}}
+    ids = set(old.get("ilanlar", [])) | {j.id for j in new}
+    ab = set(old.get("ab_ilanlar", [])) | {j.id for j in new if uygunluk.assess(j)["sinif"] in uygunluk.QUEUE}
+    return {**counts, month: {"yeni": len(ids), "ab": len(ab), "son": today.isoformat(),
+                              "ilanlar": sorted(ids), "ab_ilanlar": sorted(ab)}}
 
 
 def old_rules(today: date) -> list[str]:

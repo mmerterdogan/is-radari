@@ -526,3 +526,12 @@ def test_fluent_english_is_not_the_cfd_solver():
         assert not re.search(rx, text), text
     for text in ("experience with ansys fluent", "ansys (fluent) or openfoam", "fluent/cfx bilgisi", "cfd analizi", "star-ccm+"):
         assert re.search(rx, text), text
+
+
+def test_civil_aerospace_is_not_civil_engineering_and_fluent_after_ansys_is_english():
+    import re
+    from radar import match
+    assert not re.search(match.CIVIL_TITLE, "design engineer, civil aerospace")
+    assert re.search(match.CIVIL_TITLE, "civil structural engineer")
+    assert not re.search(match.SKILLS["cfd"][1], "ansys, fluent english required")
+    assert re.search(match.SKILLS["cfd"][1], "ansys fluent experience")

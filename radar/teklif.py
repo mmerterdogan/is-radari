@@ -44,6 +44,9 @@ def total(s: dict, weights: dict, used: list[str]) -> float:
 
 
 def compare(offers: list[dict], weights: dict, seed: int = 1) -> dict:
+    unknown = [k for k in weights if k not in NAMES]
+    if unknown:
+        raise ValueError(f"bilinmeyen ağırlık: {', '.join(unknown)}")
     table = {o["ad"]: scores(o) for o in offers}
     used = [k for k in weights if weights[k] > 0 and all(k in s for s in table.values())]
     left_out = [k for k in weights if weights[k] > 0 and k not in used]
@@ -52,7 +55,7 @@ def compare(offers: list[dict], weights: dict, seed: int = 1) -> dict:
     best = lambda w: max(table, key=lambda n: total(table[n], w, used))      # noqa: E731
     winner = best(weights)
     flips = [(k, label, best({**weights, k: weights[k] * factor})) for k in used
-             for factor, label in ((0, "yok sayılırsa"), (2, "iki katı olursa"))]
+             for factor, label in ((0, "yok sayılırsa"), (2, "iki katı olursa")) if factor or len(used) > 1]
     r = random.Random(seed)
     wins = dict.fromkeys(table, 0)
     for _ in range(TRIALS):

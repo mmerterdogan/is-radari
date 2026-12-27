@@ -59,7 +59,7 @@ def render(content: dict, lang: str, name: str, hide: str = "tam", variant: str 
                 lines += [f"{e['baslik']}  {'' if hide == 'tarih_gizli' else e.get('tarih', '')}".strip(), e["alt"]]
         elif part in ("deneyim", "projeler"):
             for e in (x for x in c[part] if cvgen._keep(x, drop)):
-                lines.append(f"{e['baslik']}  {e.get('tarih', '')}".strip())
+                lines.append(f"{e['baslik']}  {'' if hide == 'tarih_gizli' else e.get('tarih', '')}".strip())
                 bullet = e.get("uzun") if long and e.get("uzun") else e.get("madde")
                 if bullet:
                     lines.append(f"- {bullet}")
