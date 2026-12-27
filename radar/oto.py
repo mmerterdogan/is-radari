@@ -19,11 +19,12 @@ import os
 import re
 import shutil
 import subprocess
+import time
 from datetime import datetime, timedelta, timezone
 from html import escape
 from pathlib import Path
 
-from . import cvgen, cvkontrol, defter, notify, uygunluk
+from . import cvgen, cvkontrol, defter, notify, politika, uygunluk
 from .http import Fetcher
 from .models import Job, _norm
 from .sources import linkedin
@@ -71,6 +72,11 @@ def approved_jobs(jobs: list[Job], items: dict, applied: set[str], state: dict, 
             and tried.get(j.id, {}).get("durum") not in SENT and items[j.id].get("cv") == version(j)]
 
 
+def save_state(state: dict) -> None:
+    STATE_DIR.mkdir(parents=True, exist_ok=True)
+    (STATE_DIR / "durum.json").write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
 def answers_stamp() -> float:
     return ANSWERS.stat().st_mtime if ANSWERS.exists() else 0.0
 
@@ -89,6 +95,7 @@ def select(jobs: list[Job], applied: set[str], state: dict, dry: bool, limit: in
     def eligible(j: Job) -> bool:
         t = tried.get(j.id, {})
         return (not j.closed and j.category in GOOD and j.permit != "gerekli" and j.extra.get("apply") != "easy"
+                and politika.can_apply(j.url, approved=True)
                 and bool(j.url) and (j.first_seen or "") >= cutoff and j.id not in applied
                 and t.get("durum") not in FINAL
                 and not (dry and t.get("durum") == "dolduruldu")
@@ -182,8 +189,10 @@ Sınıra ulaşınca dur. Liste sınırdan uzun, fazlası yedek. CV'ler hazır, y
 Her ilandan önce Gmail'de şirket adıyla ara (newer_than:120d). Aynı pozisyona başvuru teyidi varsa "atlandi" yaz.
 
 Her ilan bittikçe (sona bırakma) `{result}` dosyasını baştan yaz. Biçim:
-[{{"id": "...", "durum": "gonderildi|teyitsiz|dolduruldu|eksik|sende|atlandi|hata", "not": "kısa açıklama", "eksik": ["cevaplanamayan alan adları"]}}]
+[{{"id": "...", "durum": "gonderildi|teyitsiz|dolduruldu|eksik|sende|atlandi|dogrulama|hata", "not": "kısa açıklama", "eksik": ["cevaplanamayan alan adları"]}}]
 "eksik" = form dolduruldu ama cevabı hazır_cevaplar'da olmayan zorunlu alan kaldı. "eksik" listesine soruyu yaz.
+"dogrulama" = LinkedIn giriş ya da güvenlik doğrulaması istedi. Hiçbir şey deneme, LinkedIn sayfasını kapat.
+LinkedIn'de yalnız listedeki ilanın sayfasını aç ve "Başvur" linkini izle. Arama, profil, mesaj, Kolay Başvuru yok.
 "sende" = CAPTCHA, e-imza, SMS, kamera ya da hesap/şifre yüzünden kullanıcıya kaldı.
 Nota telefon, adres gibi kişisel bilgi yazma.
 
@@ -230,7 +239,8 @@ def record(state: dict, results: list[dict], ids: set[str], day: str, dry: bool,
 
 
 LABEL = {"gonderildi": "✅ Gönderildi", "teyitsiz": "❔ Gönderildi, teyitsiz", "dolduruldu": "📝 Dolduruldu (gönderilmedi)",
-         "sende": "✋ Sende bekliyor", "eksik": "❓ Cevap eksik (yazınca tekrar denenir)", "hata": "⚠️ Hata", "atlandi": "⏭ Atlandı"}
+         "sende": "✋ Sende bekliyor", "eksik": "❓ Cevap eksik (yazınca tekrar denenir)", "hata": "⚠️ Hata",
+         "dogrulama": "🔒 LinkedIn doğrulama istedi, bugün LinkedIn'e girilmeyecek", "atlandi": "⏭ Atlandı"}
 
 
 def summary(jobs: list[Job], results: list[dict], day: str, dry: bool, state: dict, code: int) -> str:
@@ -285,6 +295,8 @@ def by_hand(jobs: list[Job], fit: dict[str, dict], state: dict, limit: int = 10)
     def why(j: Job) -> str:
         if j.extra.get("apply") == "easy":
             return "Kolay Başvuru"
+        if not politika.can_apply(j.url, approved=True):
+            return "bu sitede başvuruyu sen yaparsın"
         return {"sende": "hesap ya da kod istiyor", "atlandi": "otomatik form yok, ilandan başvur"}.get(tried.get(j.id, {}).get("durum"), "")
 
     apps, _ = defter.build(defter.load())
@@ -329,7 +341,9 @@ def run_approve(args) -> int:
         done, bad = applied_ids(), 0
         for i in args.ids:
             j = by_id.get(i)
-            why = ("ilan bulunamadı" if j is None else "ilan kapalı" if j.closed else "zaten başvuruldu" if i in done else "")
+            why = ("ilan bulunamadı" if j is None else "ilan kapalı" if j.closed else "zaten başvuruldu" if i in done
+                   else "Kolay Başvuru, elle yapılır" if j.extra.get("apply") == "easy"
+                   else "bu platformda otomatik başvuru kapalı" if not politika.can_apply(j.url, approved=True) else "")
             if why:
                 print(f"✗ {i}: {why}, onaylanmadı")
                 bad += 1
@@ -428,7 +442,7 @@ def run_pass(dry: bool, jobs: list[Job], max_forms: int, day: str, state: dict) 
         notify.send(f"⚠️ Otomatik başvuru {day} başlamadı: {escape(type(exc).__name__)}: {escape(str(exc))[:300]}")
         return 1
     results = record(state, read_json(result_path, []), {j.id for j in jobs}, day, dry, answers_stamp())
-    (STATE_DIR / "durum.json").write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
+    save_state(state)
     sent = [r["id"] for r in results if r.get("durum") == "gonderildi"]
     if sent:
         record_applied(ROOT / "cv" / "ozel" / "basvuru_kaydi.json", sent, datetime.now(timezone.utc))
@@ -437,6 +451,29 @@ def run_pass(dry: bool, jobs: list[Job], max_forms: int, day: str, state: dict) 
         save_approvals({i: a for i, a in approvals().items() if i not in used})
     notify.send(summary(jobs, results, day, dry, state, code))
     return 0 if results else 1
+
+
+def submit(ready: list[Job], day: str, state: dict) -> int:
+    """Submit approved ads. Company sites go in one run. LinkedIn ads open a page with the user's account, so each
+    gets its own run: that way the daily limit and the pause are kept by code, not by an instruction."""
+    ready = [j for j in ready if politika.can_apply(j.url, approved=True) and j.extra.get("apply") != "easy"]
+    paced = [j for j in ready if politika.platform(j.url) == "linkedin"]
+    rest = [j for j in ready if j not in paced]
+    rc = run_pass(False, rest, len(rest), day, state) if rest else 0
+    for n, j in enumerate(paced):
+        wait = politika.wait_for("linkedin", state, datetime.now())
+        if wait is None:
+            notify.send(f"İş Radarı {day}: LinkedIn'in günlük sınırı doldu, {len(paced) - n} onaylı ilan yarına kaldı.")
+            break
+        time.sleep(wait)
+        politika.take("linkedin", state, datetime.now())
+        save_state(state)
+        rc = run_pass(False, [j], 1, day, state) or rc
+        if state.get("ilanlar", {}).get(j.id, {}).get("durum") == "dogrulama":
+            politika.stop("linkedin", state, datetime.now())
+            save_state(state)
+            break
+    return rc
 
 
 def run_auto(args) -> int:
@@ -459,13 +496,14 @@ def run_auto(args) -> int:
         ready = approved_jobs(everything, approvals(), applied_ids(), state, lambda j: cvgen.cv_version(content, j))
         ready = still_open(ready[:max(0, DAILY_CAP - sent_today)], DAILY_CAP)
         if ready:
-            rc = run_pass(False, ready, len(ready), day, state)
+            rc = submit(ready, day, state)
         elif args.mod == "gonder":
             print("Gönderilecek onaylı ilan yok. Önce: python -m radar onayla <id>")
     if args.mod is None:
         rc = run_prepare(everything, args.sayi, day, state) or rc
     if args.mod == "doldur":
         queue, _ = todays_queue(everything, state, 2 * (args.sayi + SPARE))
+        queue = [j for j in queue if politika.platform(j.url) != "linkedin"]     # the account only opens approved ads
         queue = still_open(queue, args.sayi + SPARE)
         if queue:
             rc = run_pass(True, queue, args.sayi, day, state) or rc

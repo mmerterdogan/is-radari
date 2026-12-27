@@ -1,0 +1,105 @@
+# Hangi platformda hangi işlem yapılabilir. Kod bu tabloyu radar/politika.py ile okur, tabloda olmayan işlem yapılmaz.
+# Bu dosyayı yalnız kullanıcının açık kararıyla değiştir. Gözetimsiz koşunun yazma izni yok.
+#
+#   ALLOWED            serbest
+#   OFFICIAL_API_ONLY  yalnız platformun herkese açık resmî API'siyle
+#   REQUIRES_APPROVAL  yalnız kullanıcının onayladığı ilanda
+#   MANUAL_ONLY        kullanıcı kendisi yapar
+#   PROHIBITED         yapılmaz
+#   UNKNOWN            koşulları doğrulanmadı, otomatik yapılmaz
+#
+# "tarih" kuralın son kontrol edildiği gün. robots.txt izni, kullanım koşullarının izin verdiği anlamına gelmez.
+
+linkedin:
+  site: linkedin.com
+  tarih: 2026-12-27
+  kaynak: https://www.linkedin.com/help/linkedin/answer/a1341387
+  not: >-
+    LinkedIn kazımayı ve işlem otomasyonunu yasaklıyor, hesabı kısıtlayabilir. Girişsiz ilan okuma ve onaylı ilanın
+    linkini izleme, riski bilerek verilmiş kullanıcı kararı (2026-12-27).
+  sinir: { gunluk: 5, ara_saniye: 120 }     # hesapla açılan ilan sayfası
+  islem:
+    ilan_okuma: ALLOWED                     # girişsiz, hesaba bağlı değil, 429'da durur
+    alarm_maili: ALLOWED                    # kullanıcının kendi posta kutusu
+    basvuru: REQUIRES_APPROVAL              # yalnız "Başvur" linkini izleyip şirket sitesine geçmek
+    kolay_basvuru: MANUAL_ONLY
+    mesaj: MANUAL_ONLY
+    baglanti_istegi: MANUAL_ONLY
+    begeni_yorum: MANUAL_ONLY
+    paylasim: MANUAL_ONLY
+
+sirket_sitesi:                              # aşağıda adı geçmeyen her site
+  tarih: 2026-12-27
+  not: Kullanıcı kararı. CAPTCHA, e-imza ve SMS kodunda durulur.
+  islem:
+    basvuru: REQUIRES_APPROVAL
+
+greenhouse:
+  tarih: 2026-12-27
+  kaynak: https://boards-api.greenhouse.io
+  islem: { ilan_okuma: OFFICIAL_API_ONLY }
+
+lever:
+  tarih: 2026-12-27
+  kaynak: https://api.lever.co
+  islem: { ilan_okuma: OFFICIAL_API_ONLY }
+
+ashby:
+  tarih: 2026-12-27
+  kaynak: https://api.ashbyhq.com
+  islem: { ilan_okuma: OFFICIAL_API_ONLY }
+
+smartrecruiters:
+  tarih: 2026-12-27
+  kaynak: https://api.smartrecruiters.com
+  not: API adresinin robots.txt'i arama motorlarına kapalı. Okunan uç, şirketlerin ilan yayını için açılmış herkese açık API.
+  islem: { ilan_okuma: OFFICIAL_API_ONLY }
+
+workday:
+  tarih: 2026-12-27
+  not: Şirketin herkese açık kariyer sayfasının kullandığı uç, girişsiz. robots.txt 429 döndüğü için okunamadı.
+  islem: { ilan_okuma: ALLOWED }
+
+hrpeak:
+  tarih: 2026-12-27
+  kaynak: https://kariyer.roketsan.com.tr/robots.txt
+  not: Girişsiz, robots.txt izin veriyor (Roketsan ve TEI).
+  islem: { ilan_okuma: ALLOWED }
+
+baykar:
+  tarih: 2026-12-27
+  kaynak: https://kariyer.baykartech.com/robots.txt
+  not: Girişsiz, robots.txt izin veriyor.
+  islem: { ilan_okuma: ALLOWED }
+
+youthall:
+  site: youthall.com
+  tarih: 2026-12-27
+  kaynak: https://www.youthall.com/robots.txt
+  not: Girişsiz, robots.txt izin veriyor. Başvuru hesap istiyor.
+  islem: { ilan_okuma: ALLOWED, basvuru: MANUAL_ONLY }
+
+euraxess:
+  site: euraxess.ec.europa.eu
+  tarih: 2026-12-27
+  kaynak: https://euraxess.ec.europa.eu/robots.txt
+  not: Girişsiz, robots.txt izin veriyor.
+  islem: { ilan_okuma: ALLOWED, basvuru: REQUIRES_APPROVAL }
+
+kariyerkapisi:
+  site: kariyerkapisi.gov.tr
+  tarih: 2026-12-27
+  not: Kamu ilanları, girişsiz. Başvuru e-Devlet kimliği ister.
+  islem: { ilan_okuma: ALLOWED, basvuru: MANUAL_ONLY }
+
+kariyernet:
+  site: kariyer.net
+  tarih: 2026-12-27
+  not: Otomasyonla ilgili açık bir koşul bulunamadı.
+  islem: { ilan_okuma: UNKNOWN, alarm_maili: ALLOWED, basvuru: UNKNOWN }
+
+indeed:
+  site: indeed.com
+  tarih: 2026-12-27
+  not: Kullanım koşulları henüz okunmadı.
+  islem: { ilan_okuma: UNKNOWN, alarm_maili: ALLOWED, basvuru: UNKNOWN }

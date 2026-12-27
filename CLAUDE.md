@@ -19,6 +19,7 @@ GitHub Actions `daily.yml` her gün 05:00 UTC (08:00 TR): testler → `python -m
 - `config.yaml` — profil, arama sorguları, filtreler, hedef şirketler, model ayarları
 - `cv/cv.md` — CV'nin herkese açık kaynak metni (ön yazı, LLM değerlendirmesi, CV uyum kontrolü kullanır)
 - `radar/uygunluk.py` — `match.py` alanlarının üstüne A/B/C/D/E/U sınıfı, kesin engeller, zorunlu/tercih şart tablosu. CV'de olmayan ama yakın araç "aktarılabilir" görünür, "var" görünmez. `config.yaml > profile.unconfirmed` CV'de olmayan becerileri dışarıda tutar.
+- `platformlar.yaml` + `radar/politika.py` — platform başına işlem izinleri, kaynağı ve tarihi. Tabloda olmayan ya da `UNKNOWN` işlem yapılmaz. Tablo yalnız kullanıcı kararıyla değişir. LinkedIn'de hesapla yalnız onaylı ilanın "Başvur" linki izlenir: günde 5, aralarında 2 dk, doğrulama çıkarsa o gün durur.
 - `radar/defter.py` — gizli `cv/ozel/defter.json` olay defteri. Başvuru, ret, test, video ve insanla görüşme ayrı olaydır, otomatik onay maili yanıt sayılmaz.
 - `radar/cvkontrol.py` — CV PDF denetimi, okuyucular `requirements-local.txt`'te (Actions'ta gerekmez).
 - `radar/cvgen.py` — ilana özel tek sayfalık Word/PDF CV: dil/versiyon seçimi (`pick`, site `data.json`'a `cv` alanı olarak gider) ve maddeleri ilan anahtar kelimelerine göre sıralama. İçerik gizli `cv/ozel/cv.yaml` + `cv/ozel/sablon.docx`'ten gelir (gitignore'da); PDF Word COM ile, kullanıcının açık Word'ü kapatılmaz. Kullanıcının bilgisayarında Görev Zamanlayıcı "Is Radari - gunluk CV" her sabah `cv/ozel/gunluk_cv.ps1` → `git pull` + `cv --yeni --gun 7` çalıştırır; bu yüzden `data/` ve `site/data.json`'u yerelde değiştirilmiş bırakma (pull --ff-only bozulur).
@@ -36,6 +37,7 @@ python -m radar kuyruk                     # bugünkü başvuru kuyruğu (deği�
 python -m radar onayla <id...> [--iptal]   # gönderim onayı (onaysız hiçbir şey gönderilmez)
 python -m radar oto [--mod doldur|gonder]  # onaylıları gönder, CV + onay listesi hazırla, yeni mailleri oku
 python -m radar defter [--liste|--csv|--sil NO]  # başvuru defteri ve gerçek görüşme oranı
+python -m radar izin [platform] [--al|--dur]  # izin tablosu, LinkedIn günlük hakkı
 python -m radar uygunluk <ilan>            # A-E/U sınıfı, engel, şart tablosu, CV, işe alımcı
 python -m radar cvkontrol [klasor]         # PDF'leri 5 okuyucuyla aç, eksik alan ve dayanaksız iddia ara
 python -m radar cv <ilan> | --yeni | --temel   # ilana özel CV (çıktı: cv/ozel/cv.yaml > cikti_klasoru)

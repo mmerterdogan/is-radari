@@ -13,6 +13,7 @@ from urllib.parse import quote
 
 from bs4 import BeautifulSoup
 
+from .. import politika
 from ..http import Fetcher
 from ..models import Job
 
@@ -126,6 +127,8 @@ def fetch(cfg: dict, fetcher: Fetcher) -> list[Job]:
 
 def enrich(job: Job, fetcher: Fetcher) -> None:
     """Fetch the full description, seniority / employment type, applicant count and closed flag."""
+    if not politika.allowed("linkedin", "ilan_okuma"):
+        return
     r = fetcher.get(DETAIL.format(id=job.native_id))
     if r is None:
         return

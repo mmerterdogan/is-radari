@@ -10,6 +10,7 @@
     python -m radar health              # try every source on a small live sample (parser check, writes nothing)
     python -m radar eval [--llm]        # accuracy against the hand-labelled ads in data/cevap_anahtari.json
     python -m radar kuyruk | onayla | oto   # local applications: queue, approval, form filling (radar/oto.py)
+    python -m radar izin [platform] [--al|--dur]   # what may be automated where (platformlar.yaml)
     python -m radar cv <ilan> | --yeni | --temel   # one-page CV for an ad from the private cv/ozel/ (radar/cvgen.py)
 """
 from __future__ import annotations
@@ -27,7 +28,7 @@ from pathlib import Path
 
 import yaml
 
-from . import cvgen, cvkontrol, defter, match, notify, oto, uygunluk
+from . import cvgen, cvkontrol, defter, match, notify, oto, politika, uygunluk
 from .http import Fetcher
 from .models import Job, _norm, now_iso
 from .sources import SOURCES, linkedin
@@ -452,6 +453,9 @@ def run(args) -> int:
         scfg = cfg["search"].get(name, {})
         if not scfg.get("enabled", False) or (args.only and name != args.only):
             continue
+        if not politika.allowed(name, "ilan_okuma"):
+            log.warning("source %s skipped: platformlar.yaml does not allow it", name)
+            continue
         fetcher = Fetcher(delay=float(scfg.get("delay_seconds", 2)))
         try:
             found = fetch_source(scfg, fetcher)
@@ -612,7 +616,7 @@ def health(args) -> int:
     rows = []
     for name, fetch_source in SOURCES.items():
         scfg = cfg["search"].get(name, {})
-        if not scfg.get("enabled", False):
+        if not scfg.get("enabled", False) or not politika.allowed(name, "ilan_okuma"):
             continue
         t0 = time.time()
         try:
@@ -742,6 +746,10 @@ def main(argv=None) -> int:
     y = sub.add_parser("onayla", help="approve ads for submission; nothing is submitted without this")
     y.add_argument("ids", nargs="*", help="ad ids (none: list the current approvals)")
     y.add_argument("--iptal", action="store_true", help="withdraw the given approvals (none given: all)")
+    z = sub.add_parser("izin", help="platform permission table; page allowance for LinkedIn")
+    z.add_argument("platform", nargs="?")
+    z.add_argument("--al", action="store_true", help="use one page view of today's allowance (waits for the gap)")
+    z.add_argument("--dur", action="store_true", help="no more page views today (login or security check appeared)")
     args = p.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s", datefmt="%H:%M:%S")
     if hasattr(sys.stdout, "reconfigure"):
@@ -762,6 +770,8 @@ def main(argv=None) -> int:
         return cvkontrol.run_cli(args)
     if args.cmd == "uygunluk":
         return show_fit(args.ilan)
+    if args.cmd == "izin":
+        return politika.run_cli(args)
     if args.cmd == "kuyruk":
         return oto.run_queue(args)
     if args.cmd == "onayla":

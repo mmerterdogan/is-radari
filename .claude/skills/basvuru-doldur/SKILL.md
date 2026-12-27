@@ -29,7 +29,7 @@ Prompt "gözetimsiz günlük başvuru koşusu" diyorsa:
 - Liste gönderim onayı sayılmaz. CV'ler hazır (satırdaki `cv:` yolu), komut çalıştırma, Bash kullanma.
 - **DOLDUR** modunda hiçbir şey gönderilmez. "Şimdi Başvur / Apply / Devam" gibi ilk düğme de başvuru kaydı açabilir (Peoplise, 2026-12-25), ona basma. **GÖNDER** modunun listesinde yalnız `radar onayla` ile onaylanmış ilanlar olur. Hangi mod olduğu prompt'ta yazar ve bu skill'deki gönderim talimatlarından önce gelir.
 - Soru sorma, şifre isteme, hesap açma: şifre ya da kayıt isteyen ilanı "sende" yaz. Playwright profilinde açık oturum varsa kullan.
-- LinkedIn oturumu yalnız ilan sayfasındaki "Başvur / Apply" bağlantısını izlemek için. Kolay Başvuru formu açılırsa kapat, "atlandi" yaz. Giriş ya da güvenlik doğrulaması çıkarsa LinkedIn ilanlarını bırak.
+- LinkedIn oturumu yalnız ilan sayfasındaki "Başvur / Apply" bağlantısını izlemek için. Kolay Başvuru formu açılırsa kapat, "atlandi" yaz. Giriş ya da güvenlik doğrulaması çıkarsa "dogrulama" yaz ve LinkedIn sayfasını kapat.
 - `hazir_cevaplar.yaml`'ı değiştirme, eksik alanları sonuç dosyasının `eksik` listesine yaz.
 - `radar basvurdum` çalıştırma, kayıt ve Telegram özetini `radar oto` yapar. Tek yazacağın dosya prompt'taki `sonuc.json`.
 
@@ -37,7 +37,7 @@ Prompt "gözetimsiz günlük başvuru koşusu" diyorsa:
 
 - **CAPTCHA çözme, atlatma.** Çıkarsa o sekmeyi bırak, raporla.
 - **E-imza** (adını yasal imza olarak yazdıran adım) kullanıcıya kalır.
-- **LinkedIn'e giriş yapma, LinkedIn Kolay Başvuru formunu doldurma.** LinkedIn ilanında sadece "Apply / Başvur" (şirket sitesine yönlendiren) bağlantısını izle. Kolay Başvuru çıkarsa o ilanı "Kolay Başvuru - sana bırakıldı" diye atla.
+- **LinkedIn'e giriş yapma, LinkedIn Kolay Başvuru formunu doldurma.** LinkedIn ilanında sadece "Apply / Başvur" (şirket sitesine yönlendiren) bağlantısını izle. Kolay Başvuru çıkarsa o ilanı "Kolay Başvuru - sana bırakıldı" diye atla. Yalnız onaylı ilanın sayfası açılır, günde en çok 5, aralarında en az 2 dakika. Giriş ya da güvenlik doğrulaması çıkarsa `python -m radar izin linkedin --dur` çalıştır ve o gün LinkedIn'i bırak (kullanıcı kararı, 2026-12-27).
 - **Şifre:** hesap açarken kullanıcı şifreyi aynı mesajda ya da prompt'ta verir ("şifre: ..."). Sadece o formda kullan. **Hiçbir dosyaya, repoya, hafızaya, log'a, açık döngülere yazma**, raporda tekrarlama. Şifre verilmediyse hesap açmayı atla ve iste. Hangi sitede hangi e-postayla hesap açıldığını (şifresiz) `cv/ozel/hesaplar.json`'a yaz.
 - E-posta doğrulama kodu / bağlantısı: Gmail'den (`mcp__claude_ai_Gmail__search_threads`, `newer_than:1h from:<site>`) oku, gir. Telefon (SMS) kodu gelirse dur, kullanıcıya bırak.
 - Sadece `cv/ozel/hazir_cevaplar.yaml`, `cv/ozel/cv.yaml` ve `cv/cv.md`'deki bilgileri kullan. Boş (`""`) bırakılmış alanı (maaş, başlama tarihi, not ortalaması, TC kimlik, doğum tarihi...) uydurma: formda boş bırak, raporda "senden bekleyen" diye listele. Kullanıcı aynı oturumda cevap verirse `hazir_cevaplar.yaml`'a da yaz.
@@ -51,7 +51,7 @@ Maliyetin asıl kaynağı tam sayfa erişilebilirlik görüntüleri (her biri 10
 
 - Tam sayfa `browser_snapshot` ALMA. Sayfayı `filename` ile dosyaya yaz ve Bash `grep` ile sadece textbox/combobox/checkbox/radio/button satırlarını oku, ya da alanları tek bir `browser_run_code_unsafe` çağrısıyla listele. Açılır liste seçeneklerini `listbox` öğesinin `ariaSnapshot()`'ından oku.
 - Bir formu tek bir `browser_run_code_unsafe` çağrısında doldur (ad, e-posta, telefon, CV, eğitim). Alan alan tıklama yapma.
-- Başta, tek çağrıda: bütün LinkedIn ilanlarını tek bir arka plan sekmesinde sırayla açıp şirket linklerini çöz (`safety/go?url=` parametresi ya da `code#applyUrl`) ve Kolay Başvuru / kapanmış ilanları ayıkla.
+- LinkedIn ilanlarını toplu açma. Her LinkedIn sayfasından önce `python -m radar izin linkedin --al` çalıştır (gerekirse bekler, gözetimsiz koşuda bunu kod yapar, komut çalıştırma). "Hak bitti" derse sayfayı açma, ilanı yarına bırak. Şirket linkini `safety/go?url=` parametresinden ya da `code#applyUrl`'den al.
 - Başta: CV PDF'lerini `.playwright-mcp/cv/<sıra>/` klasörüne kopyala. Playwright sadece proje klasöründen dosya yükleyebiliyor (Masaüstü yolu reddediliyor). Klasör gitignore'da.
 - Aynı anda en fazla 4-5 sekme açık tut (Chrome donuyor), sırayla turlar halinde çalış; günlük sınır 20.
 - Bir ilanda 3 denemede ilerleme yoksa "hata" yaz ve geç.
