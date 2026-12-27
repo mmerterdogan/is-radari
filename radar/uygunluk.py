@@ -107,7 +107,7 @@ def requirements(job: Job, own: frozenset | set) -> list[dict]:
 
 def other_degree(text: str) -> bool:
     """Every sentence that names the wanted degree names other departments only."""
-    wanted = [p for p in re.split(r"[.;\n•*]", text) if re.search(r"muhendisli[gk]", p) and re.search(r"mezun", p)]
+    wanted = [p for p in re.split(r"[.;\n•*]", text) if re.search(r"muhendisli[gk]|bolum|fakulte", p) and re.search(r"mezun", p)]
     return bool(wanted) and all(re.search(OTHER_DEGREE, p) and not re.search(OPEN_DEGREE, p) for p in wanted) \
         and match._degree_field(text) != "makine"
 

@@ -1,0 +1,71 @@
+{
+  "guncel": "2026-12-27",
+  "satirlar": [
+    {
+      "ulke": "Almanya",
+      "rol": "Makine mühendisi, işe yeni başlayan",
+      "tutar": "4.640 €",
+      "tur": "brüt, aylık (38 saat, ikramiye hariç)",
+      "donem": "2025-2026",
+      "kaynak": "IG Metall / WSI Lohnspiegel",
+      "link": "https://www.igmetall.de/download/20250430_IGM_Bro_Ingenieur_Geh_lter_2025_2026_Bayern_DE_Web_7b2603aa7aac7e46437eed549c1ef53c577ca539.pdf",
+      "not": "60.000'den fazla mühendisin beyanı, tüm Almanya. Ar-Ge mühendisi 4.860 €.",
+      "tip": "piyasa"
+    },
+    {
+      "ulke": "İsveç",
+      "rol": "Mühendis, lisans (högskoleingenjör)",
+      "tutar": "39.700 SEK",
+      "tur": "aylık, en az",
+      "donem": "2026",
+      "kaynak": "Sveriges Ingenjörer",
+      "link": "https://www.sverigesingenjorer.se/lon/lonestatistik/ingangslon/",
+      "not": "Sendikanın önerdiği alt sınır. Yüksek lisanslı mühendis (civilingenjör) için 42.000 SEK.",
+      "tip": "öneri"
+    },
+    {
+      "ulke": "İrlanda",
+      "rol": "Yeni mezun mühendis, tüm dallar",
+      "tutar": "39.000 €",
+      "tur": "yıllık",
+      "donem": "2026",
+      "kaynak": "Engineers Ireland",
+      "link": "https://www.engineersireland.ie/Resources/Engineers-TV/graduate-engineers-earn-39000-a-year-reveals-engineers-ireland-salary-report-2026",
+      "not": "1.500'den fazla mühendisle anket, başlangıç rakamı.",
+      "tip": "piyasa"
+    },
+    {
+      "ulke": "Hollanda",
+      "rol": "30 yaş altı nitelikli göçmen",
+      "tutar": "4.357 €",
+      "tur": "brüt, aylık, vize için en az",
+      "donem": "2026",
+      "kaynak": "IND",
+      "link": "https://ind.nl/en/required-amounts-income-requirements",
+      "not": "Piyasa maaşı değil, vize şartı. Her yıl 1 Ocak'ta değişir.",
+      "tip": "vize"
+    },
+    {
+      "ulke": "Türkiye",
+      "rol": "Mühendis, işe ilk giriş",
+      "tutar": "94.500 TL",
+      "tur": "brüt, en az",
+      "donem": "2026",
+      "kaynak": "TMMOB (Mimarlar Odası Antalya sayfası)",
+      "link": "https://www.antmimod.org.tr/muhendis-mimar-ve-sehir-plancilari-asgari-ucreti",
+      "not": "Odanın belirlediği taban, 2027 rakamı bulunamadı.",
+      "tip": "öneri"
+    },
+    {
+      "ulke": "Türkiye",
+      "rol": "Makine mühendisi, 0-1 yıl",
+      "tutar": "42.500 TL",
+      "tur": "aylık ortalama, net/brüt yazmıyor",
+      "donem": "2026",
+      "kaynak": "eleman.net",
+      "link": "https://www.eleman.net/meslek/makine-muhendisi/maas",
+      "not": "28.300 ile 74.000 TL arası. Aday beyanı ve ilanlardan, örnek sayısı yazmıyor.",
+      "tip": "piyasa"
+    }
+  ]
+}

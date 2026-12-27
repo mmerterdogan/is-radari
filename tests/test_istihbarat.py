@@ -306,3 +306,9 @@ def test_approval_from_telegram_does_not_count_when_the_ad_turns_out_unsuitable(
     kod = oto.uzak.issue(state, [{"id": bad.id, "cv": "v"}], datetime.now())[0]["kod"]
     oto.take_answers([bad], state, {"cevaplar": {kod: {"karar": "onay"}}})
     assert oto.approvals() == {} and "gönderilmeyecek" in sent[0]
+
+
+def test_textile_design_graduates_only_and_drafting_posts():
+    textile = "Üniversitelerin Güzel Sanatlar Fakültesi, Tekstil ve Moda Tasarımı bölümlerinin dokuma alanından mezun. SolidWorks." + PAD
+    assert fit(textile, title="Ürün Geliştirme")["sinif"] == "E"
+    assert fit("SolidWorks, ANSYS, technical drawing, GD&T." + PAD, title="Specialist Technical Drafting - Mechanical Engineering")["sinif"] not in ("A", "B")

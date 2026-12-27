@@ -167,7 +167,7 @@ UNDERGRAD_ONLY = (r"\b[34]\.? ?(ve|veya|or|and|-|/)? ?[34]?\.? ?sinif|\bson sini
                   r"currently (enrolled|studying) (in|for|at) an? (undergraduate|bachelor)|"
                   r"(undergraduate|bachelor'?s?|lisans) (student|ogrencisi)")
 GRAD_ACCEPTED = r"yuksek lisans|lisansustu|graduate student|postgraduate|master'?s|\bmsc\b|\bm\.sc|master student|masters? (degree|program|student)"
-DRAFTER = r"teknik ressam|draughts?man|draftsman|drafter|cad operator|cad teknisyen"
+DRAFTER = r"teknik ressam|draughts?man|draftsman|drafter|\bdrafting\b|cad operator|cad teknisyen"
 
 
 @dataclass

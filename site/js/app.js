@@ -1407,6 +1407,28 @@ function renderCompanies() {
     Taranmayan şirketlerin kariyer sayfasına haftada bir göz at.</p>` : `<p class="hint">Hedef şirket listesi boş.</p>`;
 }
 
+// Weekly company news (cloud routine) and the salary table. Both are web-sourced text, shown escaped.
+const webLink = (u, label) => (/^https:\/\//.test(u || "") ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(label)}</a>` : esc(label));
+async function loadMarket() {
+  const get = async (f) => { try { return await (await fetch(f, { cache: "no-store" })).json(); } catch { return null; } };
+  const [sig, pay] = await Promise.all([get("sinyaller.json"), get("maaslar.json")]);
+  const fresh = (sig?.sinyaller || []).filter((s) => daysAgo(s.eklendi) <= 90).sort((a, b) => b.eklendi.localeCompare(a.eklendi));
+  $("#signals").innerHTML = !sig ? `<p class="hint">Yüklenemedi (sinyaller.json).</p>` : (fresh.map((s) => {
+    const n = openJobsOf(s).length;
+    return `<div class="krow"><b>${esc(s.sirket)}</b>
+      <span class="badge ${n ? "" : "belirsiz"}">${n ? `${n} açık uygun ilan` : "potansiyel, ilan yok"}</span>
+      <span class="hint">${esc([s.tur, s.yer, `güven: ${s.guven}`, ...s.gruplar].filter(Boolean).join(" · "))}</span>
+      <span class="hint" style="flex-basis:100%">${esc(s.ozet)} ${esc(s.neden)}${s.roller.length ? ` Olası roller: ${esc(s.roller.join(", "))}.` : ""}
+        ${webLink(s.link, `${s.kaynak}, ${fmtDate(s.tarih)}`)}${s.kariyer ? ` · ${webLink(s.kariyer, "kariyer sayfası")}` : ""}</span></div>`;
+  }).join("") || `<p class="hint">Henüz sinyal yok. Her cuma sabahı aranır.</p>`)
+    + `<p class="hint">Sinyal ilan değildir: şirketin yakında mühendis arayabileceğini gösteren haber. 90 günden eskiler görünmez.</p>`;
+  $("#salaries").innerHTML = !pay ? `<p class="hint">Yüklenemedi (maaslar.json).</p>` : `<div class="tbl"><table class="runs comp">
+    <thead><tr><th>Ülke</th><th>Kim için</th><th>Tutar</th><th>Dönem</th><th>Kaynak</th></tr></thead><tbody>
+    ${pay.satirlar.map((r) => `<tr><td>${esc(r.ulke)}</td><td>${esc(r.rol)}</td><td><b>${esc(r.tutar)}</b><br><span class="hint">${esc(r.tur)}</span></td>
+      <td>${esc(r.donem)}</td><td>${webLink(r.link, r.kaynak)}<br><span class="hint">${esc(r.not)}</span></td></tr>`).join("")}</tbody></table></div>
+    <p class="hint">Son kontrol: ${esc(fmtDate(pay.guncel))}. Bilgi amaçlı, maaş beklentisi olarak forma kendiliğinden yazılmaz.</p>`;
+}
+
 function renderSkills() {
   const rows = DATA.insights?.skill_gaps || [];
   const el = $("#skills");
@@ -1447,5 +1469,6 @@ async function boot() {
   render();
   loadAcademic();
   loadRecruiters();
+  loadMarket();
 }
 boot();
