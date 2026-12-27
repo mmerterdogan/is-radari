@@ -1,282 +1,898 @@
 [
  {
-  "title": "İnşaat müh",
-  "company": "Fübay müh.",
-  "location": "Ankara",
-  "url": "https://www.linkedin.com/jobs/view/4504281809",
+  "title": "AI Solutions Engineer, Business Automation (f/m/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087893101",
   "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
  },
  {
-  "title": "Elektronik Mühendisliği Stajyeri (Uzun Dönem)",
-  "company": "Özbirlik Yangın ve Güvenlik Sistemleri",
+  "title": "Application Software Engineer, Data & Analytics (f/m/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088113101",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Avionics Technician (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4695891101",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Avionics Technician or Electronics Technician  (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4206414101",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Backup & DR Engineer, AI & Data Transformation (f/m/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088191101",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Data Analyst (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5077909101",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Data & Backend Software Engineer (f/m/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088044101",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Electrical Engineer, Ground Systems",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5082748101",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Electrical Technician (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Kiruna, Norrbotten, Sweden",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4715159101",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Electronics Technician – Quality and Testing (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4990879101",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Environmental Management Specialist (f/m/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5009977101",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Forward Deployed AI Engineer (f/m/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087091101",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Full Stack Software Developer - React / Python / PostgreSQL",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5048699101",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Health, Safety & Environmental Specialist (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Kiruna, Norrbotten, Sweden",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4835367101",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "IT Network Administrator (f/m/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5016191101",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Luftfahrttechniker oder Industrielektroniker (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4206511101",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Manager Core Platform & Hybrid Cloud (f/m/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5086049101",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Orbital Welding Technician (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4763928101",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Product Owner Monitoring Software (f/m/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088125101",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Safety Critical Embedded Software Engineer, Flight Software",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5072269101",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Senior Application Portfolio Manager, AI & Data Transformation (f/m/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087844101",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Senior Application Software Engineer, Data & Analyitcs (f/m/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087796101",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Senior DevOps Engineer (f/m/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4974351101",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Senior Electrical Engineer (m/f/d), Ground Systems",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5085196101",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Senior Intelligence Officer, Information & Cybersecurity ",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5036870101",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Senior NX Architect (f/m/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5076417101",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Senior Program Manager, Avionics (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5060251101",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Software Test Engineer, Ground Systems (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4976420101",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Electrical Systems Engineer (f/m/x)",
+  "company": "Marvel Fusion",
+  "location": "Munich",
+  "url": "https://job-boards.eu.greenhouse.io/marvelfusion/jobs/5031756101",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Internship - AI Venture Development (f/m/x)",
+  "company": "Marvel Fusion",
+  "location": "Munich",
+  "url": "https://job-boards.eu.greenhouse.io/marvelfusion/jobs/5001555101",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Software Engineer, Autonomy/Robotics",
+  "company": "Monumental",
+  "location": "Amsterdam",
+  "url": "https://jobs.ashbyhq.com/monumental/e8f23c1d-ae03-49c6-b63a-cd260babeef7",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Software Engineer, Generalist",
+  "company": "Monumental",
+  "location": "Amsterdam",
+  "url": "https://jobs.ashbyhq.com/monumental/06d447db-9dd6-412e-881e-1b4914bfb0a3",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Software Engineer, Computer Vision",
+  "company": "Monumental",
+  "location": "Amsterdam",
+  "url": "https://jobs.ashbyhq.com/monumental/11231d30-a833-4a35-8f04-be92dfef380f",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Software Engineer, Product",
+  "company": "Monumental",
+  "location": "Amsterdam",
+  "url": "https://jobs.ashbyhq.com/monumental/22e68743-67a2-4e88-8101-8b2d9b6247ac",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Electronic Hardware EMC Engineer",
+  "company": "AVL",
+  "location": "Istanbul, Türkiye",
+  "url": "https://jobs.avl.com/job/Istanbul-Electronic-Hardware-EMC-Engineer/1410408033/",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Power Electronics Hardware Design Engineer",
+  "company": "AVL",
+  "location": "Istanbul, Türkiye",
+  "url": "https://jobs.avl.com/job/Istanbul-Power-Electronics-Hardware-Design-Engineer/1265208001/",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Electronic Hardware Design Engineer",
+  "company": "AVL",
+  "location": "Istanbul, Türkiye",
+  "url": "https://jobs.avl.com/job/Istanbul-Electronic-Hardware-Design-Engineer/1369427333/",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Electrical Maintenance Engineer",
+  "company": "ZF",
+  "location": "Gebze, 41, Türkiye, 41480",
+  "url": "https://jobs.zf.com/job/Gebze-Electrical-Maintenance-Engineer-41-41480/1460928533/",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Elektronik Tasarım Mühendisi",
+  "company": "Enetki Savunma",
   "location": "Ankara, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/elektronik-m%C3%BChendisli%C4%9Fi-stajyeri-uzun-d%C3%B6nem-at-%C3%B6zbirlik-yang%C4%B1n-ve-g%C3%BCvenlik-sistemleri-4504702002",
+  "url": "https://tr.linkedin.com/jobs/view/elektronik-tasar%C4%B1m-m%C3%BChendisi-at-enetki-savunma-4504297868",
   "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
  },
  {
-  "title": "Elektrik, Yazılım, Otomasyon Yöneticisi / Tire",
-  "company": "Sütaş Grubu",
-  "location": "Tire",
-  "url": "https://tr.linkedin.com/jobs/view/elektrik-yaz%C4%B1l%C4%B1m-otomasyon-y%C3%B6neticisi-tire-at-s%C3%BCta%C5%9F-group-4504255813",
+  "title": "Gıda Mühendisi ve Kalite K",
+  "company": "Seraf Restaurant",
+  "location": "Bağcılar",
+  "url": "https://tr.linkedin.com/jobs/view/g%C4%B1da-m%C3%BChendisi-ve-kalite-k-at-seraf-restaurant-4464787412",
   "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
  },
  {
-  "title": "Çevre Mühendisi ya da İnşaat Mühendisi",
-  "company": "Uluslararası Su Kuyusu Yardım Derneği",
-  "location": "Fatih",
-  "url": "https://tr.linkedin.com/jobs/view/%C3%A7evre-m%C3%BChendisi-ya-da-in%C5%9Faat-m%C3%BChendisi-at-uluslararas%C4%B1-su-kuyusu-yard%C4%B1m-derne%C4%9Fi-4504259670",
+  "title": "Big Data & AI Architect",
+  "company": "Vodafone",
+  "location": "Greater Istanbul",
+  "url": "https://tr.linkedin.com/jobs/view/big-data-a%C4%B1-architect-at-vodafone-4502535805",
   "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
  },
  {
-  "title": "Çevre Mühendisi",
-  "company": "Çelikler Holding",
-  "location": "Kütahya",
-  "url": "https://tr.linkedin.com/jobs/view/%C3%A7evre-m%C3%BChendisi-at-%C3%A7elikler-holding-4504281047",
+  "title": "Data Analyst (Role Mining) & SoD, Risk and Audit Specialist",
+  "company": "Bentego",
+  "location": "İstanbul, Türkiye",
+  "url": "https://tr.linkedin.com/jobs/view/data-analyst-role-mining-sod-risk-and-audit-specialist-at-bentego-4504700322",
   "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
  },
  {
-  "title": "Dizayn Ofis Mimarı/İnşaat Mühendisi",
-  "company": "ABMA İNŞAAT RESTORASYON",
-  "location": "Kadıköy",
-  "url": "https://tr.linkedin.com/jobs/view/dizayn-ofis-mimar%C4%B1-in%C5%9Faat-m%C3%BChendisi-at-abma-in%C5%9Faat-restorasyon-4504270134",
-  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
- },
- {
-  "title": "Elektrik-Elektronik Mühendisi",
-  "company": "AIHear Technology Inc.",
-  "location": "Avcılar",
-  "url": "https://tr.linkedin.com/jobs/view/elektrik-elektronik-m%C3%BChendisi-at-a%C4%B1hear-technology-%C4%B1nc-4504277255",
-  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
- },
- {
-  "title": "Electrical Design Engineer - Power Systems (Remote)",
-  "company": "Liberal Construction, LLC",
-  "location": "Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/electrical-design-engineer-power-systems-remote-at-liberal-construction-llc-4506399196",
-  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
- },
- {
-  "title": "Elektrik Proje Mühendisi & Tekniker",
-  "company": "ALPKON YAPI TASARIM AŞ",
-  "location": "Ankara, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/elektrik-proje-m%C3%BChendisi-tekniker-at-alpkon-yap%C4%B1-tasar%C4%B1m-a%C5%9F-4503825638",
-  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
- },
- {
-  "title": "Elektronik Mühendisi",
-  "company": "Serim Software",
-  "location": "Nilüfer",
-  "url": "https://tr.linkedin.com/jobs/view/elektronik-m%C3%BChendisi-at-serim-software-4504275067",
-  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
- },
- {
-  "title": "Yazılım Mühendisi (LLM & Yapay Zekâ Uygulamaları)",
-  "company": "ADATECH",
+  "title": "Elektrik Bakım Teknisyeni | Yardımcı İşletme Sistemleri",
+  "company": "Novartis",
   "location": "Pendik",
-  "url": "https://tr.linkedin.com/jobs/view/yaz%C4%B1l%C4%B1m-m%C3%BChendisi-llm-yapay-zek%C3%A2-uygulamalar%C4%B1-at-adatech-4504266426",
+  "url": "https://tr.linkedin.com/jobs/view/elektrik-bak%C4%B1m-teknisyeni-yard%C4%B1mc%C4%B1-i%C5%9Fletme-sistemleri-at-novartis-4496131345",
   "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
  },
  {
-  "title": "Full Stack Engineer (GO,Golang)",
-  "company": "Calico Teknoloji",
-  "location": "Ankara, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/full-stack-engineer-go-golang-at-calico-teknoloji-4504249632",
+  "title": "AI Tech Associate - Istanbul | BCG Platinion",
+  "company": "Boston Consulting Group (BCG)",
+  "location": "Greater Istanbul",
+  "url": "https://tr.linkedin.com/jobs/view/a%C4%B1-tech-associate-%C4%B1stanbul-bcg-platinion-at-boston-consulting-group-bcg-4481632026",
   "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
  },
  {
-  "title": "Data Analyst",
-  "company": "bitaksi",
-  "location": "İstanbul, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/data-analyst-at-bitaksi-4506367102",
-  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
- },
- {
-  "title": "Qlik Sense Geliştirici / BI Mimarı",
-  "company": "YUI Teknoloji",
-  "location": "Ankara, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/qlik-sense-geli%C5%9Ftirici-b%C4%B1-mimar%C4%B1-at-yu%C4%B1-teknoloji-4504253808",
-  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
- },
- {
-  "title": "Siber Güvenlik Ürün Destek Mühendisi",
-  "company": "InfinitumIT",
-  "location": "İstanbul",
-  "url": "https://tr.linkedin.com/jobs/view/siber-g%C3%BCvenlik-%C3%BCr%C3%BCn-destek-m%C3%BChendisi-at-%C4%B1nfinitum%C4%B1t-4504268657",
-  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
- },
- {
-  "title": "Cyber Security Engineer",
-  "company": "Ödeal",
-  "location": "İstanbul, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/cyber-security-engineer-at-%C3%B6deal-4505237760",
-  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
- },
- {
-  "title": "Technical Presales Consultant (NetApp)/Ankara",
-  "company": "TD SYNNEX Turkiye",
+  "title": "Elektrik Bakım Onarım Teknisyeni",
+  "company": "Mim Mühendislik A.Ş.",
   "location": "Ankara",
-  "url": "https://tr.linkedin.com/jobs/view/technical-presales-consultant-netapp-ankara-at-td-synnex-turkiye-4504275576",
+  "url": "https://tr.linkedin.com/jobs/view/elektrik-bak%C4%B1m-onar%C4%B1m-teknisyeni-at-mim-m%C3%BChendislik-a-%C5%9F-4504701416",
   "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
  },
  {
-  "title": "Senior Siber Güvenlik Danışmanı",
-  "company": "Kafein Technology Solutions",
+  "title": "Cloud Operations Expert",
+  "company": "Vodafone",
+  "location": "Greater Istanbul",
+  "url": "https://tr.linkedin.com/jobs/view/cloud-operations-expert-at-vodafone-4504713266",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Senior Systems Engineer - (Infrastructure / Cloud / Data Centre)",
+  "company": "Stealth Startup",
   "location": "İstanbul, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/senior-siber-g%C3%BCvenlik-dan%C4%B1%C5%9Fman%C4%B1-at-kafein-technology-solutions-4495791887",
+  "url": "https://tr.linkedin.com/jobs/view/senior-systems-engineer-%C4%B1nfrastructure-cloud-data-centre-at-stealth-startup-4505297515",
   "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
  },
  {
-  "title": "Siber Güvenlik Uzmanı",
-  "company": "YUI Teknoloji",
-  "location": "Ankara, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/siber-g%C3%BCvenlik-uzman%C4%B1-at-yu%C4%B1-teknoloji-4504249913",
+  "title": "Project Design Engineer - Electrical",
+  "company": "Ethos",
+  "location": "Dublin, County Dublin, İrlanda",
+  "url": "https://ie.linkedin.com/jobs/view/project-design-engineer-electrical-at-ethos-4466033604",
   "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
  },
  {
-  "title": "2027 Graduate Electrical Engineer - Building Services",
-  "company": "targetjobs UK",
-  "location": "Manchester, İngiltere, Birleşik Krallık",
-  "url": "https://uk.linkedin.com/jobs/view/2027-graduate-electrical-engineer-building-services-at-targetjobs-uk-4505243776",
+  "title": "Civil Design Engineer",
+  "company": "TRACTEBEL",
+  "location": "Bristol, İngiltere, Birleşik Krallık",
+  "url": "https://uk.linkedin.com/jobs/view/civil-design-engineer-at-tractebel-4446844222",
   "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
  },
  {
-  "title": "Prüfingenieur für Maschinen und Anlagen (m/w/d)",
-  "company": "Carl Stahl Nord GmbH",
-  "location": "Schwerin, Mecklenburg-Vorpommern, Almanya",
-  "url": "https://de.linkedin.com/jobs/view/pr%C3%BCfingenieur-f%C3%BCr-maschinen-und-anlagen-m-w-d-at-carl-stahl-nord-gmbh-4506349896",
+  "title": "Bridge Engineer - UK Wide",
+  "company": "Jacobs",
+  "location": "Bristol, İngiltere, Birleşik Krallık",
+  "url": "https://uk.linkedin.com/jobs/view/bridge-engineer-uk-wide-at-jacobs-4482863552",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Composite Engineer",
+  "company": "GKN Aerospace",
+  "location": "Bristol, İngiltere, Birleşik Krallık",
+  "url": "https://uk.linkedin.com/jobs/view/composite-engineer-at-gkn-aerospace-4489582924",
+  "reason": "Başka mühendislik disiplini (makine kabul edilmiyor)"
+ },
+ {
+  "title": "Kalite Kontrol Mühendisi",
+  "company": "Kalyon İnşaat",
+  "location": "Iğdır, Türkiye",
+  "url": "https://tr.linkedin.com/jobs/view/kalite-kontrol-m%C3%BChendisi-at-kalyon-construction-group-4504706153",
   "reason": "Genel başlık, ilan metni alınamadı (tam metinden)"
  },
  {
-  "title": "Prüfingenieur (m/w/d) Maschinen und Anlagen in Kiel",
-  "company": "Carl Stahl Nord GmbH",
-  "location": "Kiel, Schleswig-Holstein, Almanya",
-  "url": "https://de.linkedin.com/jobs/view/pr%C3%BCfingenieur-m-w-d-maschinen-und-anlagen-in-kiel-at-carl-stahl-nord-gmbh-4506352704",
-  "reason": "Genel başlık, ilan metni alınamadı (tam metinden)"
+  "title": "Intern/Working Student Procurement & Logistics",
+  "company": "Marvel Fusion",
+  "location": "Munich",
+  "url": "https://job-boards.eu.greenhouse.io/marvelfusion/jobs/5020642101",
+  "reason": "Makine mühendisliği alanıyla bağlantı bulunamadı"
  },
  {
-  "title": "Bakım Operasyon Uzmanı- Ticari Ürünler",
-  "company": "Carrier",
-  "location": "Ümraniye",
-  "url": "https://tr.linkedin.com/jobs/view/bak%C4%B1m-operasyon-uzman%C4%B1-ticari-%C3%BCr%C3%BCnler-at-carrier-4502977015",
-  "reason": "Makine mühendisliği alanıyla bağlantı bulunamadı (tam metinden)"
+  "title": "Working Student Laboratory Support & Inventory",
+  "company": "Marvel Fusion",
+  "location": "Munich",
+  "url": "https://job-boards.eu.greenhouse.io/marvelfusion/jobs/5055799101",
+  "reason": "Makine mühendisliği alanıyla bağlantı bulunamadı"
  },
  {
-  "title": "Teknik Ofis Mühendisi",
-  "company": "Sankurt İnşaat Taahhüt Sanayi ve Ticaret A.Ş.",
-  "location": "Bodrum",
-  "url": "https://tr.linkedin.com/jobs/view/teknik-ofis-m%C3%BChendisi-at-sankurt-in%C5%9Faat-taahh%C3%BCt-sanayi-ve-ticaret-a-%C5%9F-4491341150",
-  "reason": "Makine mühendisliği alanıyla bağlantı bulunamadı (tam metinden)"
+  "title": "Customer Support Supervisor (Transformer)",
+  "company": "Hitachi Energy",
+  "location": "Kocaeli, Kocaeli, Turkey",
+  "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kocaeli-Kocaeli-Turkey/Customer-Support-Supervisor_R0155828",
+  "reason": "Makine mühendisliği alanıyla bağlantı bulunamadı"
  },
  {
-  "title": "KARİYER DENEYİM SÜRÜŞÜ (KDS) STAJYERİ - ANA VERİ",
-  "company": "Eczacıbaşı Yapı Ürünleri",
-  "location": "İstanbul, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/kariyer-deneyim-s%C3%BCr%C3%BC%C5%9F%C3%BC-kds-stajyeri-ana-veri-at-eczac%C4%B1ba%C5%9F%C4%B1-yap%C4%B1-%C3%BCr%C3%BCnleri-4504265514",
-  "reason": "Makine mühendisliği alanıyla bağlantı bulunamadı (tam metinden)"
+  "title": "Plastik Ekstrüzyon Teknisyeni",
+  "company": "Festo",
+  "location": "Yunusemre/ Manisa, Türkiye, 45030",
+  "url": "https://jobs.festo.com/job/Yunusemre-Manisa-Plastik-Ekstr%C3%BCzyon-Teknisyeni-45030/1408184133/",
+  "reason": "Makine mühendisliği alanıyla bağlantı bulunamadı"
  },
  {
-  "title": "Model Tabanlı Yazılım Mühendisi",
-  "company": "beemobs",
-  "location": "Greater Ankara",
-  "url": "https://tr.linkedin.com/jobs/view/model-tabanl%C4%B1-yaz%C4%B1l%C4%B1m-m%C3%BChendisi-at-beemobs-4504257553",
+  "title": "IT Stajyeri",
+  "company": "Festo",
+  "location": "Yunusemre/ Manisa, Türkiye, 45030",
+  "url": "https://jobs.festo.com/job/Yunusemre-Manisa-IT-Stajyeri-45030/1468312233/",
+  "reason": "Makine mühendisliği alanıyla bağlantı bulunamadı"
+ },
+ {
+  "title": "Director Marketing & Branding (f/m/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4998743101",
   "reason": "Mühendislik dışı pozisyon"
  },
  {
-  "title": "Atölye Şefi",
-  "company": "Fernas",
-  "location": "Tufanbeyli",
-  "url": "https://tr.linkedin.com/jobs/view/at%C3%B6lye-%C5%9Fefi-at-fernas-4506358345",
+  "title": "HR Business Partner (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088577101",
+  "reason": "Mühendislik dışı pozisyon"
+ },
+ {
+  "title": "Senior Compensation & HR Controlling Specialist (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4970051101",
+  "reason": "Mühendislik dışı pozisyon"
+ },
+ {
+  "title": "Senior Fixed Assets & Lease Accountant (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5085795101",
+  "reason": "Mühendislik dışı pozisyon"
+ },
+ {
+  "title": "Senior General Ledger Accountant (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4815705101",
+  "reason": "Mühendislik dışı pozisyon"
+ },
+ {
+  "title": "Senior Group Accountant, Finance (m/f/d) ",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4814906101",
+  "reason": "Mühendislik dışı pozisyon"
+ },
+ {
+  "title": "Senior HR Generalist",
+  "company": "Isar Aerospace SE",
+  "location": "Kiruna, Norrbotten, Sweden",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5076426101",
+  "reason": "Mühendislik dışı pozisyon"
+ },
+ {
+  "title": "Working Student - Accounting (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5085613101",
+  "reason": "Mühendislik dışı pozisyon"
+ },
+ {
+  "title": "(Senior) Manager Technical Recruiting",
+  "company": "Marvel Fusion",
+  "location": "Munich",
+  "url": "https://job-boards.eu.greenhouse.io/marvelfusion/jobs/5083161101",
+  "reason": "Mühendislik dışı pozisyon"
+ },
+ {
+  "title": "Robot Transporter (C Driver)",
+  "company": "Monumental",
+  "location": "Amsterdam",
+  "url": "https://jobs.ashbyhq.com/monumental/32852739-3ce4-4f33-aba3-76b5ab8d7f3e",
+  "reason": "Mühendislik dışı pozisyon"
+ },
+ {
+  "title": "Account Manager Defense (f/m/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5012704101",
   "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
  },
  {
-  "title": "Project Manager",
-  "company": "Aves A.Ş.",
-  "location": "Bandırma",
-  "url": "https://tr.linkedin.com/jobs/view/project-manager-at-aves-a-%C5%9F-4506359275",
+  "title": "Accounts Payable and Accounts Receivable (AP & AR) Team Lead (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5086053101",
   "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
  },
  {
-  "title": "Endüstriyel Gelişim Grup Müdürü / Karacabey",
-  "company": "Sütaş Grubu",
-  "location": "Bursa, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/end%C3%BCstriyel-geli%C5%9Fim-grup-m%C3%BCd%C3%BCr%C3%BC-karacabey-at-s%C3%BCta%C5%9F-group-4504258672",
+  "title": "Chief of Staff (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5016259101",
   "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
  },
  {
-  "title": "Filo UW Uzmanı",
-  "company": "HDI Sigorta",
-  "location": "Kadıköy",
-  "url": "https://tr.linkedin.com/jobs/view/filo-uw-uzman%C4%B1-at-hd%C4%B1-sigorta-4506346502",
+  "title": "Close Protection Officer (f/m/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5005412101",
   "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
  },
  {
-  "title": "Coğrafi Bilgi Sistemleri Uzmanı",
-  "company": "VHV Reasürans A.Ş.",
-  "location": "Ümraniye",
-  "url": "https://tr.linkedin.com/jobs/view/co%C4%9Frafi-bilgi-sistemleri-uzman%C4%B1-at-vhv-re-4504259588",
+  "title": "Crisis & Business Continuity Management Specialist (f/m/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5008931101",
   "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
  },
  {
-  "title": "Mesul Müdür",
-  "company": "Alliance Healthcare Türkiye",
-  "location": "Rize",
-  "url": "https://tr.linkedin.com/jobs/view/mesul-m%C3%BCd%C3%BCr-at-alliance-healthcare-turkey-4504251912",
+  "title": "Director Enterprise Planning and Transformation (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5008862101",
   "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
  },
  {
-  "title": "Sızma Testi ve Red Team Uzmanı",
-  "company": "InfinitumIT",
-  "location": "İstanbul, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/s%C4%B1zma-testi-ve-red-team-uzman%C4%B1-at-%C4%B1nfinitum%C4%B1t-4504258988",
+  "title": "Director ERP & Digital Thread (f/m/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087827101",
   "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
  },
  {
-  "title": "SAP Geliştirici",
-  "company": "YUI Teknoloji",
+  "title": "Director of Indirect Procurement and Logistics (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5012467101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Electrician Ground Systems (m/w/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4933869101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Export Control Officer (f/m/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5072445101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Indirect Procurement Buyer / Specialist (f/m/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5072489101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Internal Logistic Specialist (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4714971101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Manager Data & Analytics (f/m/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088006101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": " Manager Health, Safety & Environment (w/m/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5005332101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Manager Product Assurance (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4989564101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Manager Spectrum Value Stream (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5058839101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Managing Director, Isar Aerospace Sweden AB (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Kiruna, Norrbotten, Sweden",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4749166101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Mitarbeiter interne Logistik (m/w/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4715001101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "NDT Inspector (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Ottobrunn, Bavaria, Germany; Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4940784101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Office Specialist (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5085993101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Product Controller, Launch Operations (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Andenes, Nordland, Norway",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4738332101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Program Director (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4948756101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Regional Security Manager Germany (f/m/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5009998101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Regional Security Manager Northern Europe (f/m/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Andenes, Nordland, Norway",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5020639101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "(Senior) Accounts Payable Specialist (f/m/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5029478101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Senior Communications Specialist (f/m/d) ",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4999746101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Senior Event Specialist (f/m/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5001435101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Senior Learning & Development Specialist (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5024674101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Senior Project Manager - Ground Systems Infrastructure (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4756747101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "(Senior) Talent Attraction Specialist - Early Careers & University Relations (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5024660101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Talent Attraction Specialist (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4948968101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Technical Buyer (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4941905101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": " Transport Security Specialist (f/m/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5005403101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Travel Security Specialist (f/m/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5005490101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Umweltmanagement Spezialist (m/w/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5036121101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "VP Ground Systems (m/f/d)",
+  "company": "Isar Aerospace SE",
+  "location": "Parsdorf, Bavaria, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4994480101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "General Interest Pool",
+  "company": "Marvel Fusion",
+  "location": "Munich",
+  "url": "https://job-boards.eu.greenhouse.io/marvelfusion/jobs/4559757101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Laser Scientist",
+  "company": "Marvel Fusion",
+  "location": "Munich",
+  "url": "https://job-boards.eu.greenhouse.io/marvelfusion/jobs/4954074101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Project and Partnerships Coordinator",
+  "company": "Marvel Fusion",
+  "location": "Munich",
+  "url": "https://job-boards.eu.greenhouse.io/marvelfusion/jobs/5045083101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Senior Scientist – Compression Experiments",
+  "company": "Marvel Fusion",
+  "location": "Munich",
+  "url": "https://job-boards.eu.greenhouse.io/marvelfusion/jobs/5043718101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Senior Scientist – Experimental Data Analysis and Diagnostics Data Systems",
+  "company": "Marvel Fusion",
+  "location": "Munich",
+  "url": "https://job-boards.eu.greenhouse.io/marvelfusion/jobs/5044378101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Senior Scientist – Laser-Plasma Experiments",
+  "company": "Marvel Fusion",
+  "location": "Munich",
+  "url": "https://job-boards.eu.greenhouse.io/marvelfusion/jobs/5056965101",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Offer & Change Manager",
+  "company": "Hitachi Energy",
+  "location": "Copenhagen, Denmark",
+  "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Copenhagen-Denmark/Offer---Change-Manager_R0139065-1",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Pazar Geliştirme Uzmanı (İspanyolca)",
+  "company": "TUSAŞ",
   "location": "Ankara, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/sap-geli%C5%9Ftirici-at-yu%C4%B1-teknoloji-4504253695",
+  "url": "https://kariyer.tusas.com/ilan-detay/pazar-gelistirme-uzmani-ispanyolca",
   "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
  },
  {
-  "title": "Upcoming Opportunities 2027",
-  "company": "PM Group",
-  "location": "Cork, Cork Kontluğu, İrlanda",
-  "url": "https://ie.linkedin.com/jobs/view/upcoming-opportunities-2027-at-pm-group-4346025559",
+  "title": "Global Talents of Türkiye -Tersine Beyin Göçü Programı",
+  "company": "TUSAŞ",
+  "location": "Ankara, Türkiye",
+  "url": "https://kariyer.tusas.com/ilan-detay/global-talents-of-turkiye-tersine-beyin-gocu-programi",
   "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
  },
  {
-  "title": "Projektingeniør",
-  "company": "Jack Foged A/S",
-  "location": "Odense Kommune, Güney Danimarka Bölgesi, Danimarka",
-  "url": "https://www.linkedin.com/jobs/view/4506374301",
+  "title": "Team Assistant",
+  "company": "ZF",
+  "location": "Arifiye, 54, Türkiye, 54580",
+  "url": "https://jobs.zf.com/job/Arifiye-Team-Assistant-54-54580/1440313833/",
   "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
  },
  {
-  "title": "Specialist inom geoenergi och energisystem",
-  "company": "Tyréns Sverige",
-  "location": "Stockholm, Stockholm, İsveç",
-  "url": "https://se.linkedin.com/jobs/view/specialist-inom-geoenergi-och-energisystem-at-tyr%C3%A9ns-sweden-4497512260",
+  "title": "Program Manager",
+  "company": "ZF",
+  "location": "Gebze, 41, Türkiye, 41480",
+  "url": "https://jobs.zf.com/job/Gebze-Program-Manager-41-41480/1434444733/",
   "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
  },
  {
-  "title": "Engineering Intern",
-  "company": "Atlas Copco Group",
-  "location": "İstanbul",
-  "url": "https://tr.linkedin.com/jobs/view/engineering-%C4%B1ntern-at-atlas-copco-group-4505262097",
+  "title": "Site ME Leader",
+  "company": "ZF",
+  "location": "Arifiye, 54, Türkiye, 54580",
+  "url": "https://jobs.zf.com/job/Arifiye-Site-ME-Leader-54-54580/1461774733/",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "ERP ve İş Zekası Uzmanı",
+  "company": "Verimsoft Yazılım ve Danışmanlık A.Ş.",
+  "location": "İstanbul, Türkiye",
+  "url": "https://tr.linkedin.com/jobs/view/erp-ve-i%C5%9F-zekas%C4%B1-uzman%C4%B1-at-verimsoft-yaz%C4%B1l%C4%B1m-ve-dan%C4%B1%C5%9Fmanl%C4%B1k-a-%C5%9F-4504705520",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Product Specialist",
+  "company": "Loop Games",
+  "location": "Ankara, Türkiye",
+  "url": "https://tr.linkedin.com/jobs/view/product-specialist-at-loop-games-4425771420",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Product Line Manager Transformers",
+  "company": "Eaton",
+  "location": "Ankara",
+  "url": "https://tr.linkedin.com/jobs/view/product-line-manager-transformers-at-eaton-4498880897",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Teknik Personel",
+  "company": "Özen Group Sigorta",
+  "location": "Sancaktepe",
+  "url": "https://www.linkedin.com/jobs/view/4504710509",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "IP Core 2nd Line Ops Expert",
+  "company": "Vodafone",
+  "location": "Greater Istanbul",
+  "url": "https://tr.linkedin.com/jobs/view/%C4%B1p-core-2nd-line-ops-expert-at-vodafone-4504716080",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Teknisk tegner og produktudvikler",
+  "company": "SKAEVT Copenhagen",
+  "location": "Kopenhag, Danimarka Başkent Bölgesi, Danimarka",
+  "url": "https://dk.linkedin.com/jobs/view/teknisk-tegner-og-produktudvikler-at-skaevt-copenhagen-4506612613",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Equipment Scientist",
+  "company": "Novo Nordisk",
+  "location": "Måløv, Danimarka Başkent Bölgesi, Danimarka",
+  "url": "https://dk.linkedin.com/jobs/view/equipment-scientist-at-novo-nordisk-4504732030",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Kraftledningsprojektör",
+  "company": "Norconsult",
+  "location": "Göteborg, Västra Götaland ili, İsveç",
+  "url": "https://se.linkedin.com/jobs/view/kraftledningsprojekt%C3%B6r-at-norconsult-4505515304",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Dynamics and Control Specialist",
+  "company": "ENTER BV",
+  "location": "Delft, Güney Hollanda, Hollanda",
+  "url": "https://nl.linkedin.com/jobs/view/dynamics-and-control-specialist-at-enter-bv-4498580148",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Career Opportunities in the Water Sector - North West | Expression of Interest",
+  "company": "Stantec",
+  "location": "Warrington, İngiltere, Birleşik Krallık",
+  "url": "https://uk.linkedin.com/jobs/view/career-opportunities-in-the-water-sector-north-west-expression-of-%C4%B1nterest-at-stantec-4481379625",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Pipeline HT and Precomm.Eng",
+  "company": "Saipem",
+  "location": "Fano, Marche, İtalya",
+  "url": "https://it.linkedin.com/jobs/view/pipeline-ht-and-precomm-eng-at-saipem-4456735504",
+  "reason": "Pozisyon alanı tanınmadı, profil becerisi geçmiyor"
+ },
+ {
+  "title": "Laboratuvar Stajyeri (Zorunlu)",
+  "company": "ASTAX BİYOTEKNOLOJİ SAN. ve TİC. A.Ş.",
+  "location": "İstanbul, Türkiye",
+  "url": "https://tr.linkedin.com/jobs/view/laboratuvar-stajyeri-zorunlu-at-astax-biyoteknoloji-san-ve-tic-a-%C5%9F-4504715852",
   "reason": "Yalnızca lisans öğrencisi (3-4. sınıf), lisansüstü kabul edilmiyor (tam metinden)"
  },
  {
-  "title": "Postdoctoral Researcher",
-  "company": "Yıldız Teknik Üniversitesi",
-  "location": "İstanbul, Türkiye",
-  "url": "https://tr.linkedin.com/jobs/view/postdoctoral-researcher-at-y%C4%B1ld%C4%B1z-technical-university-4504280143",
-  "reason": "Öğretim üyesi / postdoc kadrosu (doktora derecesi gerekir)"
- },
- {
-  "title": "Postdoctoral Researcher/Research Associate - A Solution for Tunable Blood Flow, 1 FTE, School of Engineering, 012061",
-  "company": "University of Galway",
-  "location": "Galway, County Galway, İrlanda",
-  "url": "https://ie.linkedin.com/jobs/view/postdoctoral-researcher-research-associate-a-solution-for-tunable-blood-flow-1-fte-school-of-engineering-012061-at-university-of-galway-4498202769",
-  "reason": "Öğretim üyesi / postdoc kadrosu (doktora derecesi gerekir)"
+  "title": "Materials Engineer | Remote",
+  "company": "Crossing Hurdles",
+  "location": "Hollanda",
+  "url": "https://nl.linkedin.com/jobs/view/materials-engineer-remote-at-crossing-hurdles-4505507167",
+  "reason": "Yapay zekâ eğitim / freelance platformu"
  }
 ]
