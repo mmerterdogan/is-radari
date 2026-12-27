@@ -48,7 +48,7 @@ RESIDENT = (r"(must|need to|required to|have to) (be )?(based|located|reside|liv
 # work permit facts that decide whether applying makes sense, from the official pages (read 2026-12-27; amounts change
 # every year). Shown as a condition, because ads rarely state the salary.
 PERMIT = (
-    (r"united kingdom|birlesik krallik|ingiltere|\bengland\b|scotland|\bwales\b|\buk\b", "İngiltere: çalışma vizesi B2 İngilizce belgesi ister (01/2026'dan beri), seninki B1"),
+    (r"united kingdom|birlesik krallik|ingiltere|\bengland\b|scotland|\bwales\b|\buk\b", "İngiltere: çalışma vizesi B2 İngilizce belgesi ister (01/2026'dan beri), sende belge yok"),
     (r"german|deutschland|almanya", "Almanya Blue Card: 2027'de yılda en az 48.109 € brüt ve tanınan diploma, dil şartı yok"),
     (r"\bireland|irlanda", "İrlanda: mezuniyetten sonraki 12 ayda yılda en az 36.848 €, sonra 40.904 €"),
     (r"netherlands|hollanda|nederland", "Hollanda: şirket IND listesinde olmalı, 30 yaş altı ayda en az 4.357 € (2026)"),

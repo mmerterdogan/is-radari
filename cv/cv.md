@@ -26,7 +26,7 @@ When I draw a part, I cannot stop thinking about how it will be made and where i
 ## Skills
 - Software: SolidWorks (CSWA), ANSYS Mechanical (WB/APDL), MS Excel, R, MATLAB/Simulink
 - Expertise: finite element analysis (static, modal), topology optimisation, solid modelling and parametric design, design for injection moulding, technical drawing and tolerancing (GD&T), design for manufacturability (DFM), root cause analysis (RCA), lean manufacturing, pneumatic systems troubleshooting, machining processes, additive manufacturing / FDM 3D printing
-- Languages: Turkish (native), English (B1)
+- Languages: Turkish (native), English (B2)
 
 ## Certificates and training
 - SOLIDWORKS Design Associate (CSWA) - Dassault Systèmes

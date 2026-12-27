@@ -64,9 +64,9 @@ CONTENT = {"ad": "Deneme Aday", "en": {
     "bolum": {"egitim": "EDUCATION", "deneyim": "EXPERIENCE", "projeler": "PROJECTS", "yetkinlikler": "SKILLS"},
     "iletisim": ["Istanbul"], "egitim": [{"baslik": "Örnek Üniversitesi", "tarih": "Sep 2021 - Jul 2026", "alt": "BSc"}],
     "deneyim": [{"baslik": "ACME  |  Intern", "tarih": "Jul 2025", "madde": "Cut 2 parts"}],
-    "yazilim": {"metin": "SolidWorks"}, "dil": {"metin": "English (B1)"}}}
+    "yazilim": {"metin": "SolidWorks"}, "dil": {"metin": "English (B2)"}}}
 GOOD_TEXT = ("DENEME ADAY Istanbul EDUCATION Örnek Üniversitesi Sep 2021 - Jul 2026 BSc EXPERIENCE ACME | Intern Jul 2025 "
-             "Cut 2 parts PROJECTS SKILLS SolidWorks English (B1)")
+             "Cut 2 parts PROJECTS SKILLS SolidWorks English (B2)")
 
 
 def test_07_wrongly_read_school_name_is_caught():
@@ -230,6 +230,8 @@ def test_static_loads_is_an_analysis_job():
 def test_country_permit_condition_is_shown():
     text = "Bachelor's degree in mechanical engineering. New graduates welcome. SolidWorks."
     assert any("B2" in r for r in fit(text, location="Bristol, England, United Kingdom")["risk"])
+    # a self-declared B2 is not the certificate the visa asks for
+    assert fit(text, location="Bristol, England, United Kingdom")["sinif"] not in ("A", "B")
     assert any("Blue Card" in r for r in fit(text, location="Munich, Germany")["risk"])
     assert not any("Blue Card" in r or "B2" in r for r in fit(text)["risk"])
 
