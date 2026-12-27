@@ -252,6 +252,7 @@ OTHER_DISCIPLINE = (r"electrical|elektrik|electronic|elektronik|embedded|gomulu|
 DIGITAL_DESIGN = (r"wireframe|figma|user research|usability|user flows?|user experience|\bui ?/ ?ux\b|\bux\b|"
                   r"mobile (and|&) web app|web and mobile app|digital (product|experience)|design system")
 MECH_TITLE = r"mechanical|makine|makina|mekanik|mechanik|maschinenbau|mecanique|\bfea\b|simulat|structural|additive|eklemeli|mechatron|mekatronik"
+CIVIL_TITLE = r"\bcivil\b|insaat|geotechnic"       # "structural" there is about buildings
 
 # Research / PhD / generic titles must show a mechanical-engineering domain somewhere in the ad
 DOMAIN = (r"mechanic|makine|makina|mekanik|structural|yapisal|solid mechanic|material|malzeme|manufactur|imalat|uretim|"
@@ -717,7 +718,8 @@ def relevance(job: Job, profile: Profile | None = None, allow_pending: bool = Fa
         return False, "Yalnızca lisans öğrencisi (3-4. sınıf), lisansüstü kabul edilmiyor"
     if _any(FACULTY_TITLE, title):
         return False, "Öğretim üyesi / postdoc kadrosu (doktora derecesi gerekir)"
-    if _any(OTHER_DISCIPLINE, title) and not _any(MECH_TITLE, title):
+    civil = _any(CIVIL_TITLE, title) and not _any(r"mechanical|makine|makina|mekanik|mechanik", title)   # "Civil Structural"
+    if civil or (_any(OTHER_DISCIPLINE, title) and not _any(MECH_TITLE, title)):
         # e.g. "Electrical Design Engineer": keep only if mechanical engineers are explicitly accepted
         if _degree_field(_lite(job.description)) == "makine":
             return True, ""

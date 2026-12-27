@@ -489,3 +489,14 @@ def test_a_new_graduate_intake_named_manager_is_not_a_senior_role(title, level):
 
     job = Job(source="x", native_id="1", title=title, company="c", location="İstanbul", url="")
     assert match.parse_experience(job)["level"] == level
+
+
+@pytest.mark.parametrize("title, keep", [("Civil Structural Engineer", False), ("Structural Analysis Engineer", True),
+                                         ("Civil / Mechanical Engineer", True)])
+def test_civil_structural_is_not_mechanical(title, keep):
+    from radar import match
+    from radar.models import Job
+
+    job = Job(source="x", native_id="1", title=title, company="c", location="İstanbul", url="",
+              description="Structural analysis with FEA. A degree in civil engineering or a related field. " * 5)
+    assert match.relevance(job)[0] is keep
