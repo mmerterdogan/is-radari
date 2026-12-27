@@ -15,6 +15,7 @@ import json
 import math
 from collections import Counter
 from datetime import date, datetime
+from functools import lru_cache
 from pathlib import Path
 
 from .models import _norm
@@ -32,6 +33,7 @@ ALIAS = {"teitech": "tei"}      # TEI Teknoloji A.Ş. is TEI's own subsidiary
 GENERIC = {"muhendisi", "muhendis", "engineer", "engineering", "the", "and", "ve", "of", "in"}
 
 
+@lru_cache(maxsize=4096)      # the ledger compares every event with every application
 def company_key(name: str) -> str:
     """"TEI - TUSAŞ Motor Sanayii A.Ş." and "TEI - TUSAŞ Engine Industries" are one employer."""
     words = _norm(name).split()
@@ -41,9 +43,14 @@ def company_key(name: str) -> str:
     return ALIAS.get(key, key)
 
 
+@lru_cache(maxsize=8192)
+def _words(title: str) -> frozenset:
+    return frozenset(_norm(title).split()) - GENERIC
+
+
 def same_title(a: str, b: str) -> bool:
     """Same position? Word sets must be nearly equal, so "Türbin Dönen" and "Türbin Sabit" stay apart."""
-    x, y = set(_norm(a).split()) - GENERIC, set(_norm(b).split()) - GENERIC
+    x, y = _words(a), _words(b)
     if not x or not y:
         return _norm(a) == _norm(b)
     return len(x & y) / len(x | y) >= 0.8

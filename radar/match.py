@@ -312,6 +312,8 @@ SENIOR_TITLE = (r"\bsenior\b|\bsr\b|kidemli|\blead\b|principal|\bstaff (engineer
                 r"team lead|takim lideri|\bleader\b|\blider\b|supervisor|superintendent|director|direktor|\bchief\b|"
                 r"\bexpert\b|experte|leiter|responsable|responsabile|jefe|capo")
 ENTRY_TITLE_EXTRA = r"\bgraduates?\b(?! degree)"   # bare "Graduate" only counts in the title
+# a new-graduate intake may be called "... Manager": the intake wins over the word
+INTAKE_TITLE = r"\bnew(ly)? grad\w*|management trainee|yeni mezun"
 ENTRY = (r"new grad|newly graduated|recent(ly)? grad|fresh grad|graduate (engineer|program|programme|trainee|scheme|position)|"
          r"entry[- ]level|\bjunior\b|\bjr\b|"
          r"trainee|yeni mezun|deneyimsiz|tecrubesiz|deneyim (sarti )?(aranmamaktadir|aranmaz|gerekmemektedir|sart degil)|"
@@ -364,7 +366,7 @@ def parse_experience(job: Job) -> dict:
 
     if _any(INTERN, title) or employment == "internship" or seniority == "internship":
         level = "staj"
-    elif _any(SENIOR_TITLE, _norm(job.title)):
+    elif _any(SENIOR_TITLE, _norm(job.title)) and not _any(INTAKE_TITLE, title):
         level = "kidemli"
     elif _any(ENTRY, title) or _any(ENTRY_TITLE_EXTRA, title) or seniority == "entry level":
         level = "yeni_mezun"

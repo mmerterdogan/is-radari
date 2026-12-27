@@ -317,9 +317,20 @@ def load_shares() -> dict[str, int]:
     return (load_config().get("basvuru") or {}).get("kollar") or kariyer.SHARES
 
 
+def candidate_on() -> bool:
+    from .__main__ import load_config
+
+    return bool((load_config().get("basvuru") or {}).get("aday_kural"))
+
+
 def todays_queue(jobs: list[Job], state: dict, limit: int) -> tuple[list[Job], dict[str, dict]]:
     """(ads to propose, {job id: assessment})"""
     fit = {j.id: uygunluk.assess(j) for j in jobs if j.category in GOOD and not j.closed}
+    if candidate_on():                           # radar/deney.py: switched on only by the user, off again = rollback
+        from . import deney
+
+        by_id = {j.id: j for j in jobs}
+        fit = {i: {**f, "sinif": deney.candidate(by_id[i], f)} for i, f in fit.items()}
     apps, _ = defter.build(defter.load())
     chosen = select(jobs, applied_ids(), state, True, limit, datetime.now(timezone.utc), answers_stamp(), apps,
                     {i: f["sinif"] for i, f in fit.items()}, load_shares())
@@ -823,6 +834,12 @@ def _run_auto(args) -> int:
         else:
             notify.send(f"Otomatik başvuru {day}: kuyrukta uygun ilan yok.")
     if args.mod is None:
+        try:                                         # the trial rule only writes down where it disagrees
+            from . import deney
+
+            deney.shadow_record(everything)
+        except Exception:
+            log.exception("shadow rule failed")
         from . import haftalik
         try:
             if haftalik.weekly(state, everything, datetime.now().date()):

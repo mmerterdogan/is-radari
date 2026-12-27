@@ -477,3 +477,15 @@ def test_undergrad_only_posting_is_dropped():
     assert match.relevance(msc_ok)[0] is True
     experience = J("Mechanical Design Engineer", "3-4 yıl deneyim, 4 yıllık lisans mezunu. " + FEA_BODY)
     assert match.relevance(experience)[0] is True
+
+
+@pytest.mark.parametrize("title, level", [("New Graduates 2027: Manufacturing Manager (Gebze)", "yeni_mezun"),
+                                          ("Management Trainee - Plant Manager Track", "yeni_mezun"),
+                                          ("Manufacturing Manager", "kidemli"),
+                                          ("Graduate Program Manager", "kidemli")])
+def test_a_new_graduate_intake_named_manager_is_not_a_senior_role(title, level):
+    from radar import match
+    from radar.models import Job
+
+    job = Job(source="x", native_id="1", title=title, company="c", location="İstanbul", url="")
+    assert match.parse_experience(job)["level"] == level

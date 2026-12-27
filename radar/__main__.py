@@ -10,6 +10,8 @@
     python -m radar health              # try every source on a small live sample (parser check, writes nothing)
     python -m radar eval [--llm]        # accuracy against the hand-labelled ads in data/cevap_anahtari.json
     python -m radar kuyruk | onayla | oto   # local applications: queue, approval, form filling (radar/oto.py)
+    python -m radar deney etiket|kacan|geriye|golge|ornek   # measuring the matcher (radar/deney.py)
+    python -m radar cvdeney kos|rapor|form      # blind offline comparison of CV layouts (radar/cvdeney.py)
     python -m radar izin [platform] [--al|--dur]   # what may be automated where (platformlar.yaml)
     python -m radar cv <ilan> | --yeni | --temel   # one-page CV for an ad from the private cv/ozel/ (radar/cvgen.py)
 """
@@ -28,7 +30,7 @@ from pathlib import Path
 
 import yaml
 
-from . import cevap, cvgen, cvkontrol, defter, kariyer, match, notify, oto, politika, uygunluk
+from . import cevap, cvdeney, cvgen, cvkontrol, defter, deney, kariyer, match, notify, oto, politika, uygunluk
 from .http import Fetcher
 from .models import Job, _norm, now_iso
 from .sources import SOURCES, linkedin
@@ -305,7 +307,13 @@ def evaluate(args) -> int:
     for j in jobs:
         if not match.is_relevant(j, profile):
             j.category = "dusuk"
-    _print_result("Kural", compare_labels(labels, {j.id: j.category for j in jobs}))
+    predicted = {j.id: j.category for j in jobs}
+    _print_result("Kural", compare_labels(labels, predicted))
+    for part, name in (("gelistirme", "geliştirme"), ("test", "kilitli test")):
+        rows = [r for r in labels if deney.split(r["ilan"]["company"]) == part]
+        res = compare_labels(rows, predicted)
+        if res["n"]:
+            print(f"  {name} şirketleri: {res['exact']}/{res['n']}")
     if args.llm:
         if not os.environ.get("ANTHROPIC_API_KEY"):
             print("\n--llm için ANTHROPIC_API_KEY gerekli (.env ya da ortam değişkeni).")
@@ -320,7 +328,7 @@ def evaluate(args) -> int:
                       compare_labels(labels, {j.id: j.category for j in jobs}))
         print(f"  maliyet: ${scorer.cost_usd():.4f}")
     by_id = {r["ilan"]["id"]: r["dogru"] for r in labels}
-    wrong = [j for j in jobs if j.category != by_id[j.id]]
+    wrong = [j for j in jobs if j.category != by_id[j.id] and deney.split(j.company) != "test"]
     if wrong:
         print("\nYanlış sınıflananlar:")
         for j in wrong[:20]:
@@ -790,6 +798,12 @@ def main(argv=None) -> int:
     k.add_argument("klasor", nargs="?", help="folder (default: the base CVs)")
     cf = sub.add_parser("cvfark", help="what the generated CVs left out, added or changed against cv.yaml")
     cf.add_argument("klasor", nargs="?")
+    dn = sub.add_parser("deney", help="label ads, missed ads, backtest, shadow rule, sample size")
+    dn.add_argument("is_", metavar="is", choices=["etiket", "kacan", "geriye", "golge", "ornek"])
+    dn.add_argument("oran", nargs="*", help="ornek: two percentages")
+    dn.add_argument("--adet", type=int, default=60, help="etiket: how many ads")
+    cd = sub.add_parser("cvdeney", help="blind offline comparison of CV layouts")
+    cd.add_argument("is_", metavar="is", choices=["kos", "rapor", "form"])
     q = sub.add_parser("kuyruk", help="today's application queue (changes nothing)")
     q.add_argument("--sayi", type=int, default=oto.PER_RUN)
     o = sub.add_parser("oto", help="unattended applications with Claude Code (radar/oto.py)")
@@ -852,6 +866,10 @@ def main(argv=None) -> int:
     if args.cmd == "cvfark":
         from . import cvfark
         return cvfark.run_cli(args)
+    if args.cmd == "deney":
+        return deney.run_cli(args)
+    if args.cmd == "cvdeney":
+        return cvdeney.run_cli(args)
     if args.cmd == "temas":
         from . import temas
         return temas.run_cli(args)
