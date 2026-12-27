@@ -210,7 +210,7 @@ def assess(job: Job, own: frozenset | set | None = None) -> dict:
     if learn:
         risk.append("Aktarılabilir ama CV'de yok: " + ", ".join(learn))
     if str((job.extra or {}).get("applicants", "")).startswith("200"):
-        risk.append("200'den fazla başvuru var, işe alımcıya ulaşmak fark yaratabilir")
+        risk.append("200'den fazla başvuru var, rekabet yüksek")
     have = [r["sart"] for r in sartlar if r["durum"] == "var"]
     if have:
         neden.append("CV'de karşılığı olan: " + ", ".join(have[:5]))

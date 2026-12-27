@@ -2,7 +2,7 @@
 // The bot only records what was pressed. radar/uzak.py checks every code again before anything is submitted.
 export const COMMANDS = [
   ['bugun', 'Bugünün özeti'], ['onay', 'Onayını bekleyen ilanlar'], ['basvurular', 'Son başvurular'],
-  ['temas', 'Yazabileceğin kişiler'], ['mulakat', 'Test, video ve görüşmeler'], ['rapor', 'Görüşme oranı'], ['dur', 'Her şeyi durdur'], ['devam', 'Durdurmayı kaldır'],
+  ['temas', 'Bağlantı isteği önerileri'], ['mulakat', 'Test, video ve görüşmeler'], ['rapor', 'Görüşme oranı'], ['dur', 'Her şeyi durdur'], ['devam', 'Durdurmayı kaldır'],
 ];
 
 export const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -32,20 +32,17 @@ export function approvalMessages(ctx) {
   return out;
 }
 
-/** One message per person, so the draft can be copied. The user writes, the bot only notes it. */
+/** People to send a plain connection request to. Never a message text; the user clicks on LinkedIn. */
 export function contactMessages({ digest, requests }) {
   const list = (digest?.temas ?? []).filter((t) => !requests.temas?.[t.kod]);
-  if (!list.length) return [say('Bu hafta yazacağın kişi kalmadı.')];
-  const step = { ilk: '', takip: 'Cevap gelmedi, tek hatırlatma', referans: 'Cevap verdi, yönlendirme isteyebilirsin' };
+  if (!list.length) return [say('Bu hafta bağlantı isteği önerisi yok.')];
   return list.map((t) => say([
     `<b>${esc(t.ad)}</b>, ${esc(t.sirket)}${t.unvan ? `\n${esc(t.unvan)}` : ''}`,
-    esc([step[t.adim], t.neden, t.pozisyon, t.bag].filter(Boolean).join(' · ')),
+    esc([t.neden, t.pozisyon].filter(Boolean).join(' · ')),
     t.dogrulandi ? '' : '⚠️ Doğrulanmadı, önce profilinde hâlâ orada çalıştığına bak.',
-    t.uyari ? `💡 ${esc(t.uyari)}` : '',
-    t.taslak ? `<code>${esc(t.taslak)}</code>` : 'Taslak yok, Claude\'dan iste.',
   ].filter(Boolean).join('\n\n'), [[
     ...(/^https:\/\/www\.linkedin\.com\/in\//.test(t.linkedin ?? '') ? [{ text: 'Profili aç', url: t.linkedin }] : []),
-    { text: '✓ Yazdım', callback_data: `y:${t.kod}` }]]));
+    { text: '✓ İstek attım', callback_data: `y:${t.kod}` }]]));
 }
 
 export function command(text, ctx) {
@@ -71,7 +68,7 @@ export function command(text, ctx) {
   if (name === 'bugun') {
     const hand = digest.elle.map((j) => `• ${link(j)} (${esc(j.neden)})`).join('\n');
     const b = digest.basvuru;
-    return [say(`<b>Bugün</b>\nOnayını bekleyen: ${waiting(ctx).length} (/onay)\nAçık başvuru: ${b.acik}, toplam ${b.toplam}\nYazabileceğin kişi: ${(digest.temas ?? []).filter((t) => !requests.temas?.[t.kod]).length} (/temas)${hand ? `\n\n<b>En uygunlar, sen göndereceksin</b>\n${hand}` : ''}${asOf}`)];
+    return [say(`<b>Bugün</b>\nOnayını bekleyen: ${waiting(ctx).length} (/onay)\nAçık başvuru: ${b.acik}, toplam ${b.toplam}\nBağlantı isteği önerisi: ${(digest.temas ?? []).filter((t) => !requests.temas?.[t.kod]).length} (/temas)${hand ? `\n\n<b>En uygunlar, sen göndereceksin</b>\n${hand}` : ''}${asOf}`)];
   }
   if (name === 'basvurular') {
     return [say(`<b>Son hareketler</b>\n${digest.basvuru.son.map((a) => `• ${esc(a.sirket)}${a.pozisyon ? ` - ${esc(a.pozisyon)}` : ''}: ${esc(a.durum)}${a.tarih ? ` (başvuru ${esc(a.tarih)})` : ''}`).join('\n') || 'Kayıt yok.'}${asOf}`)];
@@ -89,7 +86,7 @@ export function press(data, { digest, requests, now }) {
   if (code === 'y') {
     if (!(digest?.temas ?? []).some((t) => t.kod === kod)) return 'Eski liste, /temas yaz';
     requests.temas = { ...requests.temas, [kod]: requests.temas?.[kod] ?? { zaman: now } };
-    return '✓ Yazdın';
+    return '✓ İstek atıldı';
   }
   if ((code !== 'o' && code !== 'g') || !kod) return null;
   if (requests.cevaplar[kod]) return 'Bu düğme kullanılmış';

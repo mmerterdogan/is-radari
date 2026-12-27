@@ -53,7 +53,6 @@ Lokasyon kategoriyi değiştirmez, sadece gösterilir ve sıralamada kullanılı
 | Analiz | **Analiz** sekmesi: başvuru hunisi (kaydedilen → başvurulan → yanıt → mülakat → teklif), kategori / kaynak / lokasyona göre yanıt oranı, ortanca yanıt süresi ve haftalık başvuru hedefi (⚙ Ayarlar'dan değişir, varsayılan 5). Ayrıca haftalık yeni uygun ilan grafiği, en çok uygun ilan açan şirketler ve şehirler. |
 | Takvim | "Mülakat" durumundaki kartta 📅 ile mülakat zamanını gir, **Takvime ekle** ile `.ics` dosyası iner (Google / Outlook / telefon takvimi açar, 1 saat önce hatırlatır). "Başvuruldu" kartındaki 🗓 butonu takip tarihini takvime ekler. |
 | Takip hatırlatması | Başvurudan 6 iş günü sonra **Takip zamanı** olarak işaretlenir. "Takip ettim" butonu hatırlatmayı 6 iş günü öteler. |
-| Takip mesajı | "Başvuruldu" durumundaki ilanda **Takip mesajı yaz**: kısa, kibar bir takip e-postası istemi (claude.ai). Kaydedilen metin kartta saklanır. |
 | Mülakat hazırlığı | "Mülakat" durumunda **Mülakat hazırlığı**: ilana ve CV'ne göre olası teknik/davranışsal sorular, STAR örnekleri, soracağın sorular. |
 | Not ve iletişim kişisi | "Not" altında iletişim kişisi (ad, unvan) ve serbest not. İkisi de aramaya dahil. |
 | Bağlantı kur | Her kartta LinkedIn'de o şirketteki İÜC mezunlarını, mühendisleri ve İK'yı arayan hazır linkler. Yönlendirmeli başvuru için. |

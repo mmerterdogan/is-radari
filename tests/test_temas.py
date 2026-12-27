@@ -20,7 +20,7 @@ def ad(n, company, url="https://x.com/1"):
 
 
 def person(company, **kw):
-    return {"ad": f"P {company}", "sirket": company, "rol": "Mühendis", "derece": "2", "dogrulandi": True, "linkedin": "", **kw}
+    return {"ad": f"P {company}", "sirket": company, "rol": "Mühendis", "derece": "2", "dogrulandi": True, "linkedin": "https://www.linkedin.com/in/x", **kw}
 
 
 def names(people, ads=(), apps=(), day=DAY, limit=5):
@@ -33,7 +33,7 @@ def test_linkedin_export_is_read_without_the_mail_addresses():
     p = book["kisiler"]["ada-ornek"]
     assert p["sirket"] == "Acme Makina" and p["derece"] == "1"
     everyone = temas.people(book, {})
-    assert names(everyone, [(ad(1, "Acme"), "B")]) == ["Ada Örnek"]
+    assert temas.works_at(everyone["ada-ornek"], "Acme") and names(everyone, [(ad(1, "Acme"), "A")]) == []     # already connected
 
 
 def test_importing_again_keeps_the_history_and_own_note():
@@ -47,10 +47,10 @@ def test_unrelated_companies_with_the_same_first_word_do_not_match():
     assert temas.works_at(person("Bosch"), "Bosch Türkiye") and temas.works_at(person("LEGO"), "the LEGO Group")
 
 
-def test_acquaintance_first_then_class_a_one_person_per_company():
-    people = {"r": person("Beta", rol="İşe alım", ad="Recruiter"), "k": person("Beta", bag="LinkedIn bağlantın (2025)", ad="Known"),
-              "a": person("Alfa", ad="Alfa eng"), "h": person("Uni", bag="Hocan", ad="Prof")}
-    assert names(people, [(ad(1, "Beta"), "B"), (ad(2, "Alfa"), "A")]) == ["Known", "Alfa eng", "Prof"]
+def test_class_a_first_one_stranger_per_company_never_someone_known():
+    people = {"r": person("Beta", rol="İşe alım", ad="Recruiter"), "e": person("Beta", ad="Engineer"), "k": person("Beta", bag="Staj mentorun", ad="Known"),
+              "a": person("Alfa", ad="Alfa eng"), "h": person("Uni", bag="Hocan", ad="Prof"), "n": person("Gama", ad="No profile", linkedin="")}
+    assert names(people, [(ad(1, "Beta"), "B"), (ad(2, "Alfa"), "A"), (ad(3, "Gama"), "A")]) == ["Alfa eng", "Recruiter"]
 
 
 def test_weekly_limit_and_gap_between_two_people_of_one_company():
@@ -61,19 +61,16 @@ def test_weekly_limit_and_gap_between_two_people_of_one_company():
     assert names(people, ads, limit=1) == []
 
 
-def test_one_reminder_only_and_never_after_a_no():
-    h = lambda *e: {"gecmis": [{"tarih": d, "tur": t} for d, t in e]}     # noqa: E731
-    assert temas.step(h(("2026-12-25", "ilk")), DAY) is None
-    assert temas.step(h(("2026-12-10", "ilk")), DAY) == "takip"
-    assert temas.step(h(("2026-12-01", "ilk"), ("2026-12-12", "takip")), date(2027, 3, 1)) is None
-    assert temas.step(h(("2026-12-01", "ilk"), ("2026-12-02", "cevap")), DAY) == "referans"
-    assert temas.step(h(("2026-12-01", "ilk"), ("2026-12-02", "istemedi")), DAY) is None
+def test_a_person_is_suggested_once_and_no_text_is_ever_offered():
+    assert temas.step(person("Alfa", gecmis=[{"tarih": "2025-01-01", "tur": "ilk"}])) is None
+    s = temas.suggest({"a": person("Alfa", taslak={"ilk": "Merhaba"})}, [(ad(1, "Alfa"), "A")], [], DAY)[0]
+    assert "taslak" not in s and "Merhaba" not in str(s) and list(temas.STEPS) == ["ilk"]
 
 
 def test_telegram_presses_are_counted_once_and_unknown_codes_ignored():
     book = {"kisiler": {}}
     everyone = {"a": person("Alfa")}
-    pressed = {temas.code("a", "ilk"): {"zaman": "2026-12-28T10:00"}, "ffff": {"zaman": "2026-12-28T10:00"}, temas.code("a", "takip"): "x"}
+    pressed = {temas.code("a", "ilk"): {"zaman": "2026-12-28T10:00"}, "ffff": {"zaman": "2026-12-28T10:00"}, temas.code("b", "ilk"): "x"}
     assert temas.take(book, everyone, pressed) == 1 and temas.take(book, everyone, pressed) == 0
     assert book["kisiler"]["a"]["gecmis"] == [{"tarih": "2026-12-28", "tur": "ilk"}]
 
@@ -82,7 +79,7 @@ def test_browser_backup_states():
     everyone = {"ada": person("Alfa")}
     book = {"kisiler": {}}
     n = temas.import_backup(book, everyone, {"kisi:ada": {"stage": "gizli", "updated": "2026-12-01T10:00"}, "kisi:zz": {"stage": "istek"}, "linkedin:1": {"stage": "basvuruldu"}})
-    assert n == 1 and temas.step({**everyone["ada"], **book["kisiler"]["ada"]}, DAY) is None
+    assert n == 1 and temas.step({**everyone["ada"], **book["kisiler"]["ada"]}) is None
 
 
 def test_open_company_site_application_is_a_reason_but_a_rejected_one_is_not():
@@ -93,5 +90,12 @@ def test_open_company_site_application_is_a_reason_but_a_rejected_one_is_not():
 
 
 def test_a_contact_problem_does_not_stop_the_approval_list(monkeypatch):
+    monkeypatch.setattr(temas, "enabled", lambda: True)
     monkeypatch.setattr(temas, "current", lambda: 1 / 0)
+    assert oto.contact_list() == []
+
+
+def test_no_contact_is_suggested_while_the_user_has_it_off(monkeypatch):
+    monkeypatch.setattr(temas, "enabled", lambda: False)
+    monkeypatch.setattr(temas, "current", lambda: ([{"ad": "Ada"}], []))
     assert oto.contact_list() == []

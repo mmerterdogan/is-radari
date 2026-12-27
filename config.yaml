@@ -174,6 +174,7 @@ filters:
 # Başvuru kuyruğunda kolların payı (radar/kariyer.py). Uygun ilan yoksa pay doldurulmaz, sıradaki kola geçer.
 basvuru:
   kollar: { ideal: 50, guclu: 35, hizli: 15 }
+  temas: true       # LinkedIn bağlantı isteği önerisi, notsuz. Mesaj ve mail önerisi yok (kullanıcı kararı, 2026-12-27)
 
 # Hedef şirketler: sitede "Hedef şirketler" panelinde açık ilan sayısı ve kariyer linkiyle görünür;
 # priority: true olanların ilanları kendi kategorisi içinde üste çıkar (kategori değişmez).

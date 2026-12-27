@@ -71,7 +71,7 @@
       "match": "Festo",
       "neden": "Staj yapılan şirket",
       "sehir": "İstanbul",
-      "not": "İşe alımcı bulunamadı; staj mentorun üzerinden sor.",
+      "not": "İşe alımcı bulunamadı.",
       "kisiler": [
         {
           "ad": "Ayhan Gürel Bağatır",

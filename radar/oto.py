@@ -426,6 +426,8 @@ def take_answers(jobs: list[Job], state: dict, requests: dict | None) -> None:
 
 
 def contact_list() -> list[dict]:
+    if not temas.enabled():
+        return []
     try:
         return temas.current()[0]
     except Exception:                            # a convenience: must not stop the approval list
