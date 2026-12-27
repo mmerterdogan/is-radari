@@ -132,7 +132,7 @@ def build(events: list[dict]) -> tuple[list[dict], list[dict]]:
             a[k] = a[k] or e.get(k, "")
         if e.get("ilan") and e["ilan"] not in a["ilan"]:
             a["ilan"].append(e["ilan"])
-        a["gecmis"].append({k: e[k] for k in ("tarih", "tur", "kaynak", "not") if e.get(k)})
+        a["gecmis"].append({k: e[k] for k in ("tarih", "tur", "kaynak", "not", "zaman") if e.get(k)})
     return apps, loose
 
 

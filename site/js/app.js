@@ -162,6 +162,7 @@ function card(j) {
   const fit = j.fit;
   const tags = [
     fit ? `<span class="tag" title="${esc([FIT[fit.s], ...fit.engel, ...fit.risk].join(" · "))}">${esc(fit.s)}: ${esc(FIT[fit.s])}</span>` : "",
+    j.kol ? `<span class="tag" title="Başvuru stratejindeki kol. Kariyer puanı ${esc(j.kariyer?.puan ?? "-")}, bilginin %${esc(j.kariyer?.bilgi ?? 0)}'i ilandan biliniyor. İşe alınma olasılığı değildir.">${esc(j.kol)}${j.kariyer?.puan != null ? ` · kariyer ${esc(j.kariyer.puan)} (bilgi %${esc(j.kariyer.bilgi)})` : ""}</span>` : "",
     st ? `<span class="tag stage">${esc(STAGE_LABEL[st])}${e.applied_at && st !== "kaydedildi" ? " · " + fmtDate(e.applied_at) : ""}</span>` : "",
     followDue(j) ? `<span class="tag due">Takip zamanı</span>` : "",
     isNew ? `<span class="tag new">Yeni</span>` : "",

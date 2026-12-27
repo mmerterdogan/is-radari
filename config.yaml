@@ -171,6 +171,10 @@ filters:
   block_title_words: []      # ör. ["satış", "sales"]
   boost_companies: []        # hedef listende olmayan ama öne çıkmasını istediğin şirketler
 
+# Başvuru kuyruğunda kolların payı (radar/kariyer.py). Uygun ilan yoksa pay doldurulmaz, sıradaki kola geçer.
+basvuru:
+  kollar: { ideal: 50, guclu: 35, hizli: 15 }
+
 # Hedef şirketler: sitede "Hedef şirketler" panelinde açık ilan sayısı ve kariyer linkiyle görünür;
 # priority: true olanların ilanları kendi kategorisi içinde üste çıkar (kategori değişmez).
 # match: ilan şirket adında aranacak düzenli ifade (küçük harf, Türkçe harfler sadeleştirilmiş).

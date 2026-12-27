@@ -1,0 +1,28 @@
+name: Telegram bot
+
+on:
+  schedule:
+    - cron: "3-59/10 * * * *"   # GitHub bunu çoğu zaman saatlerce geciktiriyor, yanıt hemen gelmeyebilir
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: bot                 # durum reposuna aynı anda yalnız bir koşu yazar
+  cancel-in-progress: false
+
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: node bot/poll.mjs
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.BASVURU_BOT_TOKEN }}     # tarama bildirimlerinin botundan ayrı
+          TELEGRAM_CHAT_ID: ${{ secrets.BASVURU_BOT_CHAT_ID }}
+          STATE_PAT: ${{ secrets.STATE_PAT }}
+          STATE_REPO: ${{ github.repository_owner }}/is-radari-state

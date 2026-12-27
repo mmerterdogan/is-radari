@@ -129,3 +129,10 @@ python -m radar eval                     # elle etiketlenmiş ilanlara göre do�
 npm run dev                              # site: http://127.0.0.1:8788
 python -m pytest tests -q; npm test      # testler
 ```
+
+## Başvuru onay botu
+
+1. Telegram'da @BotFather → `/newbot`, bir ad ve `bot` ile biten bir kullanıcı adı ver.
+2. PowerShell'de: `python C:\Users\muham\projects\is-radari\bot\kur.py`. Token'ı ve GitHub anahtarını yalnız o pencereye yapıştırırsın.
+
+Komutlar: `/bugun /onay /basvurular /mulakat /rapor /dur /devam`. GitHub botu çoğu zaman birkaç saatte bir çalıştırır, yanıt hemen gelmeyebilir. Acil durdurma için bilgisayarda `python -m radar dur`.

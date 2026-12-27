@@ -28,7 +28,7 @@ from pathlib import Path
 
 import yaml
 
-from . import cvgen, cvkontrol, defter, match, notify, oto, politika, uygunluk
+from . import cvgen, cvkontrol, defter, kariyer, match, notify, oto, politika, uygunluk
 from .http import Fetcher
 from .models import Job, _norm, now_iso
 from .sources import SOURCES, linkedin
@@ -188,6 +188,7 @@ def export_site(store: Store, out: Path, keep_days: int, stats: dict, cfg: dict 
             # which CV to send (language + design/production variant); "folder" = where the daily job puts it
             fit = uygunluk.assess(j)
             d["fit"] = {"s": fit["sinif"], "engel": fit["engel"], "risk": fit["risk"], "sart": fit["sartlar"]}
+            d["kol"], d["kariyer"] = kariyer.ARMS[kariyer.arm(j)], kariyer.score(j, d["target_priority"])
             d["cv"] = {**cvgen.pick(j), **({"folder": cvgen.ad_folder(j)} if j.category in cvgen.AUTO_CATEGORIES else {})}
         d["description"] = (j.description or "")[: DESC_LEN.get(j.category, 300)]
         jobs.append(d)
@@ -676,6 +677,8 @@ def show_fit(query: str) -> int:
     j, mark = hits[0], {"var": "✓", "aktarilabilir": "~", "yok": "✗"}
     f = uygunluk.assess(j)
     print(f"{j.title} - {j.company}\nSınıf {f['sinif']}: {uygunluk.LABEL[f['sinif']]}   CV: {cvgen.label(cvgen.pick(j))}")
+    k = kariyer.score(j, j.target in {c["name"] for c in company_rules(load_config()) if c.get("priority")})
+    print(f"Kol: {kariyer.ARMS[kariyer.arm(j)]}   Kariyer puanı: {k['puan'] if k['puan'] is not None else '-'} (bilginin %{k['bilgi']}'i var)")
     for title, key in (("Engel", "engel"), ("Risk", "risk"), ("Neden", "neden")):
         for x in f[key]:
             print(f"  {title}: {x}")
@@ -776,6 +779,8 @@ def main(argv=None) -> int:
     y = sub.add_parser("onayla", help="approve ads for submission; nothing is submitted without this")
     y.add_argument("ids", nargs="*", help="ad ids (none: list the current approvals)")
     y.add_argument("--iptal", action="store_true", help="withdraw the given approvals (none given: all)")
+    sub.add_parser("dur", help="stop mail reading, CV building and submissions on this computer")
+    sub.add_parser("devam", help="undo dur")
     z = sub.add_parser("izin", help="platform permission table; page allowance for LinkedIn")
     z.add_argument("platform", nargs="?")
     z.add_argument("--al", action="store_true", help="use one page view of today's allowance (waits for the gap)")
@@ -800,6 +805,8 @@ def main(argv=None) -> int:
         return cvkontrol.run_cli(args)
     if args.cmd == "uygunluk":
         return show_fit(args.ilan)
+    if args.cmd in ("dur", "devam"):
+        return oto.run_stop(args)
     if args.cmd == "izin":
         return politika.run_cli(args)
     if args.cmd == "kuyruk":

@@ -376,6 +376,9 @@ def run_cli(args, store_jobs: dict[str, Job]) -> int:
             for variant in VARIANT_LABEL:
                 targets.append((str(out_root / "_temel" / f"{lang}_{variant}"), None, {"lang": lang, "variant": variant}))
     elif args.yeni:
+        if (Path(__file__).resolve().parents[1] / "cv" / "ozel" / "DUR").exists():   # see oto.STOP
+            print("Durdurulmuş, CV hazırlanmadı. Sürdürmek için: python -m radar devam")
+            return 0
         removed = clean_old(out_root, args.sakla, content.get("dosya_adi", "CV"))
         if removed:
             print(f"{args.sakla} günden eski {removed} günlük CV klasörü silindi.")
