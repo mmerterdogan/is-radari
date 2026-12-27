@@ -18,11 +18,16 @@ export function approvalMessages(ctx) {
   const list = waiting(ctx);
   if (!list.length) return [say('Onayını bekleyen ilan yok.')];
   const out = [];
-  for (let i = 0; i < list.length; i += 5) {
-    const part = list.slice(i, i + 5);
+  // ads that need a single decision come first and never share a message with a "hepsini onayla" button
+  const groups = [list.filter((j) => j.mod !== 'toplu'), list.filter((j) => j.mod === 'toplu')];
+  const parts = groups.flatMap((g) => Array.from({ length: Math.ceil(g.length / 5) }, (_, k) => g.slice(k * 5, k * 5 + 5)));
+  let i = 0;
+  for (const part of parts) {
+    const all = part.length > 1 && part[0].mod === 'toplu';
     const text = part.map((j, n) => `<b>${i + n + 1}.</b> ${link(j)}\n${esc([`Sınıf ${j.sinif}`, j.kol, j.yer].filter(Boolean).join(' · '))}${j.risk ? `\n<i>${esc(j.risk)}</i>` : ''}`).join('\n\n');
     out.push(say(`${i ? '' : '<b>Onayını bekleyen ilanlar</b>\n\n'}${text}`,
-      part.map((j, n) => [{ text: `✓ ${i + n + 1} Onayla`, callback_data: `o:${j.kod}` }, { text: `✕ ${i + n + 1} İstemiyorum`, callback_data: `g:${j.kod}` }])));
+      part.map((j, n) => [{ text: `✓ ${i + n + 1} Onayla`, callback_data: `o:${j.kod}` }, { text: `✕ ${i + n + 1} İstemiyorum`, callback_data: `g:${j.kod}` }]).concat(all ? [[{ text: '✓ Bu mesajda kalanların hepsini onayla', callback_data: 'h' }]] : [])));
+    i += part.length;
   }
   return out;
 }
@@ -70,6 +75,12 @@ export function press(data, { digest, requests, now }) {
   if (!job || job.son <= now) return 'Süresi dolmuş, /onay yaz';
   requests.cevaplar[kod] = { karar: code === 'o' ? 'onay' : 'gec', zaman: now, son: job.son };
   return code === 'o' ? '✓ Onayladın' : '✕ İstemedin';
+}
+
+/** "Approve the rest of this message": exactly the unanswered codes whose buttons are in that message. */
+export function pressAll(rows, ctx) {
+  const codes = rows.flat().map((b) => b.callback_data).filter((d) => d?.startsWith('o:'));
+  return new Map(codes.filter((d) => (ctx.digest?.onay ?? []).some((j) => `o:${j.kod}` === d && j.mod === 'toplu')).map((d) => [d, press(d, ctx)]));
 }
 
 /** Answers are kept for a week after their code ends, then dropped. */

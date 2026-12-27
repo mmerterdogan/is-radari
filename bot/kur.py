@@ -1,7 +1,7 @@
 """One-time Telegram setup, run by the owner: python bot/kur.py
 
-Secrets are typed into this window only and passed to `gh secret set` over stdin;
-nothing is written to disk or printed back.
+Secrets are typed into this window only. They go to `gh secret set` over stdin; the bot token is also kept in
+cv/ozel/bot.env (gitignored) for the runs on this computer. Nothing is printed back.
 """
 import json
 import os
@@ -11,9 +11,11 @@ import sys
 import urllib.error
 import urllib.request
 import webbrowser
+from pathlib import Path
 
 REPO = "mmerterdogan/is-radari"
 STATE_REPO = "mmerterdogan/is-radari-state"
+ROOT = Path(__file__).resolve().parents[1]
 PAT_PAGE = ("https://github.com/settings/personal-access-tokens/new"
             "?name=is-radari-state&expires_in=365&contents=write")
 
@@ -66,9 +68,11 @@ def main():
             break
         print("Mesaj henüz görünmüyor. Bota bir şey daha yazıp tekrar dene.\n")
     set_secret("BASVURU_BOT_CHAT_ID", str(private[-1]["id"]))
+    (ROOT / "cv" / "ozel" / "bot.env").write_text(f"TELEGRAM_TOKEN={token}\nTELEGRAM_CHAT_ID={private[-1]['id']}\n", encoding="utf-8")
+    subprocess.run([sys.executable, str(ROOT / "bot" / "yerel.py")], capture_output=True)
 
     clear()
-    print("Bot sana bağlandı.\n\nADIM 3/3: Onaylar için GitHub anahtarı.")
+    print("Bot sana bağlandı.\n\nBilgisayarın açıkken çalışıyor.\n\nADIM 3/3 (isteğe bağlı): bilgisayar kapalıyken de çalışması için GitHub anahtarı.")
     print("Açılan sayfada yalnız şunları yap:")
     print("  1. 'Only select repositories' seç, listeden is-radari-state'i işaretle")
     print("  2. En alttaki yeşil 'Generate token' düğmesine bas")
@@ -86,7 +90,8 @@ def main():
             break
         print("Bu anahtar is-radari-state'e yazamıyor. Seçimleri kontrol et.\n")
 
-    subprocess.run(["gh", "workflow", "run", "bot.yml", "-R", REPO, "--ref", "main"])
+    if pat:
+        subprocess.run(["gh", "workflow", "run", "bot.yml", "-R", REPO, "--ref", "main"])
     clear()
     print("Kurulum bitti. Claude'a 'bitti' yaz, gerisini o kontrol edecek.")
 

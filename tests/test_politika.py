@@ -63,7 +63,7 @@ def submit(monkeypatch, tmp_path, jobs, status="gonderildi"):
 def test_linkedin_ads_run_one_by_one_with_a_pause_and_the_sixth_waits(monkeypatch, tmp_path):
     jobs = [job(n, url=LI.format(n)) for n in range(1, 8)] + [job(8), job(9)]
     runs, sleeps = submit(monkeypatch, tmp_path, jobs)
-    assert runs == [["8", "9"], ["1"], ["2"], ["3"], ["4"], ["5"]]
+    assert runs == [["8"], ["9"], ["1"], ["2"], ["3"], ["4"], ["5"]]
     assert all(s > 110 for s in sleeps[1:])
     assert oto.read_json(tmp_path / "durum.json", {})["platform"]["linkedin"]["sayi"] == 5
 

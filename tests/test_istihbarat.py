@@ -103,7 +103,8 @@ def run_pass(monkeypatch, tmp_path, status):
     monkeypatch.setattr("radar.__main__.record_applied", lambda path, ids, when: recorded.extend(ids))
 
     def fake_claude(prompt, logfile, allowed=None):
-        (tmp_path / "d1" / "sonuc_gonder.json").write_text('[{"id": "linkedin:1", "durum": "%s"}]' % status, encoding="utf-8")
+        no = list(oto.read_json(tmp_path / "durum.json", {})["islemler"])[0]
+        (tmp_path / "d1" / f"sonuc_{no}.json").write_text('[{"id": "linkedin:1", "durum": "%s"}]' % status, encoding="utf-8")
         return 0
     monkeypatch.setattr(oto, "run_claude", fake_claude)
     oto.save_approvals({"linkedin:1": {"cv": "v"}})

@@ -1,7 +1,7 @@
 // One round: read commands and button presses, record them, then send a new approval list if there is one.
 import { pathToFileURL } from 'node:url';
 import { openStore, telegram } from './lib.mjs';
-import { command, press, prune, approvalMessages, waiting, COMMANDS, esc } from './commands.mjs';
+import { command, press, pressAll, prune, approvalMessages, waiting, COMMANDS, esc } from './commands.mjs';
 
 export const istNow = (d = new Date()) => new Date(d.getTime() + 3 * 36e5).toISOString().slice(0, 16); // same clock as radar/uzak.py
 
@@ -27,12 +27,15 @@ export async function run({ tg, store, chatId, date = new Date() }) {
     if (chat !== String(chatId) || person !== String(chatId)) continue; // not the owner: stay silent
     handled += 1;
     if (query) {
-      const label = press(query.data, ctx);
       const rows = query.message.reply_markup?.inline_keyboard ?? [];
+      const labels = query.data === 'h' ? pressAll(rows, ctx) : new Map([[query.data, press(query.data, ctx)]]);
       after.push(async () => {
         await tg.call('answerCallbackQuery', { callback_query_id: query.id }).catch(() => {}); // usually too old by now
-        if (label) {
-          for (const row of rows) if (row.some((b) => b.callback_data === query.data)) row.splice(0, row.length, { text: `${row[0].text.match(/\d+/)?.[0] ?? ''} ${label}`.trim(), callback_data: 'x' });
+        if ([...labels.values()].some(Boolean)) {
+          for (const row of rows) {
+            const label = row.map((b) => labels.get(b.callback_data)).find(Boolean);
+            if (label) row.splice(0, row.length, { text: `${row[0].text.match(/\d+/)?.[0] ?? ''} ${label}`.trim(), callback_data: 'x' });
+          }
           await tg.call('editMessageReplyMarkup', { chat_id: chat, message_id: query.message.message_id, reply_markup: { inline_keyboard: rows } });
         }
       });

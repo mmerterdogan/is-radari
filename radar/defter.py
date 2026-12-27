@@ -23,7 +23,8 @@ PATH = Path(__file__).resolve().parents[1] / "cv" / "ozel" / "defter.json"
 # An automatic receipt is "basvuru", never a positive answer. "video" (recorded questions, no person) and
 # "gorusme" (invitation from a real person) are separate on purpose: only the second one counts for the KPI.
 STAGES = {"taslak": "Taslak, gönderilmedi", "basvuru": "Başvuruldu", "goruntulendi": "Şirket görüntüledi",
-          "bilgi": "Bilgi/ek adım", "test": "Test", "video": "Kayıtlı video mülakat", "gorusme": "İnsanla görüşme",
+          "bilgi": "Bilgi/ek adım", "supheli": "Şüpheli mail", "belge": "Ek belge istendi", "yanit": "İnsandan mesaj",
+          "test": "Test", "video": "Kayıtlı video mülakat", "gorusme": "İnsanla görüşme",
           "teklif": "Teklif", "ret": "Ret"}
 CLOSING = {"ret", "teklif"}
 WINDOWS = (7, 14, 30, 60, 90)
@@ -116,9 +117,9 @@ def build(events: list[dict]) -> tuple[list[dict], list[dict]]:
     loose: list[dict] = []
     order = lambda e: (e["tarih"][:10], list(STAGES).index(e["tur"]), not str(e.get("kaynak", "")).startswith("radar:"))   # noqa: E731
     for e in sorted(events, key=order):
-        a = _find(apps, e)
+        a = None if e["tur"] == "supheli" else _find(apps, e)          # never part of a real application
         if a is None:
-            if e["tur"] in ("goruntulendi", "bilgi") or (e["tur"] != "basvuru" and not e.get("pozisyon")):
+            if e["tur"] in ("goruntulendi", "bilgi", "belge", "yanit", "supheli") or (e["tur"] != "basvuru" and not e.get("pozisyon")):
                 loose.append(e)
                 continue
             a = {"no": len(apps) + 1, "sirket": e["sirket"], "pozisyon": e.get("pozisyon", ""), "ulke": e.get("ulke", ""),

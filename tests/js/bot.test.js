@@ -78,3 +78,21 @@ test('every command answers within the Telegram limit', async () => {
   assert.equal(w.sent.length, names.length + 2);
   assert.ok(w.sent.every(([, m]) => m.text && m.text.length < 4096));
 });
+
+test('approve-all covers only batch ads of that message', async () => {
+  const jobs = [job('t1', { mod: 'toplu' }), job('t2', { mod: 'toplu' }), job('t3', { mod: 'toplu' }), job('a1', { mod: 'tekil' })];
+  const u = button('h');
+  u.callback_query.message.reply_markup.inline_keyboard = [
+    [{ text: '✓ 1', callback_data: 'o:t1' }, { text: '✕ 1', callback_data: 'g:t1' }], [{ text: '2 ✕ İstemedin', callback_data: 'x' }],
+    [{ text: '✓ 4', callback_data: 'o:a1' }], [{ text: 'hepsi', callback_data: 'h' }]];
+  const w = world([u], { 'ozet.json': digest(jobs), 'bot.json': seen });
+  await run(w.args);
+  assert.deepEqual(Object.keys(w.files['istekler.json'].cevaplar), ['t1']);
+});
+
+test('single-decision ads never share a message with the approve-all button', async () => {
+  const w = world([text('/onay')], { 'ozet.json': digest([job('t1', { mod: 'toplu' }), job('a1', { mod: 'tekil' }), job('t2', { mod: 'toplu' })]), 'bot.json': seen });
+  await run(w.args);
+  const data = w.sent.map(([, m]) => m.keyboard.flat().map((b) => b.callback_data));
+  assert.deepEqual(data, [['o:a1', 'g:a1'], ['o:t1', 'g:t1', 'o:t2', 'g:t2', 'h']]);
+});

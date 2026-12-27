@@ -31,7 +31,9 @@ Prompt "gözetimsiz günlük başvuru koşusu" diyorsa:
 - Soru sorma, şifre isteme, hesap açma: şifre ya da kayıt isteyen ilanı "sende" yaz. Playwright profilinde açık oturum varsa kullan.
 - LinkedIn oturumu yalnız ilan sayfasındaki "Başvur / Apply" bağlantısını izlemek için. Kolay Başvuru formu açılırsa kapat, "atlandi" yaz. Giriş ya da güvenlik doğrulaması çıkarsa "dogrulama" yaz ve LinkedIn sayfasını kapat.
 - `hazir_cevaplar.yaml`'ı değiştirme, eksik alanları sonuç dosyasının `eksik` listesine yaz.
-- `radar basvurdum` çalıştırma, kayıt ve Telegram özetini `radar oto` yapar. Tek yazacağın dosya prompt'taki `sonuc.json`.
+- Prompt'ta "güncelliği onaylanmadı" diye verilen cevapları forma yazma. Form zorunlu tutuyorsa gönderme, "eksik" yaz.
+- GÖNDER koşusunda tek ilan olur. Sonuç dosyasını mutlaka yaz: dosya yoksa ilan "belirsiz" sayılır ve bir daha gönderilmez. Gönder düğmesine bastın ama teyit göremediysen "teyitsiz" yaz, düğmeye ikinci kez basma.
+- `radar basvurdum` çalıştırma, kayıt ve Telegram özetini `radar oto` yapar. Tek yazacağın dosya prompt'ta adı verilen sonuç dosyası.
 
 ## Kırmızı çizgiler (kullanıcı da kaldıramaz, teknik/etik sınır)
 

@@ -66,6 +66,18 @@ def build_message(jobs: list[Job], stats: dict, site_url: str, ncfg: dict | None
     return "\n".join(lines)
 
 
+def send_file(path, caption: str) -> bool:
+    token, chat = os.environ.get("TELEGRAM_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+    if not token or not chat:
+        return False
+    with open(path, "rb") as f:
+        r = requests.post(f"https://api.telegram.org/bot{token}/sendDocument", data={"chat_id": chat, "caption": caption[:1000]},
+                          files={"document": f}, timeout=30)
+    if not r.ok:
+        log.error("Telegram error %s", r.status_code)
+    return r.ok
+
+
 def send(text: str) -> bool:
     token, chat = os.environ.get("TELEGRAM_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
     if not token or not chat:

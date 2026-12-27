@@ -28,7 +28,7 @@ from pathlib import Path
 
 import yaml
 
-from . import cvgen, cvkontrol, defter, kariyer, match, notify, oto, politika, uygunluk
+from . import cevap, cvgen, cvkontrol, defter, kariyer, match, notify, oto, politika, uygunluk
 from .http import Fetcher
 from .models import Job, _norm, now_iso
 from .sources import SOURCES, linkedin
@@ -779,6 +779,8 @@ def main(argv=None) -> int:
     y = sub.add_parser("onayla", help="approve ads for submission; nothing is submitted without this")
     y.add_argument("ids", nargs="*", help="ad ids (none: list the current approvals)")
     y.add_argument("--iptal", action="store_true", help="withdraw the given approvals (none given: all)")
+    v = sub.add_parser("cevaplar", help="source and date of the critical form answers")
+    v.add_argument("--onayla", nargs="+", metavar="ALAN", help="confirm these values as they stand today")
     sub.add_parser("dur", help="stop mail reading, CV building and submissions on this computer")
     sub.add_parser("devam", help="undo dur")
     z = sub.add_parser("izin", help="platform permission table; page allowance for LinkedIn")
@@ -805,6 +807,8 @@ def main(argv=None) -> int:
         return cvkontrol.run_cli(args)
     if args.cmd == "uygunluk":
         return show_fit(args.ilan)
+    if args.cmd == "cevaplar":
+        return cevap.run_cli(args)
     if args.cmd in ("dur", "devam"):
         return oto.run_stop(args)
     if args.cmd == "izin":
