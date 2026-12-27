@@ -515,3 +515,14 @@ def test_one_or_two_years_counts_as_suitable(years, category):
     job = Job(source="x", native_id="1", title="Mechanical Design Engineer", company="c", location="İstanbul, Türkiye", url="",
               description=f"Mechanical engineering degree. SolidWorks and ANSYS finite element analysis. {years} years of experience. " * 4)
     assert match.analyze(job).category == category
+
+
+def test_fluent_english_is_not_the_cfd_solver():
+    import re
+    from radar import match
+    rx = match.SKILLS["cfd"][1]
+    for text in ("fluent in english and german", "you are fluent, written and spoken", "ansys is a plus. fluent english required",
+                 "ansys knowledge and fluent english"):
+        assert not re.search(rx, text), text
+    for text in ("experience with ansys fluent", "ansys (fluent) or openfoam", "fluent/cfx bilgisi", "cfd analizi", "star-ccm+"):
+        assert re.search(rx, text), text

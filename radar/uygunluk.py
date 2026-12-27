@@ -112,7 +112,7 @@ def other_degree(text: str) -> bool:
         and match._degree_field(text) != "makine"
 
 
-def blockers(job: Job, text: str) -> list[str]:
+def blockers(job: Job, text: str, speaks: frozenset = frozenset()) -> list[str]:
     """Requirements that cannot be met, each stated by the ad itself."""
     out = []
     if job.loc_tier == 5 and re.search(match.WORK_AUTH, text):
@@ -126,7 +126,7 @@ def blockers(job: Job, text: str) -> list[str]:
         out.append("Uzaktan ama yalnız belirli ülkelerde oturanlara açık")
     if other_degree(text):
         out.append("Yalnız başka bir bölümün mezunu isteniyor")
-    out += [f"Zorunlu dil: {g}" for g in match.language_gaps(text)]
+    out += [f"Zorunlu dil: {g}" for g in match.language_gaps(text) if g not in speaks]
     exp = job.experience or {}
     if exp.get("fit") == "uzak":
         out.append(f"Deneyim: {exp.get('label', '5+ yıl')} isteniyor")
@@ -151,12 +151,14 @@ def permit_note(job: Job) -> str:
     return next((note for rx, note in PERMIT if re.search(rx, place)), "")
 
 
-def assess(job: Job, own: frozenset | set | None = None) -> dict:
-    """{"sinif", "neden": [...], "engel": [...], "risk": [...], "sartlar": [...]}"""
+def assess(job: Job, own: frozenset | set | None = None, speaks: frozenset = frozenset(), proof: bool = False) -> dict:
+    """{"sinif", "neden": [...], "engel": [...], "risk": [...], "sartlar": [...]}
+
+    speaks and proof are what-if switches for radar/beceri.py: extra languages, and an English certificate."""
     own = cv_skills() if own is None else own
     text = match._lite(f"{job.title}\n{job.description}")
     title = _norm(job.title)
-    engel, risk, neden = blockers(job, text), [], []
+    engel, risk, neden = blockers(job, text, speaks), [], []
     sartlar = requirements(job, own)
     missing = [r["sart"] for r in sartlar if r["durum"] == "yok" and r["onem"] == "zorunlu"]
     learn = [r["sart"] for r in sartlar if r["durum"] == "aktarilabilir" and r["onem"] != "tercih"]
@@ -199,7 +201,7 @@ def assess(job: Job, own: frozenset | set | None = None) -> dict:
             neden.append("İlan vize/taşınma desteği belirtiyor")
         if permit_note(job):
             risk.append(permit_note(job))
-            if "B2" in permit_note(job):      # sponsorship does not lift the language condition
+            if "B2" in permit_note(job) and not proof:      # sponsorship does not lift the language condition
                 cls = worst(cls, "C")
         if exp.get("fit") == "yakin":
             risk.append(f"{exp.get('label')} deneyim isteniyor, tam zamanlı deneyimin yok (stajların ayrı)")

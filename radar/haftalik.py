@@ -53,6 +53,16 @@ def sources(jobs: list[Job], since: str) -> Counter:
     return Counter(j.source for j in jobs if (j.first_seen or "") >= since and not j.closed and uygunluk.assess(j)["sinif"] in uygunluk.QUEUE)
 
 
+def monthly(counts: dict, jobs: list[Job], today: date) -> dict:
+    """Open and A/B ads first seen this month. Stored ads get dropped over time, so each month is written down
+    while it lasts; a season can only be read after a year of these."""
+    month = today.isoformat()[:7]
+    new = [j for j in jobs if (j.first_seen or "").startswith(month)]
+    ab = sum(uygunluk.assess(j)["sinif"] in uygunluk.QUEUE for j in new)
+    old = counts.get(month, {})
+    return {**counts, month: {"yeni": max(len(new), old.get("yeni", 0)), "ab": max(ab, old.get("ab", 0)), "son": today.isoformat()}}
+
+
 def old_rules(today: date) -> list[str]:
     """Facts with a date that should be read again."""
     old = [k for k, v in politika.table().items() if (today - date.fromisoformat(str(v["tarih"]))).days >= RULES_DAYS]
@@ -89,7 +99,10 @@ def report(events: list[dict], state: dict, jobs: list[Job], today: date) -> str
 
 def weekly(state: dict, jobs: list[Job], today: date) -> bool:
     """Called by the daily run; the week is marked only when the message went out."""
-    from . import notify
+    from . import notify, oto
+    path = oto.STATE_DIR.parent / "aylik.json"
+    if path.parent.is_dir():
+        path.write_text(json.dumps(monthly(oto.read_json(path, {}), jobs, today), indent=1), encoding="utf-8")
     if not due(state, today) or not notify.send(report(defter.load(), state, jobs, today)):
         return False
     state["haftalik"] = monday(today)

@@ -70,7 +70,10 @@ SKILLS: dict[str, tuple[str, str]] = {
     "nastran": ("Nastran/Patran", r"nastran|patran|femap"),
     "hypermesh": ("HyperMesh/HyperWorks", r"hypermesh|hyperworks"),
     "lsdyna": ("LS-DYNA / crash", r"ls ?-? ?dyna|radioss|pam ?-?crash"),
-    "cfd": ("CFD", r"\bcfd\b|\bfluent\b|star ?-?ccm|openfoam|computational fluid"),
+    # a bare "fluent" is nearly always "fluent English": only count it next to another solver or as a program
+    "cfd": ("CFD", r"\bcfd\b|star ?-?ccm|openfoam|computational fluid|\bcfx\b|ansys[ /,()-]{0,4}fluent|"
+                   r"(ansys|openfoam|comsol|cfx|star-ccm\+?)[^.;\n]{0,25}\bfluent\b(?![^.;\n]{0,20}(english|german|french|in ))|"
+                   r"\bfluent ?[/&] ?cfx|\bfluent (cfd|solver|simulation|program|yazilim|analiz)"),
     "python": ("Python", r"\bpython\b"),
     "cpp": ("C/C++", r"c\+\+|\bc programming"),
     "plc": ("PLC / otomasyon", r"\bplc\b|siemens s7|tia portal"),
@@ -799,7 +802,8 @@ def analyze(job: Job, profile: Profile | None = None) -> Job:
 
     full = _lite(f"{job.title}\n{job.description}")
     lang = ad_language(job)
-    lang_gaps = language_gaps(full)
+    spoken = {LANG_NAME.get(code) for code in profile.languages}
+    lang_gaps = [g for g in language_gaps(full) if g not in spoken]
     if lang in LANG_NAME and lang not in profile.languages and LANG_NAME[lang] not in lang_gaps:
         lang_gaps.append(LANG_NAME[lang])
     # eligibility the profile cannot meet whatever the skills: work permit / citizenship / clearance, special quotas

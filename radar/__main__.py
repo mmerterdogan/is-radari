@@ -792,6 +792,7 @@ def main(argv=None) -> int:
     rp.add_argument("--gonder", action="store_true", help="also send it to Telegram")
     bc = sub.add_parser("beceri", help="missing skills by demand in the open ads, and a study plan")
     bc.add_argument("--saat", type=int, default=40, help="hours to plan")
+    sub.add_parser("teklif", help="compare offers in cv/ozel/teklifler.yaml with your weights")
     mu = sub.add_parser("mulakat", help="preparation sheet for a company that invited you")
     mu.add_argument("sirket", help="company name as in the ledger")
     k = sub.add_parser("cvkontrol", help="can the generated CVs be read, and do they claim only what cv.yaml says?")
@@ -848,6 +849,9 @@ def main(argv=None) -> int:
     if args.cmd == "rapor":
         from . import haftalik
         return haftalik.run_cli(args)
+    if args.cmd == "teklif":
+        from . import teklif
+        return teklif.run_cli(args)
     if args.cmd == "beceri":
         from . import beceri
         return beceri.run_cli(args)

@@ -35,7 +35,8 @@ GitHub Actions `daily.yml` her gün 03:17 UTC (06:17 TR): testler → `python -m
 - `radar/portfoy.py` + `cv/projeler.yaml` — ilana en yakın 2-3 projeyi tek sayfa PDF yapar, o ilanın CV klasörüne koyar. Metin herkese açık, yalnız CV ve portföydeki bilgiler. NDA'lı iki proje kapanış satırında yalnız adla geçer. Görseller yerel `portfolio/` klasöründen, PDF headless Chrome ile. Başvuruya kendiliğinden eklenmez.
 - `radar/deney.py`: ölçüm. `etiket` yerel ekranda (127.0.0.1) ilan etiketletir, **doğruluk yalnız kullanıcı etiketleriyle ölçülür** (LLM etiketi ekleme). Şirketlerin %30'u kilitli test (`split`), onların hataları listelenmez, kural onlara bakılarak değiştirilmez. `kacan` haftada 15 elenmiş ilan, `geriye` eski başvurular, `golge` aday kural (`candidate`) ile canlı kural farkı; aday yalnız `config.yaml > basvuru.aday_kural: true` ile devreye girer, bu ayarı yalnız kullanıcı isterse aç.
 - `radar/cvdeney.py`: CV sıralama adaylarının kör karşılaştırması (isim, iletişim, referans silinir, araçsız ayrı Claude koşusu, yalnız metin). Sonuç öneridir, CV onaysız değişmez. `tests/stres/kos.py` yerel dayanıklılık testi (pytest toplamaz, ayrı koşulur).
-- `radar/beceri.py` — CV'de olmayan becerilerin açık ilanlardaki talebi (geçen / zorunlu / tek eksik) ve saat planı. `HOURS` tahmindir. Sonuç CV'ye beceri eklemez.
+- `radar/beceri.py` — CV'de olmayan becerilerin açık ilanlardaki talebi (geçen / zorunlu / tek eksik) ve saat planı. `HOURS` tahmindir. Sonuç CV'ye beceri eklemez. Aynı komut senaryoları da basar (bir beceri, dil ya da belge eklenseydi kaç ilan daha A/B olurdu).
+- `radar/teklif.py`: teklifleri kullanıcının puan ve ağırlıklarıyla karşılaştırır (`cv/ozel/teklifler.yaml`), duyarlılık gösterir. Eksik puan uydurulmaz.
 - `radar/mulakat.py` + `cv/sorular.yaml` — görüşme ya da video mülakat daveti maile düşünce hazırlık PDF'i (`cv/ozel/mulakat/`, Telegram'a gider). Davet yokken üretilmez, canlı test çözmez. Şirket araştırması yalnız web aracıyla çalışan ayrı koşudur, dosya ve mail okuyamaz, kaynaksız bilgi atılır.
 - `radar/cvgen.py` — ilana özel tek sayfalık Word/PDF CV: dil/versiyon seçimi (`pick`, site `data.json`'a `cv` alanı olarak gider) ve maddeleri ilan anahtar kelimelerine göre sıralama. İçerik gizli `cv/ozel/cv.yaml` + `cv/ozel/sablon.docx`'ten gelir (gitignore'da); PDF Word COM ile, kullanıcının açık Word'ü kapatılmaz. Kullanıcının bilgisayarında Görev Zamanlayıcı "Is Radari - gunluk CV" her sabah `cv/ozel/gunluk_cv.ps1` → `git pull` + `cv --yeni --gun 7` çalıştırır; bu yüzden `data/` ve `site/data.json`'u yerelde değiştirilmiş bırakma (pull --ff-only bozulur).
 
@@ -66,6 +67,7 @@ python -m radar deney etiket|kacan|geriye|golge|ornek  # eşleştirmeyi ölç
 python -m radar cvdeney kos|rapor|form     # CV adaylarını kör karşılaştır
 python tests/stres/kos.py [--hizli]        # dayanıklılık (10.000 ilan birkaç dakika)
 python -m radar beceri [--saat 40]         # hangi eksik beceri en çok isteniyor, saat planı
+python -m radar teklif                     # teklifleri ağırlıklı puanla karşılaştır
 python -m radar mulakat <şirket>           # davet eden şirket için hazırlık PDF'i
 python -m radar portfoy <ilan> [--liste]   # ilana uyan projelerle tek sayfa PDF
 npm run dev                               # siteyi localhost:8788'de aç

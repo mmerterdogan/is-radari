@@ -17,9 +17,9 @@
    "Lisans veya YL kabul ediliyor - YL'n artı",
    "Deneyim: Staj / öğrenci - yeni mezun olarak uygun",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: CFD, Python"
+   "Profilinde görünmüyor: Python"
   ],
-  "score": 64,
+  "score": 67,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -40,10 +40,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Python",
     "have": false
    }
@@ -52,7 +48,6 @@
    "MATLAB/Simulink"
   ],
   "gaps": [
-   "CFD",
    "Python"
   ],
   "role_family": "test",
@@ -235,9 +230,9 @@
    "Lisans mezunu kabul ediliyor",
    "Deneyim şartı belirtilmemiş",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: Siemens NX, CFD"
+   "Profilinde görünmüyor: Siemens NX"
   ],
-  "score": 55,
+  "score": 58,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -264,10 +259,6 @@
    {
     "label": "Siemens NX",
     "have": false
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
@@ -275,8 +266,7 @@
    "CAD / 3D modelleme"
   ],
   "gaps": [
-   "Siemens NX",
-   "CFD"
+   "Siemens NX"
   ],
   "role_family": "genel",
   "role_label": "Genel mühendislik",
@@ -309,10 +299,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Pozisyon alanı profille zayıf örtüşüyor",
-   "Örtüşen: Teknik resim",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Teknik resim"
   ],
-  "score": 22,
+  "score": 25,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -331,18 +320,12 @@
    {
     "label": "Teknik resim",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "Teknik resim"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "teknisyen",
   "role_label": "Teknisyen / operatör",
   "sectors": [
@@ -372,10 +355,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Pozisyon alanı profille zayıf örtüşüyor",
-   "Örtüşen: Talaşlı imalat / CNC",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Talaşlı imalat / CNC"
   ],
-  "score": 33,
+  "score": 36,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -394,18 +376,12 @@
    {
     "label": "Talaşlı imalat / CNC",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "Talaşlı imalat / CNC"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "teknisyen",
   "role_label": "Teknisyen / operatör",
   "sectors": [
@@ -1036,9 +1012,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Farklı bir bölüm isteniyor",
-   "Profilinde görünmüyor: CFD, PLC / otomasyon"
+   "Profilinde görünmüyor: PLC / otomasyon"
   ],
-  "score": 3,
+  "score": 6,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -1055,17 +1031,12 @@
   "work_mode": "ofiste",
   "requirements": [
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "PLC / otomasyon",
     "have": false
    }
   ],
   "matches": [],
   "gaps": [
-   "CFD",
    "PLC / otomasyon"
   ],
   "role_family": "genel",
@@ -1099,9 +1070,9 @@
   "category_reasons": [
    "Pozisyon alanı profille zayıf örtüşüyor",
    "Örtüşen: Hidrolik / Pnömatik",
-   "Profilinde görünmüyor: CFD, PLC / otomasyon"
+   "Profilinde görünmüyor: PLC / otomasyon"
   ],
-  "score": 16,
+  "score": 19,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -1118,10 +1089,6 @@
   "work_mode": "belirtilmemis",
   "requirements": [
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "PLC / otomasyon",
     "have": false
    },
@@ -1134,7 +1101,6 @@
    "Hidrolik / Pnömatik"
   ],
   "gaps": [
-   "CFD",
    "PLC / otomasyon"
   ],
   "role_family": "teknisyen",
@@ -1307,9 +1273,9 @@
   "category_reasons": [
    "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: Kök neden analizi",
-   "Profilinde görünmüyor: CFD, SAP / ERP"
+   "Profilinde görünmüyor: SAP / ERP"
   ],
-  "score": 4,
+  "score": 7,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -1330,10 +1296,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "SAP / ERP",
     "have": false
    }
@@ -1342,7 +1304,6 @@
    "Kök neden analizi"
   ],
   "gaps": [
-   "CFD",
    "SAP / ERP"
   ],
   "role_family": "uretim",
@@ -1375,8 +1336,7 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: Almanca",
-   "Farklı bir bölüm isteniyor",
-   "Profilinde görünmüyor: CFD"
+   "Farklı bir bölüm isteniyor"
   ],
   "score": 0,
   "scored_by": "kural",
@@ -1395,17 +1355,12 @@
   "work_mode": "ofiste",
   "requirements": [
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Almanca",
     "have": false
    }
   ],
   "matches": [],
   "gaps": [
-   "CFD",
    "Almanca"
   ],
   "role_family": "bakim",
@@ -1587,10 +1542,9 @@
   "category_reasons": [
    "YL derecesi isteniyor - YL'n devam ediyor",
    "Örtüşen: MATLAB/Simulink",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: CFD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 44,
+  "score": 47,
   "scored_by": "kural",
   "education": {
    "level": "yl_zorunlu",
@@ -1609,18 +1563,12 @@
    {
     "label": "MATLAB/Simulink",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "MATLAB/Simulink"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Genel mühendislik",
   "sectors": [
@@ -1650,9 +1598,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Örtüşen: Excel / Office",
-   "Profilinde görünmüyor: CFD, Python"
+   "Profilinde görünmüyor: Python"
   ],
-  "score": 20,
+  "score": 23,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -1673,10 +1621,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Python",
     "have": false
    }
@@ -1685,7 +1629,6 @@
    "Excel / Office"
   ],
   "gaps": [
-   "CFD",
    "Python"
   ],
   "role_family": "destek",
@@ -1720,9 +1663,9 @@
    "Lisans mezunu kabul ediliyor",
    "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: CFD, PLM/PDM (Teamcenter, Windchill)"
+   "Profilinde görünmüyor: PLM/PDM (Teamcenter, Windchill)"
   ],
-  "score": 60,
+  "score": 63,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -1747,10 +1690,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "PLM/PDM (Teamcenter, Windchill)",
     "have": false
    }
@@ -1760,7 +1699,6 @@
    "Kök neden analizi"
   ],
   "gaps": [
-   "CFD",
    "PLM/PDM (Teamcenter, Windchill)"
   ],
   "role_family": "genel",
@@ -2036,10 +1974,9 @@
   "last_seen": "2026-12-27T10:40:30+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Dil şartı: Almanca",
-   "Profilinde görünmüyor: CFD"
+   "Dil şartı: Almanca"
   ],
-  "score": 19,
+  "score": 22,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -2056,17 +1993,12 @@
   "work_mode": "belirtilmemis",
   "requirements": [
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Almanca",
     "have": false
    }
   ],
   "matches": [],
   "gaps": [
-   "CFD",
    "Almanca"
   ],
   "role_family": "genel",
@@ -2098,10 +2030,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Pozisyon alanı profille zayıf örtüşüyor",
-   "Örtüşen: Teknik resim, Yalın üretim / Kaizen",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Teknik resim, Yalın üretim / Kaizen"
   ],
-  "score": 33,
+  "score": 36,
   "scored_by": "kural",
   "education": {
    "level": "yl_zorunlu",
@@ -2122,10 +2053,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Yalın üretim / Kaizen",
     "have": true
    }
@@ -2134,9 +2061,7 @@
    "Teknik resim",
    "Yalın üretim / Kaizen"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "teknisyen",
   "role_label": "Teknisyen / operatör",
   "sectors": [
@@ -2168,10 +2093,9 @@
   "category_reasons": [
    "Dil şartı: Almanca",
    "Pozisyon alanı profille zayıf örtüşüyor",
-   "Örtüşen: Talaşlı imalat / CNC",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Talaşlı imalat / CNC"
   ],
-  "score": 19,
+  "score": 22,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -2192,10 +2116,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Almanca",
     "have": false
    }
@@ -2204,7 +2124,6 @@
    "Talaşlı imalat / CNC"
   ],
   "gaps": [
-   "CFD",
    "Almanca"
   ],
   "role_family": "uretim",
@@ -2237,10 +2156,9 @@
   "last_seen": "2026-12-27T10:40:30+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Örtüşen: Talaşlı imalat / CNC",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Talaşlı imalat / CNC"
   ],
-  "score": 37,
+  "score": 40,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -2259,18 +2177,12 @@
    {
     "label": "Talaşlı imalat / CNC",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "Talaşlı imalat / CNC"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "uretim",
   "role_label": "Üretim / proses",
   "sectors": [
@@ -2299,10 +2211,8 @@
   "first_seen": "2026-12-27T10:40:30+00:00",
   "last_seen": "2026-12-27T10:40:30+00:00",
   "category": "dusuk",
-  "category_reasons": [
-   "Profilinde görünmüyor: CFD"
-  ],
-  "score": 34,
+  "category_reasons": [],
+  "score": 37,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -2317,16 +2227,9 @@
    "fit": "zor"
   },
   "work_mode": "belirtilmemis",
-  "requirements": [
-   {
-    "label": "CFD",
-    "have": false
-   }
-  ],
+  "requirements": [],
   "matches": [],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "uretim",
   "role_label": "Üretim / proses",
   "sectors": [
@@ -2358,9 +2261,9 @@
   "category_reasons": [
    "Pozisyon alanı profille zayıf örtüşüyor",
    "Örtüşen: Talaşlı imalat / CNC",
-   "Profilinde görünmüyor: CFD, Kaynak teknolojisi"
+   "Profilinde görünmüyor: Kaynak teknolojisi"
   ],
-  "score": 29,
+  "score": 33,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -2381,10 +2284,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Kaynak teknolojisi",
     "have": false
    }
@@ -2393,7 +2292,6 @@
    "Talaşlı imalat / CNC"
   ],
   "gaps": [
-   "CFD",
    "Kaynak teknolojisi"
   ],
   "role_family": "teknisyen",
@@ -2426,8 +2324,7 @@
   "last_seen": "2026-12-27T10:40:30+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Profilinde görünmüyor: CFD"
+   "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon"
   ],
   "score": 0,
   "scored_by": "kural",
@@ -2444,16 +2341,9 @@
    "fit": "uzak"
   },
   "work_mode": "belirtilmemis",
-  "requirements": [
-   {
-    "label": "CFD",
-    "have": false
-   }
-  ],
+  "requirements": [],
   "matches": [],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Genel mühendislik",
   "sectors": [
@@ -2485,9 +2375,9 @@
   "category_reasons": [
    "Pozisyon alanı profille zayıf örtüşüyor",
    "Örtüşen: Teknik resim, Hidrolik / Pnömatik",
-   "Profilinde görünmüyor: CFD, Kaynak teknolojisi"
+   "Profilinde görünmüyor: Kaynak teknolojisi"
   ],
-  "score": 24,
+  "score": 27,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -2508,10 +2398,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Hidrolik / Pnömatik",
     "have": true
    },
@@ -2525,7 +2411,6 @@
    "Hidrolik / Pnömatik"
   ],
   "gaps": [
-   "CFD",
    "Kaynak teknolojisi"
   ],
   "role_family": "bakim",
@@ -2621,10 +2506,9 @@
   "category": "dusuk",
   "category_reasons": [
    "2+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Üretim süreçleri, Yalın üretim / Kaizen",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Üretim süreçleri, Yalın üretim / Kaizen"
   ],
-  "score": 11,
+  "score": 14,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -2645,10 +2529,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Yalın üretim / Kaizen",
     "have": true
    }
@@ -2657,9 +2537,7 @@
    "Üretim süreçleri",
    "Yalın üretim / Kaizen"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "uretim",
   "role_label": "Üretim / proses",
   "sectors": [
@@ -2761,8 +2639,7 @@
   "category_reasons": [
    "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon",
    "Pozisyon alanı profille zayıf örtüşüyor",
-   "Örtüşen: Teknik resim",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Teknik resim"
   ],
   "score": 0,
   "scored_by": "kural",
@@ -2783,18 +2660,12 @@
    {
     "label": "Teknik resim",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "Teknik resim"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "teknisyen",
   "role_label": "Teknisyen / operatör",
   "sectors": [
@@ -2826,7 +2697,7 @@
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Pozisyon alanı profille zayıf örtüşüyor",
    "Örtüşen: Hidrolik / Pnömatik",
-   "Profilinde görünmüyor: CFD, Kaynak teknolojisi"
+   "Profilinde görünmüyor: Kaynak teknolojisi"
   ],
   "score": 0,
   "scored_by": "kural",
@@ -2845,10 +2716,6 @@
   "work_mode": "belirtilmemis",
   "requirements": [
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Hidrolik / Pnömatik",
     "have": true
    },
@@ -2861,7 +2728,6 @@
    "Hidrolik / Pnömatik"
   ],
   "gaps": [
-   "CFD",
    "Kaynak teknolojisi"
   ],
   "role_family": "bakim",
@@ -3015,9 +2881,9 @@
    "Dil şartı: Almanca",
    "3+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: SolidWorks, CAD / 3D modelleme, Teknik resim, Kök neden analizi",
-   "Profilinde görünmüyor: Siemens NX, CFD, PLM/PDM (Teamcenter, Windchill)"
+   "Profilinde görünmüyor: Siemens NX, PLM/PDM (Teamcenter, Windchill)"
   ],
-  "score": 24,
+  "score": 27,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -3054,10 +2920,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "PLM/PDM (Teamcenter, Windchill)",
     "have": false
    },
@@ -3074,7 +2936,6 @@
   ],
   "gaps": [
    "Siemens NX",
-   "CFD",
    "PLM/PDM (Teamcenter, Windchill)",
    "Almanca"
   ],
@@ -3278,9 +3139,9 @@
    "Lisans veya YL kabul ediliyor - YL'n artı",
    "Örtüşen: SolidWorks, ANSYS, Modal/titreşim analizi, CAD / 3D modelleme",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: Siemens NX, Inventor, Nastran/Patran, CFD"
+   "Profilinde görünmüyor: Siemens NX, Inventor, Nastran/Patran"
   ],
-  "score": 58,
+  "score": 61,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -3350,8 +3211,7 @@
   "gaps": [
    "Siemens NX",
    "Inventor",
-   "Nastran/Patran",
-   "CFD"
+   "Nastran/Patran"
   ],
   "role_family": "sistem",
   "role_label": "Mekanik sistem / bileşen",
@@ -3689,9 +3549,9 @@
    "Dil şartı: Almanca",
    "Pozisyon alanı profille zayıf örtüşüyor",
    "Örtüşen: Excel / Office, Üretim süreçleri",
-   "Profilinde görünmüyor: CFD, SAP / ERP"
+   "Profilinde görünmüyor: SAP / ERP"
   ],
-  "score": 13,
+  "score": 16,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -3716,10 +3576,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "SAP / ERP",
     "have": false
    },
@@ -3733,7 +3589,6 @@
    "Üretim süreçleri"
   ],
   "gaps": [
-   "CFD",
    "SAP / ERP",
    "Almanca"
   ],
@@ -4235,9 +4090,9 @@
    "Dil şartı: Almanca",
    "YL derecesi ve Deneyimli deneyim birlikte isteniyor",
    "Örtüşen: CAD / 3D modelleme, Teknik resim, DFM, Tolerans / GD&T",
-   "Profilinde görünmüyor: Siemens NX, CFD, Python, PLM/PDM (Teamcenter, Windchill)"
+   "Profilinde görünmüyor: Siemens NX, Python, PLM/PDM (Teamcenter, Windchill)"
   ],
-  "score": 38,
+  "score": 41,
   "scored_by": "kural",
   "education": {
    "level": "yl_zorunlu",
@@ -4278,10 +4133,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Python",
     "have": false
    },
@@ -4303,7 +4154,6 @@
   ],
   "gaps": [
    "Siemens NX",
-   "CFD",
    "Python",
    "PLM/PDM (Teamcenter, Windchill)",
    "Almanca"
@@ -4341,9 +4191,9 @@
    "Lisans veya YL kabul ediliyor - YL'n artı",
    "Deneyim şartı belirtilmemiş",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: CFD, Python"
+   "Profilinde görünmüyor: Python"
   ],
-  "score": 63,
+  "score": 66,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -4368,10 +4218,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Python",
     "have": false
    }
@@ -4381,7 +4227,6 @@
    "Kök neden analizi"
   ],
   "gaps": [
-   "CFD",
    "Python"
   ],
   "role_family": "tasarim",
@@ -4414,9 +4259,9 @@
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: MATLAB/Simulink, Kök neden analizi",
-   "Profilinde görünmüyor: CFD, Python"
+   "Profilinde görünmüyor: Python"
   ],
-  "score": 21,
+  "score": 24,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -4441,10 +4286,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Python",
     "have": false
    }
@@ -4454,7 +4295,6 @@
    "Kök neden analizi"
   ],
   "gaps": [
-   "CFD",
    "Python"
   ],
   "role_family": "tasarim",
@@ -4490,9 +4330,9 @@
    "Lisans veya YL kabul ediliyor - YL'n artı",
    "Deneyim şartı belirtilmemiş",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: CFD, Python"
+   "Profilinde görünmüyor: Python"
   ],
-  "score": 57,
+  "score": 60,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -4517,10 +4357,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Python",
     "have": false
    }
@@ -4530,7 +4366,6 @@
    "Kök neden analizi"
   ],
   "gaps": [
-   "CFD",
    "Python"
   ],
   "role_family": "test",
@@ -4564,9 +4399,9 @@
   "category_reasons": [
    "Pozisyon alanı profille zayıf örtüşüyor",
    "Örtüşen: MATLAB/Simulink, Kök neden analizi",
-   "Profilinde görünmüyor: CFD, Python"
+   "Profilinde görünmüyor: Python"
   ],
-  "score": 42,
+  "score": 45,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -4591,10 +4426,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Python",
     "have": false
    }
@@ -4604,7 +4435,6 @@
    "Kök neden analizi"
   ],
   "gaps": [
-   "CFD",
    "Python"
   ],
   "role_family": "test",
@@ -4790,10 +4620,9 @@
   "last_seen": "2026-12-27T10:40:30+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "5-10 yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Profilinde görünmüyor: CFD"
+   "5-10 yıl - kıdemli / uzun deneyim isteyen pozisyon"
   ],
-  "score": 2,
+  "score": 5,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -4808,16 +4637,9 @@
    "fit": "uzak"
   },
   "work_mode": "belirtilmemis",
-  "requirements": [
-   {
-    "label": "CFD",
-    "have": false
-   }
-  ],
+  "requirements": [],
   "matches": [],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "uretim",
   "role_label": "Üretim / proses",
   "sectors": [
@@ -5151,7 +4973,7 @@
   "category_reasons": [
    "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: MATLAB/Simulink",
-   "Profilinde görünmüyor: CFD, Python"
+   "Profilinde görünmüyor: Python"
   ],
   "score": 0,
   "scored_by": "kural",
@@ -5174,10 +4996,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Python",
     "have": false
    }
@@ -5186,7 +5004,6 @@
    "MATLAB/Simulink"
   ],
   "gaps": [
-   "CFD",
    "Python"
   ],
   "role_family": "genel",
@@ -5385,9 +5202,9 @@
   "category_reasons": [
    "3+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: MATLAB/Simulink",
-   "Profilinde görünmüyor: CFD, Python, C/C++"
+   "Profilinde görünmüyor: Python, C/C++"
   ],
-  "score": 0,
+  "score": 1,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -5408,10 +5225,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Python",
     "have": false
    },
@@ -5424,7 +5237,6 @@
    "MATLAB/Simulink"
   ],
   "gaps": [
-   "CFD",
    "Python",
    "C/C++"
   ],
@@ -5459,10 +5271,9 @@
   "category": "dusuk",
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Talaşlı imalat / CNC",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Talaşlı imalat / CNC"
   ],
-  "score": 11,
+  "score": 14,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -5481,18 +5292,12 @@
    {
     "label": "Talaşlı imalat / CNC",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "Talaşlı imalat / CNC"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "uretim",
   "role_label": "Üretim / proses",
   "sectors": [
@@ -5784,7 +5589,7 @@
   "category": "dusuk",
   "category_reasons": [
    "8+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Profilinde görünmüyor: CFD, PLC / otomasyon, FMEA"
+   "Profilinde görünmüyor: PLC / otomasyon, FMEA"
   ],
   "score": 0,
   "scored_by": "kural",
@@ -5803,10 +5608,6 @@
   "work_mode": "belirtilmemis",
   "requirements": [
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "PLC / otomasyon",
     "have": false
    },
@@ -5817,7 +5618,6 @@
   ],
   "matches": [],
   "gaps": [
-   "CFD",
    "PLC / otomasyon",
    "FMEA"
   ],
@@ -5909,9 +5709,9 @@
    "Dil şartı: Almanca",
    "8+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: FEA/FEM, Statik/yapısal analiz, Modal/titreşim analizi, Topoloji optimizasyonu",
-   "Profilinde görünmüyor: Siemens NX, HyperMesh/HyperWorks, CFD"
+   "Profilinde görünmüyor: Siemens NX, HyperMesh/HyperWorks"
   ],
-  "score": 27,
+  "score": 31,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -5956,10 +5756,6 @@
     "have": false
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Almanca",
     "have": false
    }
@@ -5974,7 +5770,6 @@
   "gaps": [
    "Siemens NX",
    "HyperMesh/HyperWorks",
-   "CFD",
    "Almanca"
   ],
   "role_family": "cae",
@@ -6010,9 +5805,9 @@
    "Dil şartı: Almanca",
    "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: CAD / 3D modelleme, Teknik resim",
-   "Profilinde görünmüyor: CFD, Python, PLM/PDM (Teamcenter, Windchill)"
+   "Profilinde görünmüyor: Python, PLM/PDM (Teamcenter, Windchill)"
   ],
-  "score": 4,
+  "score": 7,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -6037,10 +5832,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Python",
     "have": false
    },
@@ -6058,7 +5849,6 @@
    "Teknik resim"
   ],
   "gaps": [
-   "CFD",
    "Python",
    "PLM/PDM (Teamcenter, Windchill)",
    "Almanca"
@@ -6277,10 +6067,6 @@
     "have": false
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Almanca",
     "have": false
    }
@@ -6297,7 +6083,6 @@
    "Abaqus",
    "Nastran/Patran",
    "HyperMesh/HyperWorks",
-   "CFD",
    "Almanca"
   ],
   "role_family": "cae",
@@ -6331,10 +6116,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Pozisyon alanı profille zayıf örtüşüyor",
-   "Örtüşen: Teknik resim, Eklemeli imalat / 3D baskı, Üretim süreçleri",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Teknik resim, Eklemeli imalat / 3D baskı, Üretim süreçleri"
   ],
-  "score": 52,
+  "score": 55,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -6361,10 +6145,6 @@
    {
     "label": "Üretim süreçleri",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
@@ -6372,9 +6152,7 @@
    "Eklemeli imalat / 3D baskı",
    "Üretim süreçleri"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "uretim",
   "role_label": "Teknisyen / operatör",
   "sectors": [
@@ -6407,9 +6185,9 @@
   "category_reasons": [
    "Dil şartı: Almanca",
    "Örtüşen: FEA/FEM, Statik/yapısal analiz, Modal/titreşim analizi, Topoloji optimizasyonu",
-   "Profilinde görünmüyor: Siemens NX, Nastran/Patran, HyperMesh/HyperWorks, CFD"
+   "Profilinde görünmüyor: Siemens NX, Nastran/Patran, HyperMesh/HyperWorks"
   ],
-  "score": 51,
+  "score": 54,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -6458,10 +6236,6 @@
     "have": false
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Almanca",
     "have": false
    }
@@ -6477,7 +6251,6 @@
    "Siemens NX",
    "Nastran/Patran",
    "HyperMesh/HyperWorks",
-   "CFD",
    "Almanca"
   ],
   "role_family": "cae",
@@ -6637,9 +6410,9 @@
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: MATLAB/Simulink",
-   "Profilinde görünmüyor: CFD, Python"
+   "Profilinde görünmüyor: Python"
   ],
-  "score": 12,
+  "score": 15,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -6660,10 +6433,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Python",
     "have": false
    }
@@ -6672,7 +6441,6 @@
    "MATLAB/Simulink"
   ],
   "gaps": [
-   "CFD",
    "Python"
   ],
   "role_family": "test",
@@ -6834,10 +6602,9 @@
    "Alan: Genel mühendislik",
    "Lisans veya YL kabul ediliyor - YL'n artı",
    "Deneyim: Staj / öğrenci - yeni mezun olarak uygun",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: CFD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 54,
+  "score": 57,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -6852,16 +6619,9 @@
    "fit": "iyi"
   },
   "work_mode": "belirtilmemis",
-  "requirements": [
-   {
-    "label": "CFD",
-    "have": false
-   }
-  ],
+  "requirements": [],
   "matches": [],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Genel mühendislik",
   "sectors": [
@@ -6893,10 +6653,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: Almanca",
-   "Örtüşen: Excel / Office",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Excel / Office"
   ],
-  "score": 34,
+  "score": 37,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -6917,10 +6676,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Almanca",
     "have": false
    }
@@ -6929,7 +6684,6 @@
    "Excel / Office"
   ],
   "gaps": [
-   "CFD",
    "Almanca"
   ],
   "role_family": "genel",
@@ -6962,10 +6716,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Farklı bir bölüm isteniyor",
-   "Örtüşen: Excel / Office",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Excel / Office"
   ],
-  "score": 25,
+  "score": 28,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -6984,18 +6737,12 @@
    {
     "label": "Excel / Office",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "Excel / Office"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Genel mühendislik",
   "sectors": [
@@ -7027,7 +6774,7 @@
   "category_reasons": [
    "Dil şartı: Almanca",
    "Örtüşen: FEA/FEM, Statik/yapısal analiz, Topoloji optimizasyonu, CAD / 3D modelleme",
-   "Profilinde görünmüyor: Siemens NX, Nastran/Patran, HyperMesh/HyperWorks, CFD"
+   "Profilinde görünmüyor: Siemens NX, Nastran/Patran, HyperMesh/HyperWorks, Python"
   ],
   "score": 79,
   "scored_by": "kural",
@@ -7074,10 +6821,6 @@
     "have": false
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Python",
     "have": false
    },
@@ -7096,7 +6839,6 @@
    "Siemens NX",
    "Nastran/Patran",
    "HyperMesh/HyperWorks",
-   "CFD",
    "Python",
    "Almanca"
   ],
@@ -7131,10 +6873,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: Almanca",
-   "Örtüşen: Excel / Office, Kök neden analizi",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Excel / Office, Kök neden analizi"
   ],
-  "score": 39,
+  "score": 42,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -7159,10 +6900,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Almanca",
     "have": false
    }
@@ -7172,7 +6909,6 @@
    "Kök neden analizi"
   ],
   "gaps": [
-   "CFD",
    "Almanca"
   ],
   "role_family": "kalite",
@@ -7206,10 +6942,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: Almanca",
-   "Örtüşen: Excel / Office, Kök neden analizi",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Excel / Office, Kök neden analizi"
   ],
-  "score": 39,
+  "score": 42,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -7234,10 +6969,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Almanca",
     "have": false
    }
@@ -7247,7 +6978,6 @@
    "Kök neden analizi"
   ],
   "gaps": [
-   "CFD",
    "Almanca"
   ],
   "role_family": "kalite",
@@ -8219,10 +7949,9 @@
   "last_seen": "2026-12-27T10:40:30+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Pozisyon alanı profille zayıf örtüşüyor",
-   "Profilinde görünmüyor: CFD"
+   "Pozisyon alanı profille zayıf örtüşüyor"
   ],
-  "score": 32,
+  "score": 35,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -8237,16 +7966,9 @@
    "fit": "belirtilmemis"
   },
   "work_mode": "hibrit",
-  "requirements": [
-   {
-    "label": "CFD",
-    "have": false
-   }
-  ],
+  "requirements": [],
   "matches": [],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "teknisyen",
   "role_label": "Teknisyen / operatör",
   "sectors": [
@@ -8684,10 +8406,9 @@
    "Örtüşen: MATLAB/Simulink",
    "Lisans veya YL kabul ediliyor - YL'n artı",
    "2+ yıl deneyim isteniyor - 1-2 yıl isteyen ilanı uygun sayıyoruz",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: CFD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 62,
+  "score": 65,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -8706,18 +8427,12 @@
    {
     "label": "MATLAB/Simulink",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "MATLAB/Simulink"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "cae",
   "role_label": "CAE / Analiz",
   "sectors": [
@@ -8749,9 +8464,9 @@
   "category_reasons": [
    "3+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: MATLAB/Simulink",
-   "Profilinde görünmüyor: CFD, FMEA"
+   "Profilinde görünmüyor: FMEA"
   ],
-  "score": 13,
+  "score": 16,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -8772,10 +8487,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "FMEA",
     "have": false
    }
@@ -8784,7 +8495,6 @@
    "MATLAB/Simulink"
   ],
   "gaps": [
-   "CFD",
    "FMEA"
   ],
   "role_family": "urun",
@@ -8819,10 +8529,9 @@
    "Alan: Test / doğrulama",
    "Lisans veya YL kabul ediliyor - YL'n artı",
    "Deneyim: 0-2 yıl - yeni mezun olarak uygun",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: CFD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 64,
+  "score": 67,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -8837,16 +8546,9 @@
    "fit": "iyi"
   },
   "work_mode": "belirtilmemis",
-  "requirements": [
-   {
-    "label": "CFD",
-    "have": false
-   }
-  ],
+  "requirements": [],
   "matches": [],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "test",
   "role_label": "Test / doğrulama",
   "sectors": [
@@ -8880,9 +8582,9 @@
    "Lisans mezunu kabul ediliyor",
    "2+ yıl deneyim isteniyor - 1-2 yıl isteyen ilanı uygun sayıyoruz",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: CATIA, CFD"
+   "Profilinde görünmüyor: CATIA"
   ],
-  "score": 80,
+  "score": 83,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -8917,10 +8619,6 @@
    {
     "label": "CATIA",
     "have": false
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
@@ -8930,8 +8628,7 @@
    "DFM"
   ],
   "gaps": [
-   "CATIA",
-   "CFD"
+   "CATIA"
   ],
   "role_family": "tasarim",
   "role_label": "Tasarım",
@@ -8965,9 +8662,9 @@
   "category_reasons": [
    "Doktora derecesi gerektiriyor",
    "Örtüşen: ANSYS, MATLAB/Simulink",
-   "Profilinde görünmüyor: CFD, Python, C/C++, FMEA"
+   "Profilinde görünmüyor: Python, C/C++, FMEA"
   ],
-  "score": 23,
+  "score": 26,
   "scored_by": "kural",
   "education": {
    "level": "doktora_zorunlu",
@@ -8992,10 +8689,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Python",
     "have": false
    },
@@ -9013,7 +8706,6 @@
    "MATLAB/Simulink"
   ],
   "gaps": [
-   "CFD",
    "Python",
    "C/C++",
    "FMEA"
@@ -12983,9 +12675,9 @@
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: SolidWorks, FEA/FEM, CAD / 3D modelleme, Eklemeli imalat / 3D baskı",
-   "Profilinde görünmüyor: CFD, Sac metal"
+   "Profilinde görünmüyor: Sac metal"
   ],
-  "score": 44,
+  "score": 47,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -13038,7 +12730,7 @@
     "have": true
    },
    {
-    "label": "CFD",
+    "label": "Sac metal",
     "have": false
    }
   ],
@@ -13054,7 +12746,6 @@
    "Prototip ve test"
   ],
   "gaps": [
-   "CFD",
    "Sac metal"
   ],
   "role_family": "tasarim",
@@ -14123,10 +13814,9 @@
    "Örtüşen: Excel / Office, Yalın üretim / Kaizen",
    "Lisans veya YL kabul ediliyor - YL'n artı",
    "Deneyim: Staj / öğrenci - yeni mezun olarak uygun",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: CFD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 68,
+  "score": 72,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -14147,10 +13837,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Yalın üretim / Kaizen",
     "have": true
    }
@@ -14159,9 +13845,7 @@
    "Excel / Office",
    "Yalın üretim / Kaizen"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "uretim",
   "role_label": "Üretim / proses",
   "sectors": [
@@ -14326,9 +14010,9 @@
   "category_reasons": [
    "5-10 yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: Yalın üretim / Kaizen",
-   "Profilinde görünmüyor: CFD, Six Sigma"
+   "Profilinde görünmüyor: Six Sigma"
   ],
-  "score": 4,
+  "score": 7,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -14345,10 +14029,6 @@
   "work_mode": "ofiste",
   "requirements": [
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Six Sigma",
     "have": false
    },
@@ -14361,7 +14041,6 @@
    "Yalın üretim / Kaizen"
   ],
   "gaps": [
-   "CFD",
    "Six Sigma"
   ],
   "role_family": "uretim",
@@ -14618,10 +14297,9 @@
    "Örtüşen: Excel / Office",
    "Lisans veya YL kabul ediliyor - YL'n artı",
    "2+ yıl deneyim isteniyor - 1-2 yıl isteyen ilanı uygun sayıyoruz",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: CFD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 43,
+  "score": 46,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -14640,18 +14318,12 @@
    {
     "label": "Excel / Office",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "Excel / Office"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Genel mühendislik",
   "sectors": [
@@ -14840,10 +14512,9 @@
   "last_seen": "2026-12-26T10:11:08+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "6+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Profilinde görünmüyor: CFD"
+   "6+ yıl - kıdemli / uzun deneyim isteyen pozisyon"
   ],
-  "score": 0,
+  "score": 1,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -14858,16 +14529,9 @@
    "fit": "uzak"
   },
   "work_mode": "uzaktan",
-  "requirements": [
-   {
-    "label": "CFD",
-    "have": false
-   }
-  ],
+  "requirements": [],
   "matches": [],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Genel mühendislik",
   "sectors": [
@@ -15687,9 +15351,9 @@
   "category_reasons": [
    "Dil şartı: Danca",
    "Örtüşen: Teknik resim",
-   "Profilinde görünmüyor: CFD, C/C++"
+   "Profilinde görünmüyor: C/C++"
   ],
-  "score": 38,
+  "score": 41,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -15710,10 +15374,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "C/C++",
     "have": false
    },
@@ -15726,7 +15386,6 @@
    "Teknik resim"
   ],
   "gaps": [
-   "CFD",
    "C/C++",
    "Danca"
   ],
@@ -17551,9 +17210,9 @@
   "category_reasons": [
    "Dil şartı: İspanyolca",
    "Örtüşen: CAD / 3D modelleme, Prototip ve test",
-   "Profilinde görünmüyor: Inventor, CFD, FMEA"
+   "Profilinde görünmüyor: Inventor, FMEA"
   ],
-  "score": 29,
+  "score": 33,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -17582,10 +17241,6 @@
     "have": false
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "FMEA",
     "have": false
    },
@@ -17600,7 +17255,6 @@
   ],
   "gaps": [
    "Inventor",
-   "CFD",
    "FMEA",
    "İspanyolca"
   ],
@@ -19726,9 +19380,9 @@
    "Lisans mezunu kabul ediliyor",
    "1-3 yıl deneyim isteniyor - 1-2 yıl isteyen ilanı uygun sayıyoruz",
    "İlgili mühendislik bölümleri kabul ediliyor",
-   "Profilinde görünmüyor: CFD, SAP / ERP"
+   "Profilinde görünmüyor: SAP / ERP"
   ],
-  "score": 43,
+  "score": 46,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -19749,10 +19403,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "SAP / ERP",
     "have": false
    }
@@ -19761,7 +19411,6 @@
    "Excel / Office"
   ],
   "gaps": [
-   "CFD",
    "SAP / ERP"
   ],
   "role_family": "uretim",
@@ -21813,10 +21462,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Farklı bir bölüm isteniyor",
-   "Örtüşen: Üretim süreçleri",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Üretim süreçleri"
   ],
-  "score": 21,
+  "score": 24,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -21835,18 +21483,12 @@
    {
     "label": "Üretim süreçleri",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "Üretim süreçleri"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "uretim",
   "role_label": "Üretim / proses",
   "sectors": [
@@ -24116,10 +23758,9 @@
   "last_seen": "2026-12-24T10:31:27+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "15+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Profilinde görünmüyor: CFD"
+   "15+ yıl - kıdemli / uzun deneyim isteyen pozisyon"
   ],
-  "score": 7,
+  "score": 11,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -24134,16 +23775,9 @@
    "fit": "uzak"
   },
   "work_mode": "ofiste",
-  "requirements": [
-   {
-    "label": "CFD",
-    "have": false
-   }
-  ],
+  "requirements": [],
   "matches": [],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -28246,9 +27880,9 @@
   "category_reasons": [
    "Dil şartı: Fransızca",
    "Örtüşen: FEA/FEM",
-   "Profilinde görünmüyor: Siemens NX, Abaqus, CFD"
+   "Profilinde görünmüyor: Siemens NX, Abaqus"
   ],
-  "score": 48,
+  "score": 52,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -28277,10 +27911,6 @@
     "have": false
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Fransızca",
     "have": false
    }
@@ -28291,7 +27921,6 @@
   "gaps": [
    "Siemens NX",
    "Abaqus",
-   "CFD",
    "Fransızca"
   ],
   "role_family": "makine",
@@ -30220,10 +29849,9 @@
    "Başlangıç-orta (LinkedIn: Associate) deneyim isteniyor - staj ve projelerinle stretch",
    "Lisans veya YL kabul ediliyor - YL'n artı",
    "Örtüşen: Kök neden analizi",
-   "İlgili mühendislik bölümleri kabul ediliyor",
-   "Profilinde görünmüyor: CFD"
+   "İlgili mühendislik bölümleri kabul ediliyor"
   ],
-  "score": 55,
+  "score": 58,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -30242,18 +29870,12 @@
    {
     "label": "Kök neden analizi",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "Kök neden analizi"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "urun",
   "role_label": "Ürün geliştirme",
   "sectors": [
@@ -30293,9 +29915,9 @@
   "category": "dusuk",
   "category_reasons": [
    "5-7 yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Profilinde görünmüyor: CFD, Python, SAP / ERP"
+   "Profilinde görünmüyor: Python, SAP / ERP"
   ],
-  "score": 4,
+  "score": 7,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -30312,10 +29934,6 @@
   "work_mode": "ofiste",
   "requirements": [
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Python",
     "have": false
    },
@@ -30326,7 +29944,6 @@
   ],
   "matches": [],
   "gaps": [
-   "CFD",
    "Python",
    "SAP / ERP"
   ],
@@ -30711,9 +30328,9 @@
   "last_seen": "2026-12-23T10:08:55+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Profilinde görünmüyor: CFD, Python"
+   "Profilinde görünmüyor: Python"
   ],
-  "score": 19,
+  "score": 22,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -30730,17 +30347,12 @@
   "work_mode": "belirtilmemis",
   "requirements": [
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Python",
     "have": false
    }
   ],
   "matches": [],
   "gaps": [
-   "CFD",
    "Python"
   ],
   "role_family": "genel",
@@ -31728,10 +31340,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: İsveççe",
-   "Örtüşen: CAD / 3D modelleme, Prototip ve test",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: CAD / 3D modelleme, Prototip ve test"
   ],
-  "score": 54,
+  "score": 57,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -31756,10 +31367,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "İsveççe",
     "have": false
    }
@@ -31769,7 +31376,6 @@
    "Prototip ve test"
   ],
   "gaps": [
-   "CFD",
    "İsveççe"
   ],
   "role_family": "tasarim",
@@ -35448,9 +35054,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon",
-   "Profilinde görünmüyor: CFD, C/C++, Sac metal"
+   "Profilinde görünmüyor: C/C++, Sac metal"
   ],
-  "score": 12,
+  "score": 15,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -35467,10 +35073,6 @@
   "work_mode": "uzaktan",
   "requirements": [
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "C/C++",
     "have": false
    },
@@ -35481,7 +35083,6 @@
   ],
   "matches": [],
   "gaps": [
-   "CFD",
    "C/C++",
    "Sac metal"
   ],
@@ -36833,9 +36434,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Farklı bir bölüm isteniyor",
-   "Profilinde görünmüyor: CFD, C/C++"
+   "Profilinde görünmüyor: C/C++"
   ],
-  "score": 8,
+  "score": 12,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -36852,17 +36453,12 @@
   "work_mode": "ofiste",
   "requirements": [
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "C/C++",
     "have": false
    }
   ],
   "matches": [],
   "gaps": [
-   "CFD",
    "C/C++"
   ],
   "role_family": "proje",
@@ -37025,9 +36621,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Örtüşen: Talaşlı imalat / CNC",
-   "Profilinde görünmüyor: CFD, Python, C/C++"
+   "Profilinde görünmüyor: Python, C/C++"
   ],
-  "score": 29,
+  "score": 33,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -37048,10 +36644,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Python",
     "have": false
    },
@@ -37064,7 +36656,6 @@
    "Talaşlı imalat / CNC"
   ],
   "gaps": [
-   "CFD",
    "Python",
    "C/C++"
   ],
@@ -37177,9 +36768,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Örtüşen: Talaşlı imalat / CNC, Prototip ve test",
-   "Profilinde görünmüyor: CFD, Python"
+   "Profilinde görünmüyor: Python"
   ],
-  "score": 36,
+  "score": 39,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -37204,10 +36795,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Python",
     "have": false
    }
@@ -37217,7 +36804,6 @@
    "Prototip ve test"
   ],
   "gaps": [
-   "CFD",
    "Python"
   ],
   "role_family": "genel",
@@ -38316,9 +37902,9 @@
   "last_seen": "2026-12-22T10:41:33+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Profilinde görünmüyor: CFD, Python"
+   "Profilinde görünmüyor: Python"
   ],
-  "score": 41,
+  "score": 44,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -38335,17 +37921,12 @@
   "work_mode": "hibrit",
   "requirements": [
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Python",
     "have": false
    }
   ],
   "matches": [],
   "gaps": [
-   "CFD",
    "Python"
   ],
   "role_family": "cae",
@@ -41478,10 +41059,9 @@
   "last_seen": "2026-12-21T10:53:41+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Farklı bir bölüm isteniyor",
-   "Profilinde görünmüyor: CFD"
+   "Farklı bir bölüm isteniyor"
   ],
-  "score": 6,
+  "score": 9,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -41496,16 +41076,9 @@
    "fit": "yakin"
   },
   "work_mode": "belirtilmemis",
-  "requirements": [
-   {
-    "label": "CFD",
-    "have": false
-   }
-  ],
+  "requirements": [],
   "matches": [],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Teknik satış",
   "sectors": [
@@ -41546,9 +41119,9 @@
   "category_reasons": [
    "8+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: SolidWorks, FEA/FEM, AutoCAD, Excel / Office",
-   "Profilinde görünmüyor: CFD, FMEA, Six Sigma"
+   "Profilinde görünmüyor: FMEA, Six Sigma"
   ],
-  "score": 23,
+  "score": 26,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -41581,10 +41154,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "FMEA",
     "have": false
    },
@@ -41600,7 +41169,6 @@
    "Excel / Office"
   ],
   "gaps": [
-   "CFD",
    "FMEA",
    "Six Sigma"
   ],
@@ -41898,10 +41466,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: Danca",
-   "Pozisyon alanı profille zayıf örtüşüyor",
-   "Profilinde görünmüyor: CFD"
+   "Pozisyon alanı profille zayıf örtüşüyor"
   ],
-  "score": 12,
+  "score": 15,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -41918,17 +41485,12 @@
   "work_mode": "hibrit",
   "requirements": [
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Danca",
     "have": false
    }
   ],
   "matches": [],
   "gaps": [
-   "CFD",
    "Danca"
   ],
   "role_family": "satis",
@@ -45097,10 +44659,9 @@
    "Örtüşen: SolidWorks, DFM, Prototip ve test",
    "Lisans mezunu kabul ediliyor",
    "2+ yıl deneyim isteniyor - 1-2 yıl isteyen ilanı uygun sayıyoruz",
-   "İlgili mühendislik bölümleri kabul ediliyor",
-   "Profilinde görünmüyor: CFD"
+   "İlgili mühendislik bölümleri kabul ediliyor"
   ],
-  "score": 72,
+  "score": 75,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -45127,10 +44688,6 @@
    {
     "label": "Prototip ve test",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
@@ -45138,9 +44695,7 @@
    "DFM",
    "Prototip ve test"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "tasarim",
   "role_label": "Tasarım",
   "sectors": [
@@ -45259,9 +44814,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Örtüşen: AutoCAD, Üretim süreçleri",
-   "Profilinde görünmüyor: CFD, PLM/PDM (Teamcenter, Windchill), SAP / ERP, Six Sigma"
+   "Profilinde görünmüyor: PLM/PDM (Teamcenter, Windchill), SAP / ERP, Six Sigma"
   ],
-  "score": 24,
+  "score": 27,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -45286,10 +44841,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "PLM/PDM (Teamcenter, Windchill)",
     "have": false
    },
@@ -45307,7 +44858,6 @@
    "Üretim süreçleri"
   ],
   "gaps": [
-   "CFD",
    "PLM/PDM (Teamcenter, Windchill)",
    "SAP / ERP",
    "Six Sigma"
@@ -48961,8 +48511,7 @@
   "last_seen": "2026-12-19T09:31:48+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Farklı bir bölüm isteniyor",
-   "Profilinde görünmüyor: CFD"
+   "Farklı bir bölüm isteniyor"
   ],
   "score": 0,
   "scored_by": "kural",
@@ -48979,16 +48528,9 @@
    "fit": "zor"
   },
   "work_mode": "ofiste",
-  "requirements": [
-   {
-    "label": "CFD",
-    "have": false
-   }
-  ],
+  "requirements": [],
   "matches": [],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Genel mühendislik",
   "sectors": [
@@ -49028,10 +48570,9 @@
   "last_seen": "2026-12-27T10:40:30+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Örtüşen: MATLAB/Simulink",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: MATLAB/Simulink"
   ],
-  "score": 39,
+  "score": 42,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -49050,18 +48591,12 @@
    {
     "label": "MATLAB/Simulink",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "MATLAB/Simulink"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "otomotiv",
   "role_label": "Otomotiv / araç",
   "sectors": [
@@ -49101,9 +48636,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Örtüşen: Excel / Office, Yalın üretim / Kaizen",
-   "Profilinde görünmüyor: CFD, Six Sigma"
+   "Profilinde görünmüyor: Six Sigma"
   ],
-  "score": 37,
+  "score": 40,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -49124,10 +48659,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Six Sigma",
     "have": false
    },
@@ -49141,7 +48672,6 @@
    "Yalın üretim / Kaizen"
   ],
   "gaps": [
-   "CFD",
    "Six Sigma"
   ],
   "role_family": "uretim",
@@ -49387,10 +48917,9 @@
   "category": "dusuk",
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Excel / Office",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Excel / Office"
   ],
-  "score": 0,
+  "score": 3,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -49409,18 +48938,12 @@
    {
     "label": "Excel / Office",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "Excel / Office"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "bakim",
   "role_label": "Bakım / tesis",
   "sectors": [
@@ -49833,9 +49356,9 @@
    "Lisans mezunu kabul ediliyor",
    "Örtüşen: MATLAB/Simulink",
    "İlgili mühendislik bölümleri kabul ediliyor",
-   "Profilinde görünmüyor: CFD, C/C++"
+   "Profilinde görünmüyor: C/C++"
   ],
-  "score": 45,
+  "score": 48,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -49856,10 +49379,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "C/C++",
     "have": false
    }
@@ -49868,7 +49387,6 @@
    "MATLAB/Simulink"
   ],
   "gaps": [
-   "CFD",
    "C/C++"
   ],
   "role_family": "otomotiv",
@@ -49984,9 +49502,9 @@
   "last_seen": "2026-12-19T09:31:48+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Profilinde görünmüyor: CFD, Python"
+   "Profilinde görünmüyor: Python"
   ],
-  "score": 17,
+  "score": 20,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -50003,17 +49521,12 @@
   "work_mode": "belirtilmemis",
   "requirements": [
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Python",
     "have": false
    }
   ],
   "matches": [],
   "gaps": [
-   "CFD",
    "Python"
   ],
   "role_family": "genel",
@@ -51024,9 +50537,9 @@
    "Lisans mezunu kabul ediliyor",
    "Örtüşen: CAD / 3D modelleme, Teknik resim, DFM",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: CFD, PLM/PDM (Teamcenter, Windchill)"
+   "Profilinde görünmüyor: PLM/PDM (Teamcenter, Windchill)"
   ],
-  "score": 68,
+  "score": 72,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -51055,10 +50568,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "PLM/PDM (Teamcenter, Windchill)",
     "have": false
    }
@@ -51069,7 +50578,6 @@
    "DFM"
   ],
   "gaps": [
-   "CFD",
    "PLM/PDM (Teamcenter, Windchill)"
   ],
   "role_family": "makine",
@@ -54707,10 +54215,9 @@
   "category": "dusuk",
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Kök neden analizi, Üretim süreçleri",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Kök neden analizi, Üretim süreçleri"
   ],
-  "score": 14,
+  "score": 17,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -54733,19 +54240,13 @@
    {
     "label": "Üretim süreçleri",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "Kök neden analizi",
    "Üretim süreçleri"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "uretim",
   "role_label": "Üretim / proses",
   "sectors": [
@@ -57868,10 +57369,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Çalışma izni / vatandaşlık şartı (vize sponsorluğu yok)",
-   "Örtüşen: CAD / 3D modelleme, AutoCAD, Excel / Office",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: CAD / 3D modelleme, AutoCAD, Excel / Office"
   ],
-  "score": 68,
+  "score": 72,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -57898,10 +57398,6 @@
    {
     "label": "Excel / Office",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
@@ -57909,9 +57405,7 @@
    "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Genel mühendislik",
   "sectors": [],
@@ -58132,9 +57626,9 @@
    "Lisans veya YL kabul ediliyor - YL'n artı",
    "Örtüşen: SolidWorks, CAD / 3D modelleme, Tolerans / GD&T, Talaşlı imalat / CNC",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: CFD, PLM/PDM (Teamcenter, Windchill), Sac metal"
+   "Profilinde görünmüyor: PLM/PDM (Teamcenter, Windchill), Sac metal"
   ],
-  "score": 78,
+  "score": 81,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -58175,10 +57669,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "PLM/PDM (Teamcenter, Windchill)",
     "have": false
    },
@@ -58196,7 +57686,6 @@
    "Prototip ve test"
   ],
   "gaps": [
-   "CFD",
    "PLM/PDM (Teamcenter, Windchill)",
    "Sac metal"
   ],
@@ -59065,10 +58554,9 @@
    "Örtüşen: Teknik resim, Excel / Office",
    "Lisans mezunu kabul ediliyor",
    "2+ yıl deneyim isteniyor - 1-2 yıl isteyen ilanı uygun sayıyoruz",
-   "İlgili mühendislik bölümleri kabul ediliyor",
-   "Profilinde görünmüyor: CFD"
+   "İlgili mühendislik bölümleri kabul ediliyor"
   ],
-  "score": 46,
+  "score": 49,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -59091,19 +58579,13 @@
    {
     "label": "Excel / Office",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "Teknik resim",
    "Excel / Office"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Teknik satış",
   "sectors": [
@@ -59141,10 +58623,9 @@
   "category": "dusuk",
   "category_reasons": [
    "3+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Üretim süreçleri",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Üretim süreçleri"
   ],
-  "score": 2,
+  "score": 5,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -59163,18 +58644,12 @@
    {
     "label": "Üretim süreçleri",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "Üretim süreçleri"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Teknik satış",
   "sectors": [
@@ -59448,9 +58923,9 @@
   "category_reasons": [
    "Dil şartı: Danca",
    "Örtüşen: CAD / 3D modelleme, Teknik resim",
-   "Profilinde görünmüyor: Creo / Pro-E, CFD, Kaynak teknolojisi, Sac metal"
+   "Profilinde görünmüyor: Creo / Pro-E, Kaynak teknolojisi, Sac metal"
   ],
-  "score": 41,
+  "score": 44,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -59479,10 +58954,6 @@
     "have": false
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Kaynak teknolojisi",
     "have": false
    },
@@ -59501,7 +58972,6 @@
   ],
   "gaps": [
    "Creo / Pro-E",
-   "CFD",
    "Kaynak teknolojisi",
    "Sac metal",
    "Danca"
@@ -62588,9 +62058,9 @@
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: Eklemeli imalat / 3D baskı, Kök neden analizi, Prototip ve test",
-   "Profilinde görünmüyor: CFD, Python"
+   "Profilinde görünmüyor: Python"
   ],
-  "score": 5,
+  "score": 8,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -62619,10 +62089,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Python",
     "have": false
    }
@@ -62633,7 +62099,6 @@
    "Prototip ve test"
   ],
   "gaps": [
-   "CFD",
    "Python"
   ],
   "role_family": "genel",
@@ -64258,14 +63723,14 @@
   },
   "first_seen": "2026-12-16T14:53:07+00:00",
   "last_seen": "2026-12-16T14:53:07+00:00",
-  "category": "uygun",
+  "category": "dogrudan",
   "category_reasons": [
    "Örtüşen: Hidrolik / Pnömatik",
    "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
    "İlgili mühendislik bölümleri kabul ediliyor",
-   "Profilinde görünmüyor: CATIA, CFD"
+   "Profilinde görünmüyor: CATIA"
   ],
-  "score": 65,
+  "score": 68,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -64286,10 +63751,6 @@
     "have": false
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Hidrolik / Pnömatik",
     "have": true
    }
@@ -64298,8 +63759,7 @@
    "Hidrolik / Pnömatik"
   ],
   "gaps": [
-   "CATIA",
-   "CFD"
+   "CATIA"
   ],
   "role_family": "tasarim",
   "role_label": "Tasarım",
@@ -64783,10 +64243,9 @@
   "category": "dusuk",
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Modal/titreşim analizi",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Modal/titreşim analizi"
   ],
-  "score": 28,
+  "score": 32,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -64805,18 +64264,12 @@
    {
     "label": "Modal/titreşim analizi",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "Modal/titreşim analizi"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "cae",
   "role_label": "CAE / Analiz",
   "sectors": [
@@ -65137,7 +64590,7 @@
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Farklı bir bölüm isteniyor",
    "Örtüşen: Hidrolik / Pnömatik",
-   "Profilinde görünmüyor: CFD, PLC / otomasyon"
+   "Profilinde görünmüyor: PLC / otomasyon"
   ],
   "score": 0,
   "scored_by": "kural",
@@ -65156,10 +64609,6 @@
   "work_mode": "uzaktan",
   "requirements": [
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "PLC / otomasyon",
     "have": false
    },
@@ -65172,7 +64621,6 @@
    "Hidrolik / Pnömatik"
   ],
   "gaps": [
-   "CFD",
    "PLC / otomasyon"
   ],
   "role_family": "genel",
@@ -65303,7 +64751,7 @@
   "category_reasons": [
    "3+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: Excel / Office, Kök neden analizi",
-   "Profilinde görünmüyor: CFD, PLC / otomasyon, SAP / ERP, Six Sigma"
+   "Profilinde görünmüyor: PLC / otomasyon, SAP / ERP, Six Sigma"
   ],
   "score": 0,
   "scored_by": "kural",
@@ -65330,10 +64778,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "PLC / otomasyon",
     "have": false
    },
@@ -65351,7 +64795,6 @@
    "Kök neden analizi"
   ],
   "gaps": [
-   "CFD",
    "PLC / otomasyon",
    "SAP / ERP",
    "Six Sigma"
@@ -65482,10 +64925,8 @@
   "first_seen": "2026-12-15T23:18:37+00:00",
   "last_seen": "2026-12-15T23:18:37+00:00",
   "category": "dusuk",
-  "category_reasons": [
-   "Profilinde görünmüyor: CFD"
-  ],
-  "score": 20,
+  "category_reasons": [],
+  "score": 23,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -65500,16 +64941,9 @@
    "fit": "zor"
   },
   "work_mode": "hibrit",
-  "requirements": [
-   {
-    "label": "CFD",
-    "have": false
-   }
-  ],
+  "requirements": [],
   "matches": [],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Teknik satış",
   "sectors": [
@@ -65747,9 +65181,9 @@
   "category_reasons": [
    "Alan: Genel mühendislik",
    "2+ yıl deneyim isteniyor - 1-2 yıl isteyen ilanı uygun sayıyoruz",
-   "Profilinde görünmüyor: CFD, Python"
+   "Profilinde görünmüyor: Python"
   ],
-  "score": 29,
+  "score": 33,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -65766,17 +65200,12 @@
   "work_mode": "ofiste",
   "requirements": [
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Python",
     "have": false
    }
   ],
   "matches": [],
   "gaps": [
-   "CFD",
    "Python"
   ],
   "role_family": "genel",
@@ -67055,10 +66484,9 @@
    "Örtüşen: Statik/yapısal analiz, AutoCAD, Excel / Office",
    "Lisans mezunu kabul ediliyor",
    "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: CFD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 85,
+  "score": 88,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -67085,10 +66513,6 @@
    {
     "label": "Excel / Office",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
@@ -67096,9 +66520,7 @@
    "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "cae",
   "role_label": "CAE / Analiz",
   "sectors": [
@@ -67709,9 +67131,9 @@
    "Lisans mezunu kabul ediliyor",
    "Deneyim: 0-3 yıl - yeni mezun olarak uygun",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: Creo / Pro-E, CFD, PLM/PDM (Teamcenter, Windchill), Sac metal"
+   "Profilinde görünmüyor: Creo / Pro-E, PLM/PDM (Teamcenter, Windchill), Sac metal"
   ],
-  "score": 91,
+  "score": 94,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -67756,10 +67178,6 @@
     "have": false
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "PLM/PDM (Teamcenter, Windchill)",
     "have": false
    },
@@ -67778,7 +67196,6 @@
   ],
   "gaps": [
    "Creo / Pro-E",
-   "CFD",
    "PLM/PDM (Teamcenter, Windchill)",
    "Sac metal"
   ],
@@ -67979,10 +67396,9 @@
   "category": "dusuk",
   "category_reasons": [
    "8+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: SolidWorks, CAD / 3D modelleme, Prototip ve test, Hidrolik / Pnömatik",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: SolidWorks, CAD / 3D modelleme, Prototip ve test, Hidrolik / Pnömatik"
   ],
-  "score": 26,
+  "score": 29,
   "scored_by": "kural",
   "education": {
    "level": "yl_zorunlu",
@@ -68011,10 +67427,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Hidrolik / Pnömatik",
     "have": true
    }
@@ -68025,9 +67437,7 @@
    "Prototip ve test",
    "Hidrolik / Pnömatik"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "arge",
   "role_label": "Ar-Ge",
   "sectors": [
@@ -68069,9 +67479,9 @@
   "category_reasons": [
    "Örtüşen: SolidWorks, CAD / 3D modelleme, Teknik resim, Tolerans / GD&T",
    "Deneyim: Deneyimsiz olabilir - yeni mezun olarak uygun",
-   "Profilinde görünmüyor: CFD, FMEA"
+   "Profilinde görünmüyor: FMEA"
   ],
-  "score": 89,
+  "score": 93,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -68112,10 +67522,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "FMEA",
     "have": false
    },
@@ -68134,7 +67540,6 @@
    "Plastik enjeksiyon / kalıp"
   ],
   "gaps": [
-   "CFD",
    "FMEA"
   ],
   "role_family": "urun",
@@ -68590,7 +67995,7 @@
   "category_reasons": [
    "Pozisyon alanı profille zayıf örtüşüyor",
    "Örtüşen: SolidWorks, CAD / 3D modelleme, Teknik resim, AutoCAD",
-   "Profilinde görünmüyor: CFD, PLM/PDM (Teamcenter, Windchill), SAP / ERP, Kaynak teknolojisi"
+   "Profilinde görünmüyor: PLM/PDM (Teamcenter, Windchill), SAP / ERP, Kaynak teknolojisi, Sac metal"
   ],
   "score": 56,
   "scored_by": "kural",
@@ -68633,10 +68038,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "PLM/PDM (Teamcenter, Windchill)",
     "have": false
    },
@@ -68646,6 +68047,10 @@
    },
    {
     "label": "Kaynak teknolojisi",
+    "have": false
+   },
+   {
+    "label": "Sac metal",
     "have": false
    }
   ],
@@ -68658,7 +68063,6 @@
    "Üretim süreçleri"
   ],
   "gaps": [
-   "CFD",
    "PLM/PDM (Teamcenter, Windchill)",
    "SAP / ERP",
    "Kaynak teknolojisi",
@@ -70305,7 +69709,7 @@
   "category": "dusuk",
   "category_reasons": [
    "Örtüşen: Üretim süreçleri",
-   "Profilinde görünmüyor: Creo / Pro-E, CFD, PLM/PDM (Teamcenter, Windchill), FMEA"
+   "Profilinde görünmüyor: Creo / Pro-E, PLM/PDM (Teamcenter, Windchill), FMEA, APQP/PPAP"
   ],
   "score": 22,
   "scored_by": "kural",
@@ -70332,10 +69736,6 @@
     "have": false
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "PLM/PDM (Teamcenter, Windchill)",
     "have": false
    },
@@ -70353,7 +69753,6 @@
   ],
   "gaps": [
    "Creo / Pro-E",
-   "CFD",
    "PLM/PDM (Teamcenter, Windchill)",
    "FMEA",
    "APQP/PPAP"
@@ -72671,9 +72070,9 @@
   "category_reasons": [
    "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: ANSYS, FEA/FEM, CAD / 3D modelleme",
-   "Profilinde görünmüyor: Inventor, LS-DYNA / crash, CFD"
+   "Profilinde görünmüyor: Inventor, LS-DYNA / crash"
   ],
-  "score": 37,
+  "score": 40,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -72708,10 +72107,6 @@
    {
     "label": "LS-DYNA / crash",
     "have": false
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
@@ -72721,8 +72116,7 @@
   ],
   "gaps": [
    "Inventor",
-   "LS-DYNA / crash",
-   "CFD"
+   "LS-DYNA / crash"
   ],
   "role_family": "cae",
   "role_label": "CAE / Analiz",
@@ -75639,7 +75033,7 @@
   "category_reasons": [
    "7+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: Kök neden analizi",
-   "Profilinde görünmüyor: CFD, SAP / ERP, FMEA"
+   "Profilinde görünmüyor: SAP / ERP, FMEA"
   ],
   "score": 0,
   "scored_by": "kural",
@@ -75662,10 +75056,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "SAP / ERP",
     "have": false
    },
@@ -75678,7 +75068,6 @@
    "Kök neden analizi"
   ],
   "gaps": [
-   "CFD",
    "SAP / ERP",
    "FMEA"
   ],
@@ -75782,10 +75171,9 @@
   "last_seen": "2026-12-12T18:27:14+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Örtüşen: Kök neden analizi",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Kök neden analizi"
   ],
-  "score": 28,
+  "score": 32,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -75804,18 +75192,12 @@
    {
     "label": "Kök neden analizi",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "Kök neden analizi"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Genel mühendislik",
   "sectors": [
@@ -77810,10 +77192,9 @@
   "last_seen": "2026-12-12T18:27:14+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Doktora derecesi gerektiriyor",
-   "Profilinde görünmüyor: CFD"
+   "Doktora derecesi gerektiriyor"
   ],
-  "score": 18,
+  "score": 21,
   "scored_by": "kural",
   "education": {
    "level": "doktora_zorunlu",
@@ -77828,16 +77209,9 @@
    "fit": "belirtilmemis"
   },
   "work_mode": "ofiste",
-  "requirements": [
-   {
-    "label": "CFD",
-    "have": false
-   }
-  ],
+  "requirements": [],
   "matches": [],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "uretim",
   "role_label": "Üretim / proses",
   "sectors": [
@@ -78526,9 +77900,9 @@
   "category_reasons": [
    "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: Üretim süreçleri, Yalın üretim / Kaizen",
-   "Profilinde görünmüyor: CFD, SAP / ERP, FMEA, Six Sigma"
+   "Profilinde görünmüyor: SAP / ERP, FMEA, Six Sigma"
   ],
-  "score": 4,
+  "score": 7,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -78547,10 +77921,6 @@
    {
     "label": "Üretim süreçleri",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    },
    {
     "label": "SAP / ERP",
@@ -78574,7 +77944,6 @@
    "Yalın üretim / Kaizen"
   ],
   "gaps": [
-   "CFD",
    "SAP / ERP",
    "FMEA",
    "Six Sigma"
@@ -79419,10 +78788,9 @@
   "category": "dusuk",
   "category_reasons": [
    "10+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Yalın üretim / Kaizen",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Yalın üretim / Kaizen"
   ],
-  "score": 7,
+  "score": 11,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -79439,10 +78807,6 @@
   "work_mode": "ofiste",
   "requirements": [
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Yalın üretim / Kaizen",
     "have": true
    }
@@ -79450,9 +78814,7 @@
   "matches": [
    "Yalın üretim / Kaizen"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "uretim",
   "role_label": "Üretim / proses",
   "sectors": [
@@ -79951,9 +79313,9 @@
   "category_reasons": [
    "Dil şartı: Danca",
    "Örtüşen: Üretim süreçleri",
-   "Profilinde görünmüyor: CFD, SAP / ERP"
+   "Profilinde görünmüyor: SAP / ERP"
   ],
-  "score": 29,
+  "score": 33,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -79974,10 +79336,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "SAP / ERP",
     "have": false
    },
@@ -79990,7 +79348,6 @@
    "Üretim süreçleri"
   ],
   "gaps": [
-   "CFD",
    "SAP / ERP",
    "Danca"
   ],
@@ -80418,9 +79775,9 @@
   "category_reasons": [
    "Dil şartı: İsveççe",
    "Örtüşen: Teknik resim, Talaşlı imalat / CNC",
-   "Profilinde görünmüyor: Creo / Pro-E, CFD"
+   "Profilinde görünmüyor: Creo / Pro-E"
   ],
-  "score": 29,
+  "score": 33,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -80449,10 +79806,6 @@
     "have": false
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "İsveççe",
     "have": false
    }
@@ -80463,7 +79816,6 @@
   ],
   "gaps": [
    "Creo / Pro-E",
-   "CFD",
    "İsveççe"
   ],
   "role_family": "tasarim",
@@ -81768,9 +81120,9 @@
    "Lisans veya YL kabul ediliyor - YL'n artı",
    "Deneyim: 0-3 yıl - yeni mezun olarak uygun",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: Creo / Pro-E, CFD"
+   "Profilinde görünmüyor: Creo / Pro-E"
   ],
-  "score": 85,
+  "score": 88,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -81801,10 +81153,6 @@
    {
     "label": "Creo / Pro-E",
     "have": false
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
@@ -81813,8 +81161,7 @@
    "Prototip ve test"
   ],
   "gaps": [
-   "Creo / Pro-E",
-   "CFD"
+   "Creo / Pro-E"
   ],
   "role_family": "arge",
   "role_label": "Ar-Ge",
@@ -81858,9 +81205,9 @@
    "Lisans veya YL kabul ediliyor - YL'n artı",
    "Deneyim: 0-3 yıl - yeni mezun olarak uygun",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: CFD, Python"
+   "Profilinde görünmüyor: Python"
   ],
-  "score": 88,
+  "score": 92,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -81893,10 +81240,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Python",
     "have": false
    }
@@ -81908,7 +81251,6 @@
    "Prototip ve test"
   ],
   "gaps": [
-   "CFD",
    "Python"
   ],
   "role_family": "arge",
@@ -81950,10 +81292,9 @@
   "category": "dusuk",
   "category_reasons": [
    "8+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: SolidWorks, CAD / 3D modelleme, Teknik resim, Prototip ve test",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: SolidWorks, CAD / 3D modelleme, Teknik resim, Prototip ve test"
   ],
-  "score": 35,
+  "score": 38,
   "scored_by": "kural",
   "education": {
    "level": "yl_zorunlu",
@@ -81986,10 +81327,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Hidrolik / Pnömatik",
     "have": true
    }
@@ -82001,9 +81338,7 @@
    "Prototip ve test",
    "Hidrolik / Pnömatik"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "arge",
   "role_label": "Ar-Ge",
   "sectors": [
@@ -83596,10 +82931,8 @@
   "first_seen": "2026-12-10T18:27:25+00:00",
   "last_seen": "2026-12-10T18:27:25+00:00",
   "category": "dusuk",
-  "category_reasons": [
-   "Profilinde görünmüyor: CFD"
-  ],
-  "score": 33,
+  "category_reasons": [],
+  "score": 36,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -83614,16 +82947,9 @@
    "fit": "yakin"
   },
   "work_mode": "belirtilmemis",
-  "requirements": [
-   {
-    "label": "CFD",
-    "have": false
-   }
-  ],
+  "requirements": [],
   "matches": [],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Genel mühendislik",
   "sectors": [
@@ -84088,9 +83414,9 @@
    "Lisans mezunu kabul ediliyor",
    "Örtüşen: Teknik resim, Kök neden analizi, Prototip ve test",
    "İlgili mühendislik bölümleri kabul ediliyor",
-   "Profilinde görünmüyor: CFD, SAP / ERP"
+   "Profilinde görünmüyor: SAP / ERP"
   ],
-  "score": 57,
+  "score": 60,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -84119,10 +83445,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "SAP / ERP",
     "have": false
    }
@@ -84133,7 +83455,6 @@
    "Prototip ve test"
   ],
   "gaps": [
-   "CFD",
    "SAP / ERP"
   ],
   "role_family": "otomotiv",
@@ -84544,10 +83865,9 @@
   "last_seen": "2026-12-10T18:27:25+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Pozisyon alanı profille zayıf örtüşüyor",
-   "Profilinde görünmüyor: CFD"
+   "Pozisyon alanı profille zayıf örtüşüyor"
   ],
-  "score": 19,
+  "score": 22,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -84562,16 +83882,9 @@
    "fit": "zor"
   },
   "work_mode": "ofiste",
-  "requirements": [
-   {
-    "label": "CFD",
-    "have": false
-   }
-  ],
+  "requirements": [],
   "matches": [],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "teknisyen",
   "role_label": "Teknisyen / operatör",
   "sectors": [
@@ -84752,7 +84065,7 @@
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Farklı bir bölüm isteniyor",
    "Örtüşen: MATLAB/Simulink",
-   "Profilinde görünmüyor: CFD, C/C++"
+   "Profilinde görünmüyor: C/C++"
   ],
   "score": 0,
   "scored_by": "kural",
@@ -84775,10 +84088,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "C/C++",
     "have": false
    }
@@ -84787,7 +84096,6 @@
    "MATLAB/Simulink"
   ],
   "gaps": [
-   "CFD",
    "C/C++"
   ],
   "role_family": "tasarim",
@@ -85103,8 +84411,7 @@
   "category": "dusuk",
   "category_reasons": [
    "YL derecesi ve Deneyimli deneyim birlikte isteniyor",
-   "Farklı bir bölüm isteniyor",
-   "Profilinde görünmüyor: CFD"
+   "Farklı bir bölüm isteniyor"
   ],
   "score": 0,
   "scored_by": "kural",
@@ -85121,16 +84428,9 @@
    "fit": "zor"
   },
   "work_mode": "belirtilmemis",
-  "requirements": [
-   {
-    "label": "CFD",
-    "have": false
-   }
-  ],
+  "requirements": [],
   "matches": [],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "sistem",
   "role_label": "Mekanik sistem / bileşen",
   "sectors": [
@@ -88555,10 +87855,9 @@
   "last_seen": "2026-12-10T18:27:25+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Dil şartı: İspanyolca",
-   "Profilinde görünmüyor: CFD"
+   "Dil şartı: İspanyolca"
   ],
-  "score": 38,
+  "score": 41,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -88575,17 +87874,12 @@
   "work_mode": "hibrit",
   "requirements": [
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "İspanyolca",
     "have": false
    }
   ],
   "matches": [],
   "gaps": [
-   "CFD",
    "İspanyolca"
   ],
   "role_family": "genel",
@@ -90726,10 +90020,9 @@
   "last_seen": "2026-12-09T17:02:12+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Dil şartı: Almanca",
-   "Profilinde görünmüyor: CFD"
+   "Dil şartı: Almanca"
   ],
-  "score": 6,
+  "score": 9,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -90746,17 +90039,12 @@
   "work_mode": "belirtilmemis",
   "requirements": [
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Almanca",
     "have": false
    }
   ],
   "matches": [],
   "gaps": [
-   "CFD",
    "Almanca"
   ],
   "role_family": "genel",
@@ -93852,9 +93140,9 @@
   "category_reasons": [
    "5-10 yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: DFM, Tolerans / GD&T, Kök neden analizi, Talaşlı imalat / CNC",
-   "Profilinde görünmüyor: CFD, FMEA"
+   "Profilinde görünmüyor: FMEA"
   ],
-  "score": 20,
+  "score": 23,
   "scored_by": "kural",
   "education": {
    "level": "yl_zorunlu",
@@ -93895,10 +93183,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "FMEA",
     "have": false
    }
@@ -93912,7 +93196,6 @@
    "Prototip ve test"
   ],
   "gaps": [
-   "CFD",
    "FMEA"
   ],
   "role_family": "otomotiv",
@@ -94689,10 +93972,9 @@
   "last_seen": "2026-12-14T19:32:40+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Örtüşen: Excel / Office, Yalın üretim / Kaizen",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Excel / Office, Yalın üretim / Kaizen"
   ],
-  "score": 46,
+  "score": 49,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -94713,10 +93995,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Yalın üretim / Kaizen",
     "have": true
    }
@@ -94725,9 +94003,7 @@
    "Excel / Office",
    "Yalın üretim / Kaizen"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "kalite",
   "role_label": "Kalite",
   "sectors": [
@@ -96780,9 +96056,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Farklı bir bölüm isteniyor",
-   "Profilinde görünmüyor: CFD, Python"
+   "Profilinde görünmüyor: Python"
   ],
-  "score": 20,
+  "score": 23,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -96799,17 +96075,12 @@
   "work_mode": "hibrit",
   "requirements": [
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Python",
     "have": false
    }
   ],
   "matches": [],
   "gaps": [
-   "CFD",
    "Python"
   ],
   "role_family": "tasarim",
@@ -96906,9 +96177,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Farklı bir bölüm isteniyor",
-   "Profilinde görünmüyor: CFD, Python"
+   "Profilinde görünmüyor: Python"
   ],
-  "score": 7,
+  "score": 11,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -96925,17 +96196,12 @@
   "work_mode": "hibrit",
   "requirements": [
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Python",
     "have": false
    }
   ],
   "matches": [],
   "gaps": [
-   "CFD",
    "Python"
   ],
   "role_family": "tasarim",
@@ -97068,10 +96334,9 @@
   "last_seen": "2026-12-08T14:48:51+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Örtüşen: AutoCAD, Excel / Office",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: AutoCAD, Excel / Office"
   ],
-  "score": 31,
+  "score": 34,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -97094,19 +96359,13 @@
    {
     "label": "Excel / Office",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "AutoCAD",
    "Excel / Office"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Teknik destek / servis",
   "sectors": [
@@ -98818,9 +98077,9 @@
    "Doktora pozisyonu - genelde YL derecesi ister, YL'n bitince başvurabilirsin",
    "Örtüşen: MATLAB/Simulink",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: CFD, Python, C/C++"
+   "Profilinde görünmüyor: Python, C/C++"
   ],
-  "score": 51,
+  "score": 54,
   "scored_by": "kural",
   "education": {
    "level": "yl_zorunlu",
@@ -98841,10 +98100,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Python",
     "have": false
    },
@@ -98857,7 +98112,6 @@
    "MATLAB/Simulink"
   ],
   "gaps": [
-   "CFD",
    "Python",
    "C/C++"
   ],
@@ -100193,9 +99447,9 @@
   "category_reasons": [
    "Dil şartı: İspanyolca",
    "Örtüşen: CAD / 3D modelleme, DFM",
-   "Profilinde görünmüyor: Siemens NX, CFD, PLM/PDM (Teamcenter, Windchill)"
+   "Profilinde görünmüyor: Siemens NX, PLM/PDM (Teamcenter, Windchill)"
   ],
-  "score": 36,
+  "score": 39,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -100224,10 +99478,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "PLM/PDM (Teamcenter, Windchill)",
     "have": false
    },
@@ -100242,7 +99492,6 @@
   ],
   "gaps": [
    "Siemens NX",
-   "CFD",
    "PLM/PDM (Teamcenter, Windchill)",
    "İspanyolca"
   ],
@@ -104179,10 +103428,9 @@
   "category": "dusuk",
   "category_reasons": [
    "6+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: SolidWorks, CAD / 3D modelleme, Talaşlı imalat / CNC",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: SolidWorks, CAD / 3D modelleme, Talaşlı imalat / CNC"
   ],
-  "score": 31,
+  "score": 34,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -104209,10 +103457,6 @@
    {
     "label": "Talaşlı imalat / CNC",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
@@ -104220,9 +103464,7 @@
    "CAD / 3D modelleme",
    "Talaşlı imalat / CNC"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "tasarim",
   "role_label": "Tasarım",
   "sectors": [
@@ -106064,9 +105306,9 @@
   "category_reasons": [
    "Dil şartı: Almanca",
    "Örtüşen: FEA/FEM, Statik/yapısal analiz, Modal/titreşim analizi",
-   "Profilinde görünmüyor: Nastran/Patran, HyperMesh/HyperWorks, CFD"
+   "Profilinde görünmüyor: Nastran/Patran, HyperMesh/HyperWorks"
   ],
-  "score": 31,
+  "score": 34,
   "scored_by": "kural",
   "education": {
    "level": "yl_zorunlu",
@@ -106103,10 +105345,6 @@
     "have": false
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Almanca",
     "have": false
    }
@@ -106119,7 +105357,6 @@
   "gaps": [
    "Nastran/Patran",
    "HyperMesh/HyperWorks",
-   "CFD",
    "Almanca"
   ],
   "role_family": "genel",
@@ -106624,9 +105861,9 @@
    "Lisans mezunu kabul ediliyor",
    "Deneyim şartı belirtilmemiş",
    "İlgili mühendislik bölümleri kabul ediliyor",
-   "Profilinde görünmüyor: CFD, Python"
+   "Profilinde görünmüyor: Python"
   ],
-  "score": 35,
+  "score": 38,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -106643,17 +105880,12 @@
   "work_mode": "belirtilmemis",
   "requirements": [
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Python",
     "have": false
    }
   ],
   "matches": [],
   "gaps": [
-   "CFD",
    "Python"
   ],
   "role_family": "genel",
@@ -107077,10 +106309,9 @@
   "category": "dusuk",
   "category_reasons": [
    "10+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Modal/titreşim analizi, Eklemeli imalat / 3D baskı, Excel / Office, Prototip ve test",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Modal/titreşim analizi, Eklemeli imalat / 3D baskı, Excel / Office, Prototip ve test"
   ],
-  "score": 32,
+  "score": 35,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -107111,10 +106342,6 @@
    {
     "label": "Prototip ve test",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
@@ -107123,9 +106350,7 @@
    "Eklemeli imalat / 3D baskı",
    "Prototip ve test"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "otomotiv",
   "role_label": "Otomotiv / araç",
   "sectors": [
@@ -107583,7 +106808,7 @@
   "category_reasons": [
    "3+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: FEA/FEM, CAD / 3D modelleme, Teknik resim, DFM",
-   "Profilinde görünmüyor: CFD, PLM/PDM (Teamcenter, Windchill), FMEA, Six Sigma"
+   "Profilinde görünmüyor: PLM/PDM (Teamcenter, Windchill), FMEA, Six Sigma, Sac metal"
   ],
   "score": 38,
   "scored_by": "kural",
@@ -107630,15 +106855,15 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "PLM/PDM (Teamcenter, Windchill)",
     "have": false
    },
    {
     "label": "FMEA",
+    "have": false
+   },
+   {
+    "label": "Six Sigma",
     "have": false
    }
   ],
@@ -107652,7 +106877,6 @@
    "Prototip ve test"
   ],
   "gaps": [
-   "CFD",
    "PLM/PDM (Teamcenter, Windchill)",
    "FMEA",
    "Six Sigma",
@@ -108930,10 +108154,9 @@
   "category": "dusuk",
   "category_reasons": [
    "7+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Kök neden analizi, Üretim süreçleri, Yalın üretim / Kaizen, Plastik enjeksiyon / kalıp",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Kök neden analizi, Üretim süreçleri, Yalın üretim / Kaizen, Plastik enjeksiyon / kalıp"
   ],
-  "score": 20,
+  "score": 23,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -108958,10 +108181,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Yalın üretim / Kaizen",
     "have": true
    },
@@ -108976,9 +108195,7 @@
    "Yalın üretim / Kaizen",
    "Plastik enjeksiyon / kalıp"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "uretim",
   "role_label": "Üretim / proses",
   "sectors": [
@@ -109484,8 +108701,7 @@
   "category_reasons": [
    "Dil şartı: Fransızca",
    "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Talaşlı imalat / CNC",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Talaşlı imalat / CNC"
   ],
   "score": 0,
   "scored_by": "kural",
@@ -109508,10 +108724,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Fransızca",
     "have": false
    }
@@ -109520,7 +108732,6 @@
    "Talaşlı imalat / CNC"
   ],
   "gaps": [
-   "CFD",
    "Fransızca"
   ],
   "role_family": "genel",
@@ -109634,10 +108845,9 @@
    "Orta seviye (LinkedIn) deneyim isteniyor - staj ve projelerinle stretch",
    "YL derecesi isteniyor - YL'n devam ediyor",
    "Örtüşen: Kök neden analizi, Üretim süreçleri",
-   "İlgili mühendislik bölümleri kabul ediliyor",
-   "Profilinde görünmüyor: CFD"
+   "İlgili mühendislik bölümleri kabul ediliyor"
   ],
-  "score": 39,
+  "score": 42,
   "scored_by": "kural",
   "education": {
    "level": "yl_zorunlu",
@@ -109660,19 +108870,13 @@
    {
     "label": "Üretim süreçleri",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "Kök neden analizi",
    "Üretim süreçleri"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "uretim",
   "role_label": "Üretim / proses",
   "sectors": [
@@ -111715,10 +110919,9 @@
    "Örtüşen: Excel / Office",
    "Lisans mezunu kabul ediliyor",
    "Deneyim: 0-2 yıl - yeni mezun olarak uygun",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: CFD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 55,
+  "score": 58,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -111737,18 +110940,12 @@
    {
     "label": "Excel / Office",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "Excel / Office"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Genel mühendislik",
   "sectors": [
@@ -112638,9 +111835,9 @@
    "Lisans mezunu kabul ediliyor",
    "2-5 yıl deneyim isteniyor - 1-2 yıl isteyen ilanı uygun sayıyoruz",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: CFD, PLC / otomasyon"
+   "Profilinde görünmüyor: PLC / otomasyon"
   ],
-  "score": 53,
+  "score": 56,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -112665,10 +111862,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "PLC / otomasyon",
     "have": false
    },
@@ -112683,7 +111876,6 @@
    "Hidrolik / Pnömatik"
   ],
   "gaps": [
-   "CFD",
    "PLC / otomasyon"
   ],
   "role_family": "uretim",
@@ -113797,8 +112989,7 @@
   "category": "dusuk",
   "category_reasons": [
    "3+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Kök neden analizi",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Kök neden analizi"
   ],
   "score": 0,
   "scored_by": "kural",
@@ -113819,18 +113010,12 @@
    {
     "label": "Kök neden analizi",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "Kök neden analizi"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Genel mühendislik",
   "sectors": [
@@ -116530,10 +115715,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Pozisyon alanı profille zayıf örtüşüyor",
-   "Örtüşen: Eklemeli imalat / 3D baskı, Excel / Office, Prototip ve test",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Eklemeli imalat / 3D baskı, Excel / Office, Prototip ve test"
   ],
-  "score": 40,
+  "score": 43,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -116560,10 +115744,6 @@
    {
     "label": "Prototip ve test",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
@@ -116571,9 +115751,7 @@
    "Eklemeli imalat / 3D baskı",
    "Prototip ve test"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "diger",
   "role_label": "Diğer",
   "sectors": [
@@ -118591,9 +117769,9 @@
   "category_reasons": [
    "6+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: Teknik resim",
-   "Profilinde görünmüyor: CFD, SAP / ERP"
+   "Profilinde görünmüyor: SAP / ERP"
   ],
-  "score": 3,
+  "score": 6,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -118614,10 +117792,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "SAP / ERP",
     "have": false
    }
@@ -118626,7 +117800,6 @@
    "Teknik resim"
   ],
   "gaps": [
-   "CFD",
    "SAP / ERP"
   ],
   "role_family": "proje",
@@ -119333,10 +118506,9 @@
    "Örtüşen: Teknik resim, Excel / Office",
    "Lisans mezunu kabul ediliyor",
    "2+ yıl deneyim isteniyor - 1-2 yıl isteyen ilanı uygun sayıyoruz",
-   "İlgili mühendislik bölümleri kabul ediliyor",
-   "Profilinde görünmüyor: CFD"
+   "İlgili mühendislik bölümleri kabul ediliyor"
   ],
-  "score": 46,
+  "score": 49,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -119359,19 +118531,13 @@
    {
     "label": "Excel / Office",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "Teknik resim",
    "Excel / Office"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Teknik satış",
   "sectors": [
@@ -120278,9 +119444,9 @@
    "Orta seviye (LinkedIn) deneyim isteniyor - staj ve projelerinle stretch",
    "Örtüşen: SolidWorks, Kök neden analizi, Prototip ve test",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: Siemens NX, CFD"
+   "Profilinde görünmüyor: Siemens NX"
   ],
-  "score": 58,
+  "score": 61,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -120311,10 +119477,6 @@
    {
     "label": "Prototip ve test",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
@@ -120323,8 +119485,7 @@
    "Prototip ve test"
   ],
   "gaps": [
-   "Siemens NX",
-   "CFD"
+   "Siemens NX"
   ],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
@@ -120447,10 +119608,9 @@
   "last_seen": "2026-12-03T02:26:55+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon",
-   "Profilinde görünmüyor: CFD"
+   "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon"
   ],
-  "score": 11,
+  "score": 14,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -120465,16 +119625,9 @@
    "fit": "uzak"
   },
   "work_mode": "belirtilmemis",
-  "requirements": [
-   {
-    "label": "CFD",
-    "have": false
-   }
-  ],
+  "requirements": [],
   "matches": [],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "urun",
   "role_label": "Ürün geliştirme",
   "sectors": [
@@ -122871,7 +122024,7 @@
    "Lisans mezunu kabul ediliyor",
    "1+ yıl deneyim isteniyor - 1-2 yıl isteyen ilanı uygun sayıyoruz",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: Siemens NX, CATIA, Creo / Pro-E, CFD"
+   "Profilinde görünmüyor: Siemens NX, CATIA, Creo / Pro-E, PLM/PDM (Teamcenter, Windchill)"
   ],
   "score": 77,
   "scored_by": "kural",
@@ -122943,7 +122096,6 @@
    "Siemens NX",
    "CATIA",
    "Creo / Pro-E",
-   "CFD",
    "PLM/PDM (Teamcenter, Windchill)"
   ],
   "role_family": "tasarim",
@@ -123051,10 +122203,9 @@
    "Örtüşen: Teknik resim, Tolerans / GD&T",
    "Lisans veya YL kabul ediliyor - YL'n artı",
    "Deneyim: 0-2 yıl - yeni mezun olarak uygun",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: CFD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 74,
+  "score": 77,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -123077,19 +122228,13 @@
    {
     "label": "Tolerans / GD&T",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "Teknik resim",
    "Tolerans / GD&T"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -124429,10 +123574,9 @@
    "Alan: Genel mühendislik",
    "Lisans mezunu kabul ediliyor",
    "2+ yıl deneyim isteniyor - 1-2 yıl isteyen ilanı uygun sayıyoruz",
-   "İlgili mühendislik bölümleri kabul ediliyor",
-   "Profilinde görünmüyor: CFD"
+   "İlgili mühendislik bölümleri kabul ediliyor"
   ],
-  "score": 35,
+  "score": 38,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -124447,16 +123591,9 @@
    "fit": "yakin"
   },
   "work_mode": "belirtilmemis",
-  "requirements": [
-   {
-    "label": "CFD",
-    "have": false
-   }
-  ],
+  "requirements": [],
   "matches": [],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Genel mühendislik",
   "sectors": [
@@ -124496,10 +123633,9 @@
   "category": "uygun",
   "category_reasons": [
    "Alan: Ürün geliştirme",
-   "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
-   "Profilinde görünmüyor: CFD"
+   "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun"
   ],
-  "score": 61,
+  "score": 64,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -124514,16 +123650,9 @@
    "fit": "iyi"
   },
   "work_mode": "hibrit",
-  "requirements": [
-   {
-    "label": "CFD",
-    "have": false
-   }
-  ],
+  "requirements": [],
   "matches": [],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "urun",
   "role_label": "Ürün geliştirme",
   "sectors": [
@@ -125762,10 +124891,9 @@
   "last_seen": "2026-12-01T21:24:57+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Farklı bir bölüm isteniyor",
-   "Profilinde görünmüyor: CFD"
+   "Farklı bir bölüm isteniyor"
   ],
-  "score": 37,
+  "score": 40,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -125780,16 +124908,9 @@
    "fit": "iyi"
   },
   "work_mode": "belirtilmemis",
-  "requirements": [
-   {
-    "label": "CFD",
-    "have": false
-   }
-  ],
+  "requirements": [],
   "matches": [],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "arge",
   "role_label": "Ar-Ge",
   "sectors": [
@@ -127500,10 +126621,9 @@
    "Örtüşen: SolidWorks, CAD / 3D modelleme, Teknik resim, AutoCAD",
    "Lisans mezunu kabul ediliyor",
    "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
-   "İlgili mühendislik bölümleri kabul ediliyor",
-   "Profilinde görünmüyor: CFD"
+   "İlgili mühendislik bölümleri kabul ediliyor"
   ],
-  "score": 80,
+  "score": 83,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -127542,10 +126662,6 @@
    {
     "label": "Üretim süreçleri",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
@@ -127556,9 +126672,7 @@
    "Excel / Office",
    "Üretim süreçleri"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Genel mühendislik",
   "sectors": [
@@ -127601,10 +126715,9 @@
    "Örtüşen: Üretim süreçleri",
    "Lisans veya YL kabul ediliyor - YL'n artı",
    "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: CFD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 65,
+  "score": 68,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -127623,18 +126736,12 @@
    {
     "label": "Üretim süreçleri",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "Üretim süreçleri"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -128057,10 +127164,9 @@
    "Örtüşen: FEA/FEM, CAD / 3D modelleme, Teknik resim, Üretim süreçleri",
    "Lisans veya YL kabul ediliyor - YL'n artı",
    "Deneyim şartı belirtilmemiş",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: CFD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 89,
+  "score": 93,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -128095,10 +127201,6 @@
    {
     "label": "Prototip ve test",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
@@ -128108,9 +127210,7 @@
    "Üretim süreçleri",
    "Prototip ve test"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "arge",
   "role_label": "Ar-Ge",
   "sectors": [
@@ -128948,7 +128048,7 @@
    "3+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Pozisyon alanı profille zayıf örtüşüyor",
    "Örtüşen: Eklemeli imalat / 3D baskı, Prototip ve test",
-   "Profilinde görünmüyor: CFD, Python"
+   "Profilinde görünmüyor: Python"
   ],
   "score": 0,
   "scored_by": "kural",
@@ -128975,10 +128075,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Python",
     "have": false
    }
@@ -128988,7 +128084,6 @@
    "Prototip ve test"
   ],
   "gaps": [
-   "CFD",
    "Python"
   ],
   "role_family": "diger",
@@ -134836,10 +133931,9 @@
   "last_seen": "2026-11-29T12:06:59+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Profilinde görünmüyor: CFD"
+   "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon"
   ],
-  "score": 1,
+  "score": 4,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -134854,16 +133948,9 @@
    "fit": "uzak"
   },
   "work_mode": "belirtilmemis",
-  "requirements": [
-   {
-    "label": "CFD",
-    "have": false
-   }
-  ],
+  "requirements": [],
   "matches": [],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Genel mühendislik",
   "sectors": [
@@ -135599,9 +134686,9 @@
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: CAD / 3D modelleme, Prototip ve test",
-   "Profilinde görünmüyor: CFD, PLM/PDM (Teamcenter, Windchill), SAP / ERP"
+   "Profilinde görünmüyor: PLM/PDM (Teamcenter, Windchill), SAP / ERP"
   ],
-  "score": 9,
+  "score": 13,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -135626,10 +134713,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "PLM/PDM (Teamcenter, Windchill)",
     "have": false
    },
@@ -135643,7 +134726,6 @@
    "Prototip ve test"
   ],
   "gaps": [
-   "CFD",
    "PLM/PDM (Teamcenter, Windchill)",
    "SAP / ERP"
   ],
@@ -137757,10 +136839,9 @@
   "category": "uygun",
   "category_reasons": [
    "Alan: Ürün geliştirme",
-   "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
-   "Profilinde görünmüyor: CFD"
+   "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun"
   ],
-  "score": 61,
+  "score": 64,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -137775,16 +136856,9 @@
    "fit": "iyi"
   },
   "work_mode": "hibrit",
-  "requirements": [
-   {
-    "label": "CFD",
-    "have": false
-   }
-  ],
+  "requirements": [],
   "matches": [],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "urun",
   "role_label": "Ürün geliştirme",
   "sectors": [
@@ -138332,10 +137406,9 @@
   "category": "dusuk",
   "category_reasons": [
    "8+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Kök neden analizi, Üretim süreçleri, Yalın üretim / Kaizen",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Kök neden analizi, Üretim süreçleri, Yalın üretim / Kaizen"
   ],
-  "score": 17,
+  "score": 20,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -138360,10 +137433,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Yalın üretim / Kaizen",
     "have": true
    }
@@ -138373,9 +137442,7 @@
    "Üretim süreçleri",
    "Yalın üretim / Kaizen"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "uretim",
   "role_label": "Üretim / proses",
   "sectors": [
@@ -139714,9 +138781,9 @@
   "category_reasons": [
    "Doktora derecesi gerektiriyor",
    "Örtüşen: Eklemeli imalat / 3D baskı, Üretim süreçleri",
-   "Profilinde görünmüyor: CFD, Kaynak teknolojisi"
+   "Profilinde görünmüyor: Kaynak teknolojisi"
   ],
-  "score": 34,
+  "score": 37,
   "scored_by": "kural",
   "education": {
    "level": "doktora_zorunlu",
@@ -139741,10 +138808,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Kaynak teknolojisi",
     "have": false
    }
@@ -139754,7 +138817,6 @@
    "Üretim süreçleri"
   ],
   "gaps": [
-   "CFD",
    "Kaynak teknolojisi"
   ],
   "role_family": "cae",
@@ -141308,9 +140370,9 @@
    "Lisans veya YL kabul ediliyor - YL'n artı",
    "Deneyim şartı belirtilmemiş",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: Siemens NX, CFD, SAP / ERP"
+   "Profilinde görünmüyor: Siemens NX, SAP / ERP"
   ],
-  "score": 75,
+  "score": 78,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -141347,10 +140409,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "SAP / ERP",
     "have": false
    }
@@ -141363,7 +140421,6 @@
   ],
   "gaps": [
    "Siemens NX",
-   "CFD",
    "SAP / ERP"
   ],
   "role_family": "arge",
@@ -142136,10 +141193,9 @@
    "Örtüşen: Modal/titreşim analizi",
    "Lisans veya YL kabul ediliyor - YL'n artı",
    "2-3 yıl deneyim isteniyor - 1-2 yıl isteyen ilanı uygun sayıyoruz",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: CFD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 67,
+  "score": 71,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -142158,18 +141214,12 @@
    {
     "label": "Modal/titreşim analizi",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "Modal/titreşim analizi"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "cae",
   "role_label": "CAE / Analiz",
   "sectors": [
@@ -147560,9 +146610,9 @@
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: CAD / 3D modelleme, Prototip ve test",
-   "Profilinde görünmüyor: Creo / Pro-E, CFD, FMEA"
+   "Profilinde görünmüyor: Creo / Pro-E, FMEA"
   ],
-  "score": 15,
+  "score": 18,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -147591,10 +146641,6 @@
     "have": false
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "FMEA",
     "have": false
    }
@@ -147605,7 +146651,6 @@
   ],
   "gaps": [
    "Creo / Pro-E",
-   "CFD",
    "FMEA"
   ],
   "role_family": "makine",
@@ -148758,10 +147803,9 @@
   "last_seen": "2026-12-18T10:04:41+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Örtüşen: Modal/titreşim analizi, Kök neden analizi",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Modal/titreşim analizi, Kök neden analizi"
   ],
-  "score": 47,
+  "score": 51,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -148784,19 +147828,13 @@
    {
     "label": "Kök neden analizi",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "Modal/titreşim analizi",
    "Kök neden analizi"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -151262,7 +150300,7 @@
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: Teknik resim, Tolerans / GD&T, Kök neden analizi, Talaşlı imalat / CNC",
-   "Profilinde görünmüyor: CFD, FMEA, APQP/PPAP, Six Sigma"
+   "Profilinde görünmüyor: FMEA, APQP/PPAP, Six Sigma, Kaynak teknolojisi"
   ],
   "score": 22,
   "scored_by": "kural",
@@ -151301,10 +150339,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "FMEA",
     "have": false
    },
@@ -151319,6 +150353,10 @@
    {
     "label": "Yalın üretim / Kaizen",
     "have": true
+   },
+   {
+    "label": "Kaynak teknolojisi",
+    "have": false
    }
   ],
   "matches": [
@@ -151330,7 +150368,6 @@
    "Yalın üretim / Kaizen"
   ],
   "gaps": [
-   "CFD",
    "FMEA",
    "APQP/PPAP",
    "Six Sigma",
@@ -151664,9 +150701,9 @@
   "category_reasons": [
    "Başlangıç-orta (LinkedIn: Associate) deneyim isteniyor - staj ve projelerinle stretch",
    "Örtüşen: CAD / 3D modelleme, Eklemeli imalat / 3D baskı, Tolerans / GD&T, Prototip ve test",
-   "Profilinde görünmüyor: CATIA, CFD"
+   "Profilinde görünmüyor: CATIA"
   ],
-  "score": 69,
+  "score": 73,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -151701,10 +150738,6 @@
    {
     "label": "CATIA",
     "have": false
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
@@ -151714,8 +150747,7 @@
    "Prototip ve test"
   ],
   "gaps": [
-   "CATIA",
-   "CFD"
+   "CATIA"
   ],
   "role_family": "tasarim",
   "role_label": "Tasarım",
@@ -152940,10 +151972,9 @@
   "last_seen": "2026-12-15T23:18:37+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon",
-   "Profilinde görünmüyor: CFD"
+   "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon"
   ],
-  "score": 7,
+  "score": 11,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -152958,16 +151989,9 @@
    "fit": "uzak"
   },
   "work_mode": "belirtilmemis",
-  "requirements": [
-   {
-    "label": "CFD",
-    "have": false
-   }
-  ],
+  "requirements": [],
   "matches": [],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -154784,8 +153808,7 @@
   "last_seen": "2026-12-12T18:27:14+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Farklı bir bölüm isteniyor",
-   "Profilinde görünmüyor: CFD"
+   "Farklı bir bölüm isteniyor"
   ],
   "score": 0,
   "scored_by": "kural",
@@ -154802,16 +153825,9 @@
    "fit": "zor"
   },
   "work_mode": "uzaktan",
-  "requirements": [
-   {
-    "label": "CFD",
-    "have": false
-   }
-  ],
+  "requirements": [],
   "matches": [],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Teknik destek / servis",
   "sectors": [],
@@ -156045,10 +155061,9 @@
    "Örtüşen: CAD / 3D modelleme, Excel / Office, Talaşlı imalat / CNC, Prototip ve test",
    "Lisans veya YL kabul ediliyor - YL'n artı",
    "Deneyim: Yeni mezun / junior - yeni mezun olarak uygun",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: CFD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 74,
+  "score": 77,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -156079,10 +155094,6 @@
    {
     "label": "Prototip ve test",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
@@ -156091,9 +155102,7 @@
    "Talaşlı imalat / CNC",
    "Prototip ve test"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "proje",
   "role_label": "Proje / uygulama",
   "sectors": [
@@ -156813,10 +155822,9 @@
   "category_reasons": [
    "Doktora pozisyonu - genelde YL derecesi ister, YL'n bitince başvurabilirsin",
    "Örtüşen: FEA/FEM, Üretim süreçleri",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: CFD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 65,
+  "score": 68,
   "scored_by": "kural",
   "education": {
    "level": "yl_zorunlu",
@@ -156839,19 +155847,13 @@
    {
     "label": "Üretim süreçleri",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "FEA/FEM",
    "Üretim süreçleri"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "doktora",
   "role_label": "Doktora / araştırma",
   "sectors": [
@@ -157608,10 +156610,9 @@
   "category": "dusuk",
   "category_reasons": [
    "10+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: FEA/FEM, Prototip ve test",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: FEA/FEM, Prototip ve test"
   ],
-  "score": 21,
+  "score": 24,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -157634,19 +156635,13 @@
    {
     "label": "Prototip ve test",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "FEA/FEM",
    "Prototip ve test"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -157824,9 +156819,9 @@
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: FEA/FEM, CAD / 3D modelleme",
-   "Profilinde görünmüyor: Nastran/Patran, CFD"
+   "Profilinde görünmüyor: Nastran/Patran"
   ],
-  "score": 20,
+  "score": 23,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -157853,10 +156848,6 @@
    {
     "label": "Nastran/Patran",
     "have": false
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
@@ -157864,8 +156855,7 @@
    "CAD / 3D modelleme"
   ],
   "gaps": [
-   "Nastran/Patran",
-   "CFD"
+   "Nastran/Patran"
   ],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
@@ -159413,9 +158403,9 @@
   "category_reasons": [
    "Alan: Genel mühendislik",
    "2-3 yıl deneyim isteniyor - 1-2 yıl isteyen ilanı uygun sayıyoruz",
-   "Profilinde görünmüyor: CFD, PLC / otomasyon"
+   "Profilinde görünmüyor: PLC / otomasyon"
   ],
-  "score": 29,
+  "score": 33,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -159432,17 +158422,12 @@
   "work_mode": "belirtilmemis",
   "requirements": [
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "PLC / otomasyon",
     "have": false
    }
   ],
   "matches": [],
   "gaps": [
-   "CFD",
    "PLC / otomasyon"
   ],
   "role_family": "genel",
@@ -161021,10 +160006,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: Fransızca",
-   "Örtüşen: Eklemeli imalat / 3D baskı, Prototip ve test",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Eklemeli imalat / 3D baskı, Prototip ve test"
   ],
-  "score": 32,
+  "score": 35,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -161049,10 +160033,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Fransızca",
     "have": false
    }
@@ -161062,7 +160042,6 @@
    "Prototip ve test"
   ],
   "gaps": [
-   "CFD",
    "Fransızca"
   ],
   "role_family": "destek",
@@ -161096,10 +160075,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: Almanca",
-   "Örtüşen: Eklemeli imalat / 3D baskı, Prototip ve test",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Eklemeli imalat / 3D baskı, Prototip ve test"
   ],
-  "score": 32,
+  "score": 35,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -161124,10 +160102,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Almanca",
     "have": false
    }
@@ -161137,7 +160111,6 @@
    "Prototip ve test"
   ],
   "gaps": [
-   "CFD",
    "Almanca"
   ],
   "role_family": "destek",
@@ -161171,10 +160144,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: İtalyanca",
-   "Örtüşen: Eklemeli imalat / 3D baskı, Prototip ve test",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Eklemeli imalat / 3D baskı, Prototip ve test"
   ],
-  "score": 32,
+  "score": 35,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -161199,10 +160171,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "İtalyanca",
     "have": false
    }
@@ -161212,7 +160180,6 @@
    "Prototip ve test"
   ],
   "gaps": [
-   "CFD",
    "İtalyanca"
   ],
   "role_family": "destek",
@@ -161486,9 +160453,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon",
-   "Profilinde görünmüyor: CFD, FMEA"
+   "Profilinde görünmüyor: FMEA"
   ],
-  "score": 13,
+  "score": 16,
   "scored_by": "kural",
   "education": {
    "level": "yl_tercih",
@@ -161505,17 +160472,12 @@
   "work_mode": "hibrit",
   "requirements": [
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "FMEA",
     "have": false
    }
   ],
   "matches": [],
   "gaps": [
-   "CFD",
    "FMEA"
   ],
   "role_family": "urun",
@@ -161664,9 +160626,9 @@
    "Lisans veya YL kabul ediliyor - YL'n artı",
    "2-3 yıl deneyim isteniyor - 1-2 yıl isteyen ilanı uygun sayıyoruz",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: Creo / Pro-E, CFD, PLM/PDM (Teamcenter, Windchill), SAP / ERP"
+   "Profilinde görünmüyor: Creo / Pro-E, PLM/PDM (Teamcenter, Windchill), SAP / ERP"
   ],
-  "score": 60,
+  "score": 63,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -161695,10 +160657,6 @@
     "have": false
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "PLM/PDM (Teamcenter, Windchill)",
     "have": false
    },
@@ -161718,7 +160676,6 @@
   ],
   "gaps": [
    "Creo / Pro-E",
-   "CFD",
    "PLM/PDM (Teamcenter, Windchill)",
    "SAP / ERP"
   ],
@@ -164811,9 +163768,9 @@
   "category_reasons": [
    "Alan: Genel mühendislik",
    "2-3 yıl deneyim isteniyor - 1-2 yıl isteyen ilanı uygun sayıyoruz",
-   "Profilinde görünmüyor: CFD, PLC / otomasyon"
+   "Profilinde görünmüyor: PLC / otomasyon"
   ],
-  "score": 29,
+  "score": 33,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -164830,17 +163787,12 @@
   "work_mode": "belirtilmemis",
   "requirements": [
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "PLC / otomasyon",
     "have": false
    }
   ],
   "matches": [],
   "gaps": [
-   "CFD",
    "PLC / otomasyon"
   ],
   "role_family": "genel",
@@ -166308,10 +165260,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: SolidWorks, Statik/yapısal analiz, CAD / 3D modelleme, Teknik resim",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: SolidWorks, Statik/yapısal analiz, CAD / 3D modelleme, Teknik resim"
   ],
-  "score": 39,
+  "score": 42,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -166350,10 +165301,6 @@
    {
     "label": "Prototip ve test",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
@@ -166364,9 +165311,7 @@
    "Üretim süreçleri",
    "Prototip ve test"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "makine",
   "role_label": "Makine mühendisliği",
   "sectors": [
@@ -167415,9 +166360,9 @@
    "Lisans mezunu kabul ediliyor",
    "Deneyim şartı belirtilmemiş",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: Siemens NX, CFD"
+   "Profilinde görünmüyor: Siemens NX"
   ],
-  "score": 61,
+  "score": 64,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -167446,10 +166391,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Hidrolik / Pnömatik",
     "have": true
    }
@@ -167460,8 +166401,7 @@
    "Hidrolik / Pnömatik"
   ],
   "gaps": [
-   "Siemens NX",
-   "CFD"
+   "Siemens NX"
   ],
   "role_family": "sistem",
   "role_label": "Mekanik sistem / bileşen",
@@ -167981,10 +166921,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Dil şartı: İsveççe",
-   "Örtüşen: CAD / 3D modelleme, Üretim süreçleri, Prototip ve test",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: CAD / 3D modelleme, Üretim süreçleri, Prototip ve test"
   ],
-  "score": 57,
+  "score": 60,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -168013,10 +166952,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "İsveççe",
     "have": false
    }
@@ -168027,7 +166962,6 @@
    "Prototip ve test"
   ],
   "gaps": [
-   "CFD",
    "İsveççe"
   ],
   "role_family": "tasarim",
@@ -168949,9 +167883,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Örtüşen: Excel / Office",
-   "Profilinde görünmüyor: CFD, SAP / ERP, APQP/PPAP"
+   "Profilinde görünmüyor: SAP / ERP, APQP/PPAP"
   ],
-  "score": 19,
+  "score": 22,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -168972,10 +167906,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "SAP / ERP",
     "have": false
    },
@@ -168988,7 +167918,6 @@
    "Excel / Office"
   ],
   "gaps": [
-   "CFD",
    "SAP / ERP",
    "APQP/PPAP"
   ],
@@ -169995,8 +168924,7 @@
   "category": "dusuk",
   "category_reasons": [
    "10+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: Üretim süreçleri",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Üretim süreçleri"
   ],
   "score": 0,
   "scored_by": "kural",
@@ -170017,18 +168945,12 @@
    {
     "label": "Üretim süreçleri",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "Üretim süreçleri"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "uretim",
   "role_label": "Üretim / proses",
   "sectors": [
@@ -171061,9 +169983,9 @@
   "category_reasons": [
    "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: CAD / 3D modelleme, Teknik resim",
-   "Profilinde görünmüyor: CATIA, CFD, PLM/PDM (Teamcenter, Windchill)"
+   "Profilinde görünmüyor: CATIA, PLM/PDM (Teamcenter, Windchill)"
   ],
-  "score": 26,
+  "score": 29,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -171092,10 +170014,6 @@
     "have": false
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "PLM/PDM (Teamcenter, Windchill)",
     "have": false
    }
@@ -171106,7 +170024,6 @@
   ],
   "gaps": [
    "CATIA",
-   "CFD",
    "PLM/PDM (Teamcenter, Windchill)"
   ],
   "role_family": "urun",
@@ -172525,9 +171442,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Örtüşen: Kök neden analizi",
-   "Profilinde görünmüyor: CFD, FMEA, APQP/PPAP"
+   "Profilinde görünmüyor: FMEA, APQP/PPAP"
   ],
-  "score": 35,
+  "score": 38,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -172548,10 +171465,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "FMEA",
     "have": false
    },
@@ -172564,7 +171477,6 @@
    "Kök neden analizi"
   ],
   "gaps": [
-   "CFD",
    "FMEA",
    "APQP/PPAP"
   ],
@@ -172664,7 +171576,7 @@
   "category_reasons": [
    "10+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: MATLAB/Simulink",
-   "Profilinde görünmüyor: CATIA, CFD"
+   "Profilinde görünmüyor: CATIA"
   ],
   "score": 0,
   "scored_by": "kural",
@@ -172689,18 +171601,13 @@
    {
     "label": "CATIA",
     "have": false
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "MATLAB/Simulink"
   ],
   "gaps": [
-   "CATIA",
-   "CFD"
+   "CATIA"
   ],
   "role_family": "genel",
   "role_label": "Genel mühendislik",
@@ -173708,9 +172615,9 @@
   "category_reasons": [
    "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: CAD / 3D modelleme, Kök neden analizi, Prototip ve test, Hidrolik / Pnömatik",
-   "Profilinde görünmüyor: Siemens NX, CFD"
+   "Profilinde görünmüyor: Siemens NX"
   ],
-  "score": 31,
+  "score": 34,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -173743,10 +172650,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Hidrolik / Pnömatik",
     "have": true
    }
@@ -173758,8 +172661,7 @@
    "Hidrolik / Pnömatik"
   ],
   "gaps": [
-   "Siemens NX",
-   "CFD"
+   "Siemens NX"
   ],
   "role_family": "tasarim",
   "role_label": "Tasarım",
@@ -174761,10 +173663,9 @@
   "last_seen": "2026-12-20T09:40:06+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Örtüşen: Kök neden analizi",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: Kök neden analizi"
   ],
-  "score": 38,
+  "score": 41,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -174783,18 +173684,12 @@
    {
     "label": "Kök neden analizi",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "Kök neden analizi"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "proje",
   "role_label": "Proje / uygulama",
   "sectors": [],
@@ -175603,10 +174498,9 @@
   "last_seen": "2026-11-27T12:42:08+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "Dil şartı: Felemenkçe",
-   "Profilinde görünmüyor: CFD"
+   "Dil şartı: Felemenkçe"
   ],
-  "score": 39,
+  "score": 42,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -175623,17 +174517,12 @@
   "work_mode": "ofiste",
   "requirements": [
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Felemenkçe",
     "have": false
    }
   ],
   "matches": [],
   "gaps": [
-   "CFD",
    "Felemenkçe"
   ],
   "role_family": "makine",
@@ -176049,9 +174938,9 @@
   "category_reasons": [
    "7+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
    "Örtüşen: Teknik resim, Eklemeli imalat / 3D baskı, Tolerans / GD&T, Kök neden analizi",
-   "Profilinde görünmüyor: CFD, Six Sigma"
+   "Profilinde görünmüyor: Six Sigma"
   ],
-  "score": 19,
+  "score": 22,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -176088,10 +174977,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "Six Sigma",
     "have": false
    }
@@ -176104,7 +174989,6 @@
    "Talaşlı imalat / CNC"
   ],
   "gaps": [
-   "CFD",
    "Six Sigma"
   ],
   "role_family": "kalite",
@@ -176150,9 +175034,9 @@
    "Lisans mezunu kabul ediliyor",
    "2-3 yıl deneyim isteniyor - 1-2 yıl isteyen ilanı uygun sayıyoruz",
    "İlgili mühendislik bölümleri kabul ediliyor",
-   "Profilinde görünmüyor: CFD, PLC / otomasyon"
+   "Profilinde görünmüyor: PLC / otomasyon"
   ],
-  "score": 46,
+  "score": 49,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -176177,10 +175061,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "PLC / otomasyon",
     "have": false
    }
@@ -176190,7 +175070,6 @@
    "Kök neden analizi"
   ],
   "gaps": [
-   "CFD",
    "PLC / otomasyon"
   ],
   "role_family": "uretim",
@@ -176909,10 +175788,9 @@
    "Örtüşen: Üretim süreçleri",
    "Lisans veya YL kabul ediliyor - YL'n artı",
    "Deneyim: Staj / öğrenci - yeni mezun olarak uygun",
-   "İlgili mühendislik bölümleri kabul ediliyor",
-   "Profilinde görünmüyor: CFD"
+   "İlgili mühendislik bölümleri kabul ediliyor"
   ],
-  "score": 62,
+  "score": 65,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -176931,18 +175809,12 @@
    {
     "label": "Üretim süreçleri",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "Üretim süreçleri"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "uretim",
   "role_label": "Üretim / proses",
   "sectors": [
@@ -178059,10 +176931,9 @@
   "category": "dusuk",
   "category_reasons": [
    "Kıdemli seviye - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: CAD / 3D modelleme, Tolerans / GD&T",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: CAD / 3D modelleme, Tolerans / GD&T"
   ],
-  "score": 20,
+  "score": 23,
   "scored_by": "kural",
   "education": {
    "level": "belirtilmemis",
@@ -178085,19 +176956,13 @@
    {
     "label": "Tolerans / GD&T",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "CAD / 3D modelleme",
    "Tolerans / GD&T"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "arge",
   "role_label": "Ar-Ge",
   "sectors": [
@@ -178534,9 +177399,9 @@
    "Lisans mezunu kabul ediliyor",
    "2+ yıl deneyim isteniyor - 1-2 yıl isteyen ilanı uygun sayıyoruz",
    "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: Creo / Pro-E, CFD, PLM/PDM (Teamcenter, Windchill), Sac metal"
+   "Profilinde görünmüyor: Creo / Pro-E, PLM/PDM (Teamcenter, Windchill), Sac metal"
   ],
-  "score": 54,
+  "score": 57,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -178561,10 +177426,6 @@
     "have": false
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "PLM/PDM (Teamcenter, Windchill)",
     "have": false
    },
@@ -178578,7 +177439,6 @@
   ],
   "gaps": [
    "Creo / Pro-E",
-   "CFD",
    "PLM/PDM (Teamcenter, Windchill)",
    "Sac metal"
   ],
@@ -179127,10 +177987,9 @@
    "Örtüşen: AutoCAD",
    "Lisans mezunu kabul ediliyor",
    "Deneyim: 0-5 yıl - yeni mezun olarak uygun",
-   "Makine mühendisliği doğrudan isteniyor",
-   "Profilinde görünmüyor: CFD"
+   "Makine mühendisliği doğrudan isteniyor"
   ],
-  "score": 57,
+  "score": 60,
   "scored_by": "kural",
   "education": {
    "level": "lisans",
@@ -179149,18 +178008,12 @@
    {
     "label": "AutoCAD",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
    "AutoCAD"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "proje",
   "role_label": "Proje / uygulama",
   "sectors": [
@@ -179299,8 +178152,7 @@
   "last_seen": "2026-12-14T19:32:40+00:00",
   "category": "dusuk",
   "category_reasons": [
-   "7+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Profilinde görünmüyor: CFD"
+   "7+ yıl - kıdemli / uzun deneyim isteyen pozisyon"
   ],
   "score": 0,
   "scored_by": "kural",
@@ -179317,16 +178169,9 @@
    "fit": "uzak"
   },
   "work_mode": "belirtilmemis",
-  "requirements": [
-   {
-    "label": "CFD",
-    "have": false
-   }
-  ],
+  "requirements": [],
   "matches": [],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Genel mühendislik",
   "sectors": [
@@ -180526,9 +179371,9 @@
   "category_reasons": [
    "Dil şartı: İsveççe",
    "Örtüşen: CAD / 3D modelleme, Teknik resim",
-   "Profilinde görünmüyor: CFD, SAP / ERP"
+   "Profilinde görünmüyor: SAP / ERP"
   ],
-  "score": 40,
+  "score": 43,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -180553,10 +179398,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "SAP / ERP",
     "have": false
    },
@@ -180570,7 +179411,6 @@
    "Teknik resim"
   ],
   "gaps": [
-   "CFD",
    "SAP / ERP",
    "İsveççe"
   ],
@@ -182141,9 +180981,9 @@
   "category_reasons": [
    "Dil şartı: Almanca",
    "Örtüşen: FEA/FEM, CAD / 3D modelleme, DFM, Tolerans / GD&T",
-   "Profilinde görünmüyor: Siemens NX, CFD, PLM/PDM (Teamcenter, Windchill)"
+   "Profilinde görünmüyor: Siemens NX, PLM/PDM (Teamcenter, Windchill)"
   ],
-  "score": 66,
+  "score": 69,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -182184,10 +181024,6 @@
     "have": true
    },
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "PLM/PDM (Teamcenter, Windchill)",
     "have": false
    },
@@ -182205,7 +181041,6 @@
   ],
   "gaps": [
    "Siemens NX",
-   "CFD",
    "PLM/PDM (Teamcenter, Windchill)",
    "Almanca"
   ],
@@ -182249,10 +181084,9 @@
   "category": "dusuk",
   "category_reasons": [
    "5+ yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Örtüşen: ANSYS, FEA/FEM, Statik/yapısal analiz",
-   "Profilinde görünmüyor: CFD"
+   "Örtüşen: ANSYS, FEA/FEM, Statik/yapısal analiz"
   ],
-  "score": 26,
+  "score": 29,
   "scored_by": "kural",
   "education": {
    "level": "lisans_veya_yl",
@@ -182279,10 +181113,6 @@
    {
     "label": "Statik/yapısal analiz",
     "have": true
-   },
-   {
-    "label": "CFD",
-    "have": false
    }
   ],
   "matches": [
@@ -182290,9 +181120,7 @@
    "FEA/FEM",
    "Statik/yapısal analiz"
   ],
-  "gaps": [
-   "CFD"
-  ],
+  "gaps": [],
   "role_family": "genel",
   "role_label": "Genel mühendislik",
   "sectors": [
@@ -182919,7 +181747,7 @@
   "category": "dusuk",
   "category_reasons": [
    "5-8 yıl - kıdemli / uzun deneyim isteyen pozisyon",
-   "Profilinde görünmüyor: CFD, SAP / ERP"
+   "Profilinde görünmüyor: SAP / ERP"
   ],
   "score": 0,
   "scored_by": "kural",
@@ -182938,17 +181766,12 @@
   "work_mode": "belirtilmemis",
   "requirements": [
    {
-    "label": "CFD",
-    "have": false
-   },
-   {
     "label": "SAP / ERP",
     "have": false
    }
   ],
   "matches": [],
   "gaps": [
-   "CFD",
    "SAP / ERP"
   ],
   "role_family": "bakim",

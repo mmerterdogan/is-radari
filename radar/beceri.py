@@ -7,6 +7,7 @@ the only mandatory skill missing. Also what really keeps ads out of A/B, because
 """
 from __future__ import annotations
 
+import copy
 import re
 from collections import Counter
 
@@ -19,6 +20,62 @@ HOURS = {"autocad": 12, "inventor": 12, "nx": 25, "catia": 25, "creo": 25, "sap"
 KEY = {label: key for key, (label, _) in match.SKILLS.items()}
 LANGUAGE = "Zorunlu dil: "
 FEWEST_ADS = 3      # fewer mandatory mentions than this is noise
+
+
+# what-if list the user asked about; GD&T is already in the CV ("tolerans") and is reported as such
+SCENARIOS = ("hypermesh", "abaqus", "lsdyna", "catia", "nx", "cfd", "python", "sap", "fmea", "tolerans")
+LANGUAGES = ("Almanca",)
+FLUENT = (r"(fluen\w*|advanced|excellent)[^.;\n]{0,30}english|english[^.;\n]{0,30}(fluen|advanced|\bc1\b|\bc2\b)|"
+          r"ingilizce[^.;\n]{0,30}(ileri|cok iyi|akici)|(ileri|cok iyi) (duzey|seviye|derecede)[^.;\n]{0,15}ingilizce")
+
+
+def scenarios(jobs: list[Job], own: frozenset | None = None) -> dict:
+    """How many more open ads would be A or B with one thing added. More ads to apply to, not a promise of a job.
+
+    The matcher is run again on a copy of each ad with the changed profile, because a skill or a language changes the
+    category too, not only the list of missing requirements."""
+    own = uygunluk.cv_skills() if own is None else own
+
+    def queued(job: Job, skill: str = "", speaks: str = "", proof: bool = False) -> bool:
+        profile = match.Profile(skills=set(own) | ({skill} if skill else set()))
+        profile.languages |= {code for code, name in match.LANG_NAME.items() if name == speaks}
+        ad = match.analyze(copy.deepcopy(job), profile)
+        return uygunluk.assess(ad, profile.skills, frozenset({speaks}), proof)["sinif"] in uygunluk.QUEUE
+
+    texts = [(j, match._lite(f"{j.title}\n{j.description}")) for j in jobs]
+    now = {j.id: uygunluk.assess(j, own)["sinif"] in uygunluk.QUEUE for j in jobs}
+    before: dict[str, bool] = {}            # the matcher is slow: only run it for ads the change can touch
+
+    def gained(candidates, **change) -> int:
+        n = 0
+        for j in candidates:
+            if now[j.id]:
+                continue
+            if j.id not in before:
+                before[j.id] = queued(j)
+            n += not before[j.id] and queued(j, **change)
+        return n
+
+    rows = [{"ad": match.SKILLS[k][0], "var": k in own,
+             "kazanc": 0 if k in own else gained([j for j, text in texts if re.search(match.SKILLS[k][1], text)], skill=k)}
+            for k in SCENARIOS]
+    for lang in LANGUAGES:
+        asking = [j for j, text in texts if lang in match.language_gaps(text) or match.LANG_NAME.get(match.ad_language(j)) == lang]
+        rows.append({"ad": f"{lang} (ilanın istediği düzey)", "var": False, "kazanc": gained(asking, speaks=lang)})
+    certificate = [j for j in jobs if "B2" in uygunluk.permit_note(j)]
+    rows.append({"ad": "İngilizce B2 belgesi", "var": False, "kazanc": gained(certificate, proof=True)})
+    fluent = [j for j, text in texts if re.search(FLUENT, text)]
+    return {"ab": sum(now.values()), "satirlar": sorted(rows, key=lambda r: -r["kazanc"]),
+            "akici": len(fluent), "akici_ab": sum(now[j.id] for j in fluent)}
+
+
+def scenario_report(s: dict) -> str:
+    out = [f"Senaryo: bugün A/B {s['ab']} ilan. Tek bir şey eklenseydi kaç ilan daha A/B olurdu (işe alınma vaadi değil):"]
+    out += [f"  {r['ad']:<34}{'CV\'de zaten var' if r['var'] else '+' + str(r['kazanc'])}" for r in s["satirlar"]]
+    out.append("  CATIA, NX, HyperMesh, Abaqus gibi araçlar kurallarda 'aktarılabilir' sayılır, sınıfı zaten düşürmez: "
+               "+0, işverenin de öyle gördüğü anlamına gelmez.")
+    out.append(f"  Akıcı ya da ileri İngilizce isteyen ilan: {s['akici']} ({s['akici_ab']} tanesi A/B). Kurallar bunu engel saymıyor.")
+    return "\n".join(out)
 
 
 def short(reason: str) -> str:
@@ -76,5 +133,8 @@ def report(m: dict, hours: int) -> str:
 
 def run_cli(args) -> int:
     from . import oto
-    print(report(measure([j for j in oto.all_jobs() if not j.closed]), args.saat))
+    jobs = [j for j in oto.all_jobs() if not j.closed]
+    print(report(measure(jobs), args.saat))
+    print()
+    print(scenario_report(scenarios(jobs)))
     return 0

@@ -106,3 +106,31 @@ def test_company_research_cannot_read_files_or_mail(monkeypatch, tmp_path):
     monkeypatch.setattr(oto, "run_claude", lambda p, log, allowed, blocked, timeout: seen.update(p=p, a=allowed, b=blocked) or 0)
     assert mulakat.facts("Örnek Makina", "Engineer", "2099-01-01") == []
     assert "Read" in seen["b"] and "Bash" in seen["b"] and not any("Gmail" in t or "playwright" in t for t in seen["a"])
+
+
+# ---- what-if scenarios, monthly count
+def test_scenario_counts_only_ads_the_addition_would_move_into_the_queue():
+    jobs = [ad(1, "CATIA is required. Inventor is required."), ad(2, "Fluent German is required."), ad(3)]
+    s = beceri.scenarios(jobs)
+    rows = {r["ad"]: r for r in s["satirlar"]}
+    assert rows["Almanca (ilanın istediği düzey)"]["kazanc"] == 1
+    assert rows["Tolerans / GD&T"] == {"ad": "Tolerans / GD&T", "var": True, "kazanc": 0}
+    assert s["ab"] == sum(beceri.uygunluk.assess(j)["sinif"] in ("A", "B") for j in jobs)
+    assert [j.category for j in jobs] == [ad(1, "CATIA is required. Inventor is required.").category,      # copies only
+                                          ad(2, "Fluent German is required.").category, ad(3).category]
+    assert beceri.scenario_report(s)
+
+
+def test_monthly_count_is_kept_when_ads_are_dropped_later():
+    from datetime import date
+    from radar import haftalik
+    job = ad(1)
+    job.first_seen = "2026-12-03"
+    first = haftalik.monthly({}, [job], date(2026, 12, 3))
+    later = haftalik.monthly(first, [], date(2026, 12, 20))
+    assert later["2026-12"]["yeni"] == 1 and later["2026-12"]["son"] == "2026-12-20"
+
+
+def test_scenario_sees_a_gain_when_the_added_skill_was_the_second_one_missing():
+    rows = {r["ad"]: r for r in beceri.scenarios([ad(1, "CFD is required. SAP is required.")])["satirlar"]}
+    assert rows["SAP / ERP"]["kazanc"] == 1 and rows["Python"]["kazanc"] == 0
