@@ -94,7 +94,7 @@ def select(jobs: list[Job], applied: set[str], state: dict, dry: bool, limit: in
 
     def eligible(j: Job) -> bool:
         t = tried.get(j.id, {})
-        return (not j.closed and j.category in GOOD and j.permit != "gerekli" and j.extra.get("apply") != "easy"
+        return (not j.closed and j.category in GOOD and j.permit != "gerekli" and not j.easy_apply
                 and politika.can_apply(j.url, approved=True)
                 and bool(j.url) and (j.first_seen or "") >= cutoff and j.id not in applied
                 and t.get("durum") not in FINAL
@@ -139,7 +139,7 @@ def still_open(jobs: list[Job], limit: int) -> list[Job]:
     for j in jobs:
         if j.source == "linkedin" and fetcher.rate_limited_streak < 3:
             linkedin.enrich(j, fetcher)
-        if not j.closed and j.extra.get("apply") != "easy":
+        if not j.closed and not j.easy_apply:
             out.append(j)
         if len(out) >= limit:
             break
@@ -293,7 +293,7 @@ def by_hand(jobs: list[Job], fit: dict[str, dict], state: dict, limit: int = 10)
     tried, applied = state.get("ilanlar", {}), applied_ids()
 
     def why(j: Job) -> str:
-        if j.extra.get("apply") == "easy":
+        if j.easy_apply:
             return "Kolay Başvuru"
         if not politika.can_apply(j.url, approved=True):
             return "bu sitede başvuruyu sen yaparsın"
@@ -342,7 +342,7 @@ def run_approve(args) -> int:
         for i in args.ids:
             j = by_id.get(i)
             why = ("ilan bulunamadı" if j is None else "ilan kapalı" if j.closed else "zaten başvuruldu" if i in done
-                   else "Kolay Başvuru, elle yapılır" if j.extra.get("apply") == "easy"
+                   else "Kolay Başvuru, elle yapılır" if j.easy_apply
                    else "bu platformda otomatik başvuru kapalı" if not politika.can_apply(j.url, approved=True) else "")
             if why:
                 print(f"✗ {i}: {why}, onaylanmadı")
@@ -456,7 +456,7 @@ def run_pass(dry: bool, jobs: list[Job], max_forms: int, day: str, state: dict) 
 def submit(ready: list[Job], day: str, state: dict) -> int:
     """Submit approved ads. Company sites go in one run. LinkedIn ads open a page with the user's account, so each
     gets its own run: that way the daily limit and the pause are kept by code, not by an instruction."""
-    ready = [j for j in ready if politika.can_apply(j.url, approved=True) and j.extra.get("apply") != "easy"]
+    ready = [j for j in ready if politika.can_apply(j.url, approved=True) and not j.easy_apply]
     paced = [j for j in ready if politika.platform(j.url) == "linkedin"]
     rest = [j for j in ready if j not in paced]
     rc = run_pass(False, rest, len(rest), day, state) if rest else 0

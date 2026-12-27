@@ -11,6 +11,8 @@ SOURCES = {
     "ashby": ats.fetch_ashby,
     "hrpeak": portals.fetch_hrpeak,
     "baykar": portals.fetch_baykar,
+    "tusas": portals.fetch_tusas,
+    "successfactors": portals.fetch_successfactors,
     "youthall": boards.fetch_youthall,
     "kariyerkapisi": boards.fetch_kariyerkapisi,
 }

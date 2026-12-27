@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import logging
 import re
+import time
 
 from bs4 import BeautifulSoup
 
@@ -19,7 +20,8 @@ from ..models import Job
 log = logging.getLogger("radar")
 
 DEFAULT_LOCATION_RX = (r"Turkey|Türkiye|Turkiye|Istanbul|İstanbul|Ankara|Izmir|İzmir|Kocaeli|Gebze|Bursa|Manisa|Remote|"
-                       r"Netherlands|Ireland|Denmark|Sweden|United Kingdom|\bUK\b|Germany|Norway|Europe|EMEA")
+                       r"Netherlands|Ireland|Denmark|Sweden|United Kingdom|\bUK\b|Germany|Norway|Europe|EMEA|"
+                       r"Amsterdam|London|Munich|München|Berlin")
 
 
 def _text(html: str) -> str:
@@ -50,25 +52,44 @@ def parse_workday_detail(d: dict) -> tuple[str, str, str]:
     return _text(info.get("jobDescription", ""))[:6000], (info.get("startDate") or "")[:10], info.get("location", "")
 
 
+WD_PAUSE = 180     # seconds before the tenants that answered 429 are tried once more
+
+
+def workday_list(t: dict, api: str, fetcher: Fetcher) -> dict[str, Job] | None:
+    """All matching ads of one tenant, or None if any page failed: half a list would make close_unlisted()
+    close the ads on the missing half."""
+    found: dict[str, Job] = {}
+    for q in t.get("search", ["Turkey", "Türkiye"]):
+        offset = total = 0
+        while offset < 200:
+            r = fetcher.post(f"{api}/jobs", json={"limit": 20, "offset": offset, "searchText": q, "appliedFacets": {}},
+                             headers={"Accept": "application/json", "Content-Type": "application/json"})
+            if r is None:
+                return None
+            data = r.json()
+            for j in parse_workday_list(data, t):
+                found.setdefault(j.id, j)
+            total = total or int(data.get("total") or 0)      # only the first page carries the total
+            offset += 20
+            if offset >= total:
+                break
+    return found
+
+
 def fetch_workday(cfg: dict, fetcher: Fetcher) -> list[Job]:
     out: dict[str, Job] = {}
     rx = cfg.get("location_regex")
-    for t in cfg.get("tenants", []):
-        api = f"https://{t['tenant']}.{t['wd']}.myworkdayjobs.com/wday/cxs/{t['tenant']}/{t['site']}"
-        found: dict[str, Job] = {}
-        for q in t.get("search", ["Turkey", "Türkiye"]):
-            offset = 0
-            while offset < 200:
-                r = fetcher.post(f"{api}/jobs", json={"limit": 20, "offset": offset, "searchText": q, "appliedFacets": {}},
-                                 headers={"Accept": "application/json", "Content-Type": "application/json"})
-                if r is None:
-                    break
-                data = r.json()
-                for j in parse_workday_list(data, t):
-                    found.setdefault(j.id, j)
-                offset += 20
-                if offset >= int(data.get("total") or 0):
-                    break
+    api_of = lambda t: f"https://{t['tenant']}.{t['wd']}.myworkdayjobs.com/wday/cxs/{t['tenant']}/{t['site']}"   # noqa: E731
+    tenants = cfg.get("tenants", [])
+    lists = [workday_list(t, api_of(t), fetcher) for t in tenants]
+    if any(x is None for x in lists):                          # Workday refuses in bursts, minutes later it answers
+        time.sleep(WD_PAUSE)
+        lists = [workday_list(t, api_of(t), fetcher) if x is None else x for t, x in zip(tenants, lists)]
+    for t, found in zip(tenants, lists):
+        if found is None:
+            log.warning("workday/%s: refused twice, skipped today", t["tenant"])
+            continue
+        api = api_of(t)
         kept = [j for j in found.values() if _loc_ok(j.location, rx) or "Location" in j.location]
         for j in kept[: int(cfg.get("detail_limit", 60))]:
             r = fetcher.get(api + j.extra["wd_path"], headers={"Accept": "application/json"})

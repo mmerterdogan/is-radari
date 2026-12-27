@@ -109,6 +109,7 @@ search:
       - { tenant: geaerospace, wd: wd5, site: GE_ExternalSite, company: "GE Aerospace", search: ["Türkiye", "Istanbul"] }
       - { tenant: borgwarner, wd: wd5, site: BorgWarner_Careers, company: "BorgWarner", search: ["Türkiye"] }
       - { tenant: bakerhughes, wd: wd5, site: BakerHughes, company: "Baker Hughes", search: ["Türkiye"] }
+      - { tenant: asml, wd: wd3, site: ASMLEXT1, company: "ASML", search: ["graduate mechanical", "mechanical engineer intern"] }
 
   hrpeak:
     enabled: true
@@ -121,6 +122,19 @@ search:
     enabled: true
     detail_limit: 60
 
+  tusas:                      # kariyer.tusas.com açık pozisyonlar
+    enabled: true
+    detail_limit: 60
+
+  # SAP SuccessFactors kariyer siteleri. country: ülke kodu (varsayılan TR)
+  successfactors:
+    enabled: true
+    detail_limit: 60
+    companies:
+      - { company: "AVL", base: "https://jobs.avl.com" }
+      - { company: "ZF", base: "https://jobs.zf.com" }
+      - { company: "Festo", base: "https://jobs.festo.com" }
+
   # Youthall: yeni mezun / staj / uzun dönem staj ilanları (HTML + JSON-LD)
   youthall:
     enabled: true
@@ -132,24 +146,23 @@ search:
     enabled: false            # CI'dan erişilemiyor, bkz. euraxess notu
     limit: 80
 
-  # Lever / Ashby modülleri hazır; şu an Türkiye/Avrupa'da uygun ilanı olan şirket bulunamadı
-  # (Velo3D ve 1X'te sadece ABD'de satış rolleri vardı). Şirket ekleyince enabled: true yap.
+  # Lever: Türkiye/Avrupa'da uygun ilanı olan şirket 2026-12-27 taramasında da bulunamadı (24 şirket denendi).
   lever:
     enabled: false
     companies:
       - { slug: velo3d, company: "Velo3D" }          # metal eklemeli imalat
 
   ashby:
-    enabled: false
+    enabled: true
     companies:
-      - { slug: 1x, company: "1X Technologies" }     # insansı robotik
+      - { slug: monumental, company: "Monumental" }  # inşaat robotu, Amsterdam
 
   greenhouse:
     enabled: true
     # Greenhouse kullanan şirketlerin pano adları (boards.greenhouse.io/<ad>)
-    boards: [formlabs, markforged, carbon]
+    boards: [formlabs, markforged, carbon, isaraerospace, marvelfusion]
     # Sadece bu konumları eşleyen ilanlar alınır
-    location_regex: "(Turkey|Türkiye|Istanbul|Germany|Netherlands|Belgium|France|Italy|Spain|Austria|Switzerland|Sweden|Denmark|Finland|Norway|Poland|Czech|Hungary|Portugal|Ireland|United Kingdom|UK|Europe|EMEA|Remote)"
+    location_regex: "(Turkey|Türkiye|Istanbul|Germany|Netherlands|Belgium|France|Italy|Spain|Austria|Switzerland|Sweden|Denmark|Finland|Norway|Poland|Czech|Hungary|Portugal|Ireland|United Kingdom|UK|Europe|EMEA|Remote|Munich|Berlin|Amsterdam|London)"
 
 # Kara / beyaz liste (şirket adında ya da başlıkta tam kelime eşleşmesi; büyük/küçük harf ve Türkçe harf fark etmez).
 # Sitede "Bu şirketi gizle" dediğin şirketleri Ayarlar'daki hazır satırla buraya taşıyabilirsin.

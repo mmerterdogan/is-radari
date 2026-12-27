@@ -178,9 +178,9 @@ def export_site(store: Store, out: Path, keep_days: int, stats: dict, cfg: dict 
             d["closed"] = True             # application deadline passed
         d["applicants"] = j.extra.get("applicants", "")
         d["permit"] = j.permit or match.permit_status(j)   # ads stored before the field existed
-        d["apply_kind"] = match.apply_kind(j.url) if j.source != "linkedin" else ""
+        d["apply_kind"] = match.apply_kind(j.url) if j.source != "linkedin" or j.extra.get("site_id") else ""
         # how to apply: "easy" (LinkedIn Easy Apply), "offsite" (LinkedIn -> company site), "site" (company site)
-        d["apply"] = j.extra.get("apply", "") if j.source == "linkedin" else ("" if j.source == "manual" else "site")
+        d["apply"] = ("site" if j.extra.get("site_id") else j.extra.get("apply", "")) if j.source == "linkedin" else ("" if j.source == "manual" else "site")
         d["target_priority"] = j.target in priority
         if cv_text and j.category in ("dogrudan", "uygun", "stretch", "belirsiz"):
             d["cv_missing"] = match.cv_missing_keywords(j, cv_text, profile.skills)
@@ -377,6 +377,22 @@ def update_query_stats(path: Path, new_jobs: list[Job], kept: list[Job]) -> None
                     encoding="utf-8")
 
 
+def link_to_site(old: Job, site: Job) -> None:
+    """The company's own page of an ad we know from LinkedIn: apply there. The id stays, the user's notes hang on it."""
+    old.url = site.url
+    old.extra["site_id"] = site.id
+    if len(site.description) > len(old.description):
+        old.description = site.description
+
+
+def same_ad(a: Job, b: Job) -> bool:
+    """Same position at the same employer in the same place."""
+    words = lambda s: set(_norm(s).split()) - {"turkiye", "turkey", "tr"}   # noqa: E731
+    x, y = sorted((defter.company_key(a.company), defter.company_key(b.company)), key=len)
+    return (_norm(a.title) == _norm(b.title) and bool(x) and (x == y or y.startswith(x + " "))      # "ZF" / "ZF Group"
+            and (not words(a.location) or not words(b.location) or bool(words(a.location) & words(b.location))))
+
+
 def split_new(store: Store, fresh: list[Job], now: str) -> tuple[list[Job], set[str]]:
     """Return (jobs to process, ids of company ads that came back).
 
@@ -389,8 +405,21 @@ def split_new(store: Store, fresh: list[Job], now: str) -> tuple[list[Job], set[
     returning: set[str] = set()
     batch_keys: set[str] = set()
     live_keys = {x.dedupe_key for x in store.jobs.values()}  # same role already on the site via another source
-    for j in fresh:
+    by_title: dict[str, list[Job]] = {}
+    for x in store.jobs.values():
+        if x.source == "linkedin" and not x.closed:
+            by_title.setdefault(_norm(x.title), []).append(x)
+    # company sites first: when both have the same new ad, the company's version is kept
+    for j in sorted(fresh, key=lambda j: j.source == "linkedin"):
         old = store.jobs.get(j.id)
+        if old is None:
+            twins = by_title.get(_norm(j.title), []) if j.source != "linkedin" else [n for n in new_jobs if n.source != "linkedin"]
+            twin = next((x for x in twins if same_ad(x, j)), None)
+            if twin is not None:
+                if j.source != "linkedin":
+                    link_to_site(twin, j)
+                    twin.last_seen = now
+                continue
         if old is not None:
             old.last_seen = now
             continue
@@ -407,7 +436,8 @@ def split_new(store: Store, fresh: list[Job], now: str) -> tuple[list[Job], set[
 
 # Sources that list every open ad of the company each day: an ad missing from today's list is closed.
 # (LinkedIn, Euraxess and job boards return search results, so a missing ad proves nothing there.)
-FULL_LIST_SOURCES = {"greenhouse", "smartrecruiters", "workday", "lever", "ashby", "hrpeak", "baykar"}
+FULL_LIST_SOURCES = {"greenhouse", "smartrecruiters", "workday", "lever", "ashby", "hrpeak", "baykar",
+                     "tusas", "successfactors"}
 
 
 def close_unlisted(store: Store, fresh: list[Job], fetched: dict[str, int]) -> int:

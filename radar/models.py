@@ -63,6 +63,11 @@ class Job:
         raw = f"{_norm(self.title)}|{_norm(self.company)}"
         return hashlib.sha1(raw.encode()).hexdigest()[:16]
 
+    @property
+    def easy_apply(self) -> bool:
+        """LinkedIn Easy Apply only: the ad was not found on the company's own site."""
+        return self.extra.get("apply") == "easy" and not self.extra.get("site_id")
+
     def to_dict(self) -> dict:
         d = asdict(self)
         d["id"] = self.id

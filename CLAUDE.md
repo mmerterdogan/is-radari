@@ -10,7 +10,7 @@ GitHub Actions `daily.yml` her gün 05:00 UTC (08:00 TR): testler → `python -m
 ## Kod haritası
 
 - `radar/__main__.py` — CLI ve pipeline (komutlar dosyanın başındaki docstring'de)
-- `radar/sources/` — kaynaklar: linkedin, greenhouse, smartrecruiters, ats (Workday/HRPeak), portals, boards (Youthall, Kariyer Kapısı), euraxess
+- `radar/sources/` — kaynaklar: linkedin, greenhouse, smartrecruiters, ats (Workday/HRPeak), portals (HRPeak, Baykar, TUSAŞ, SuccessFactors), boards (Youthall, Kariyer Kapısı), euraxess. Aynı ilan LinkedIn'de de varsa kimlik LinkedIn'inki kalır, link şirket sitesine çevrilir (`extra.site_id`)
 - `radar/match.py` — kural tabanlı sınıflandırma (dogrudan / uygun / stretch / dusuk), `SKILLS` sözlüğü
 - `radar/llm.py` — Claude Haiku ile emin olunamayan ilanları yeniden değerlendirme ve ön yazı (prompt caching, structured output)
 - `radar/store.py`, `models.py`, `notify.py` (Telegram), `http.py`

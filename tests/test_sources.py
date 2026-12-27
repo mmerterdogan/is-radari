@@ -236,3 +236,72 @@ def test_linkedin_apply_type():
     _, easy = linkedin.parse_detail((FIX / "linkedin_easyapply.html").read_text(encoding="utf-8"))
     _, off = linkedin.parse_detail((FIX / "linkedin_offsite.html").read_text(encoding="utf-8"))
     assert easy["apply"] == "easy" and off["apply"] == "offsite"
+
+
+# ---------------------------------------------------------------- 2026-12-27: more company sites
+def fixture(name):
+    return (FIX / name).read_text(encoding="utf-8")
+
+
+def test_tusas_list_and_detail():
+    jobs = portals.parse_tusas_list(fixture("tusas_list.html"))
+    assert len(jobs) == 5 and jobs[0].title == "Genel Başvuru - Mühendis"
+    assert jobs[0].location == "Ankara, Türkiye" and jobs[0].extra["deadline"] == "2026-12-31"
+    text = portals.parse_tusas_detail(fixture("tusas_detail.html"))
+    assert text.startswith("Sen?") and "İspanyolca" in text and "İletişime Geçin" not in text
+
+
+def test_successfactors_list_keeps_only_the_country_and_reads_the_date():
+    html = fixture("successfactors_list.html")
+    jobs = portals.parse_sf_list(html, "https://jobs.avl.com", "AVL", "TR")
+    assert len(jobs) == 11 and jobs[0].location == "Istanbul, Türkiye" and jobs[0].url.startswith("https://jobs.avl.com/job/")
+    assert portals.parse_sf_list(html, "https://jobs.avl.com", "AVL", "DE") == []
+    text, posted = portals.parse_sf_detail(fixture("successfactors_detail.html"))
+    assert "NVH" in text and posted == "2026-12-25"
+
+
+class WorkdayFetcher:
+    """Total only on the first page, as the real API answers; `fail` = request numbers that are refused."""
+    def __init__(self, total=45, fail=()):
+        self.total, self.fail, self.n = total, set(fail), 0
+
+    def post(self, url, json=None, headers=None):
+        self.n += 1
+        if self.n in self.fail:
+            return None
+        o = json["offset"]
+        items = [{"title": f"T{i}", "externalPath": f"/job/x_{i}", "locationsText": "Istanbul, Turkey"} for i in range(o, min(o + 20, self.total))]
+        return SimpleNamespace(json=lambda: {"total": self.total if o == 0 else 0, "jobPostings": items})
+
+    def get(self, url, headers=None):
+        return None
+
+
+WD = {"tenants": [{"tenant": "a", "wd": "wd1", "site": "s", "company": "A", "search": ["Turkey"]}]}
+
+
+def test_workday_reads_every_page_and_retries_a_refused_tenant(monkeypatch):
+    monkeypatch.setattr(ats.time, "sleep", lambda s: None)
+    assert len(ats.fetch_workday(WD, WorkdayFetcher())) == 45
+    assert len(ats.fetch_workday(WD, WorkdayFetcher(fail=[2]))) == 45      # second round is complete
+    assert ats.fetch_workday(WD, WorkdayFetcher(fail=[2, 4])) == []        # never half a list
+
+
+def test_company_page_replaces_the_linkedin_link_but_keeps_the_id(tmp_path):
+    store = pipeline.Store(tmp_path)
+    li = Job("linkedin", "1", "NVH Attribute Engineer", "AVL Türkiye Araştırma ve Mühendislik", "Istanbul, Türkiye", "https://linkedin.com/jobs/view/1",
+             extra={"apply": "easy"})
+    store.add(li)
+    site = Job("successfactors", "avl-9", "NVH Attribute Engineer", "AVL", "Istanbul, Türkiye", "https://jobs.avl.com/job/9", description="long text")
+    assert li.easy_apply
+    new, _ = pipeline.split_new(store, [site], "2026-12-28T00:00:00+00:00")
+    assert new == [] and li.url == site.url and not li.easy_apply
+    elsewhere = Job("successfactors", "avl-10", "NVH Attribute Engineer", "AVL", "Graz, AT", "https://jobs.avl.com/job/10")
+    assert len(pipeline.split_new(store, [elsewhere], "2026-12-28T00:00:00+00:00")[0]) == 1
+
+
+def test_company_version_wins_when_both_are_new(tmp_path):
+    li = Job("linkedin", "2", "CAE Engineer", "ZF Group", "Gebze, Türkiye", "https://linkedin.com/jobs/view/2")
+    site = Job("successfactors", "zf-2", "CAE Engineer", "ZF", "Gebze, 41, Türkiye", "https://jobs.zf.com/job/2")
+    new, _ = pipeline.split_new(pipeline.Store(tmp_path), [li, site], "2026-12-28T00:00:00+00:00")
+    assert [j.id for j in new] == ["successfactors:zf-2"]

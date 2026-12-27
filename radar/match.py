@@ -138,7 +138,7 @@ def permit_status(job: Job) -> str:
 # company's own page: LinkedIn hides the real target behind a login-only redirect ("" = resolved at apply time).
 APPLY_KIND = (
     ("kolay", r"smartrecruiters\.com|greenhouse\.io|lever\.co|ashbyhq\.com|bamboohr\.com|workable\.com|hrpeak|recruitee\.com|personio\.|teamtailor"),
-    ("hesap", r"myworkdayjobs\.com|oraclecloud\.com|successfactors|jobs\.siemens|icims\.com|taleo|careers\.[a-z-]+\.com/.*apply|baykar|kariyer"),
+    ("hesap", r"myworkdayjobs\.com|jobs\.(avl|zf|festo)\.com|oraclecloud\.com|successfactors|jobs\.siemens|icims\.com|taleo|careers\.[a-z-]+\.com/.*apply|baykar|kariyer"),
 )
 
 

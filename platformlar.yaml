@@ -72,6 +72,17 @@ baykar:
   not: Girişsiz, robots.txt izin veriyor.
   islem: { ilan_okuma: ALLOWED }
 
+tusas:
+  tarih: 2026-12-27
+  kaynak: https://kariyer.tusas.com/robots.txt
+  not: Girişsiz, robots.txt izin veriyor.
+  islem: { ilan_okuma: ALLOWED }
+
+successfactors:
+  tarih: 2026-12-27
+  not: Şirketlerin herkese açık kariyer sayfaları (AVL, ZF, Festo), girişsiz. Üçünün de robots.txt'i izin veriyor.
+  islem: { ilan_okuma: ALLOWED }
+
 youthall:
   site: youthall.com
   tarih: 2026-12-27
