@@ -117,6 +117,17 @@ def employers_address(company: str, url: str, titles: list[str]) -> bool:
     return _is_name(registered, company)
 
 
+# LinkedIn's Turkish pages write places the way the company's own page does not
+PLACES = {"munih": ("munich", "munchen"), "kolonya": ("cologne", "koln"), "irlanda": ("ireland",), "almanya": ("germany", "deutschland")}
+
+
+def towns(location: str) -> set[str]:
+    """Spellings of the ad's town a page may use. An empty location matches any page."""
+    town = _norm(location.split(",")[0])
+    town = re.sub(r"\bcounty\b|\bkontlugu\b", "", town).strip()
+    return {town, *PLACES.get(town, ())}
+
+
 def check(job: Job, url: str, fetcher: Fetcher | None = None) -> str:
     """Why this page cannot stand in for the ad, or "" when it can."""
     parts = urlsplit(url or "")
@@ -134,8 +145,7 @@ def check(job: Job, url: str, fetcher: Fetcher | None = None) -> str:
     where = _norm(f"{parts.hostname} {unquote(parts.path)} {text}")
     if not employers_address(job.company, url, titles):
         return "adres şirketin kendi sitesi ya da başvuru sistemi hesabı değil"
-    town = _norm(job.location.split(",")[0])
-    if town and town not in where:
+    if not any(t in where for t in towns(job.location)):
         return f"sayfada ilanın yeri geçmiyor ({job.location.split(',')[0]})"
     return ""
 
