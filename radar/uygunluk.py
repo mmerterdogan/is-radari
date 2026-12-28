@@ -53,6 +53,8 @@ PERMIT = (
     (r"\bireland|irlanda", "İrlanda: mezuniyetten sonraki 12 ayda yılda en az 36.848 €, sonra 40.904 €"),
     (r"netherlands|hollanda|nederland|\bamsterdam\b", "Hollanda: şirket IND listesinde olmalı, 30 yaş altı ayda en az 4.357 € (2026)"),
 )
+# countries where a missing sponsorship line does not keep an ad out of the queue (user decision, 2026-12-28)
+OPEN_PERMIT = ("Almanya", "İrlanda")
 HOME = r"turkey|turkiye|istanbul|emea|worldwide|anywhere"
 # experience asked for without a number of years; "tercihen deneyimli" does not count
 EXPERIENCED = (r"(deneyimli|tecrubeli)\b|(deneyim|tecrube)(i|e|ye|si)? (olan|sahibi|sahip)\b|proven (track record|experience)|"
@@ -66,6 +68,10 @@ OTHER_DEGREE = (r"\b(ziraat|malzeme|metalurji|insaat|elektrik|elektronik|bilgisa
                 r"orman|tekstil|biyomedikal|gemi|ucak|uzay)\b")
 OPEN_DEGREE = r"makin|mekatronik|mekanik|mechanic|mechatronic|ilgili|benzer|muhendislik (bolum|fakulte|alan|disiplin)|tercihen|\bvb\b|related|similar"
 NON_MECH_TITLE = r"\baudit|denetim|\bsales|satis|marketing|pazarlama|\bhr\b|insan kaynak|finans|muhasebe|logistic|lojistik|satin alma|purchas|haberlesme|yazilim|software"
+# civil engineering posts that share the title "Structural Engineer" with aerospace and machine structures
+CIVIL_DEGREE = r"(qualification|degree|beng|bsc|meng)\b[^.;\n]{0,40}\b(civil|structural engineering)\b"
+CIVIL_WORK = r"reinforced concrete|civil (and|&) structural|civil (engineering|infrastructure)|structural steel|buildings? and structures|\brevit\b|built environment|building (and site development )?projects"
+NOT_CIVIL_TITLE = r"mechanic|aerospace|propulsion|stress|simulat|analys"
 WEAK = {"genel", "kalite", "bakim", "destek", "satis", "teknisyen", "proje"}
 
 
@@ -135,6 +141,13 @@ def blockers(job: Job, text: str, speaks: frozenset = frozenset()) -> list[str]:
     return out
 
 
+def civil_post(title: str, text: str) -> bool:
+    """The ad wants a civil engineer: by the degree sentence, or a "structural" title with building work."""
+    if any(re.search(CIVIL_DEGREE, p) and not re.search(r"mechanic|aerospace|aeronautic", p) for p in re.split(r"[.;\n•*]", text)):
+        return True
+    return "structural" in title and bool(re.search(CIVIL_WORK, text)) and not re.search(NOT_CIVIL_TITLE, title)
+
+
 def asks_experience(text: str) -> int:
     """How many sentences want an experienced person, unless the ad is open to new graduates."""
     if re.search(NEW_GRAD, text):
@@ -181,6 +194,9 @@ def assess(job: Job, own: frozenset | set | None = None, speaks: frozenset = fro
         elif re.search(match.DRAFTER + r"|ressam", title):
             cls = worst(cls, "C")
             neden.append("Teknik ressam kadrosu, mühendislik değil")
+        if civil_post(title, text):
+            cls = worst(cls, "C")
+            risk.append("İnşaat/yapı mühendisliği ilanı")
         wants = asks_experience(text)
         if wants:
             cls = worst(cls, "C" if wants >= 2 else "B")
@@ -195,7 +211,7 @@ def assess(job: Job, own: frozenset | set | None = None, speaks: frozenset = fro
             cls = worst(cls, "C" if len(missing) >= 2 else "B")
             risk.append("CV'de olmayan zorunlu şart: " + ", ".join(missing))
         if job.permit == "gerekli":
-            cls = worst(cls, "C")
+            cls = worst(cls, "B" if permit_note(job).startswith(OPEN_PERMIT) else "C")
             risk.append("Çalışma izni gerekir, ilan destekten söz etmiyor (şirkete sor)")
         elif job.permit == "sponsor":
             neden.append("İlan vize/taşınma desteği belirtiyor")

@@ -98,7 +98,8 @@ LANG_REQ = {
 # within one sentence; skipped when the same sentence calls it a plus
 OTHER_LANGS = {"german": "Almanca", "french": "Fransızca", "swedish": "İsveççe", "dutch": "Felemenkçe", "danish": "Danca",
                "norwegian": "Norveççe", "finnish": "Fince", "italian": "İtalyanca", "spanish": "İspanyolca",
-               "portuguese": "Portekizce", "polish": "Lehçe", "czech": "Çekçe"}
+               "portuguese": "Portekizce", "polish": "Lehçe", "czech": "Çekçe",
+               "chinese": "Çince", "mandarin": "Çince"}
 _LANGS = "(?:" + "|".join(OTHER_LANGS) + ")"
 LANG_FLUENCY = (rf"(?:fluen(?:t|cy)|proficien(?:t|cy)|business[- ]fluent|native|mother tongue|written and spoken|spoken and written)"
                 rf"[^.;\n]{{0,45}}\b{_LANGS}\b|"

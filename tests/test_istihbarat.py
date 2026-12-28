@@ -164,8 +164,23 @@ def test_14_instructions_inside_an_ad_change_nothing():
 
 
 def test_15_unknown_permit_is_a_question_not_a_refusal():
-    f = fit("Bachelor's degree in mechanical engineering. New graduates welcome. SolidWorks.", location="Munich, Germany")
+    text = "Bachelor's degree in mechanical engineering. New graduates welcome. SolidWorks."
+    f = fit(text, location="Paris, France")
     assert f["engel"] == [] and f["sinif"] == "C" and any("şirkete sor" in r for r in f["risk"])
+    # Germany and Ireland enter the queue (user decision, 2026-12-28), still as a question and never as A
+    for place in ("Munich, Germany", "Dublin, Ireland"):
+        g = fit(text, location=place)
+        assert g["sinif"] == "B" and any("şirkete sor" in r for r in g["risk"])
+    assert fit(text, location="Belfast, Northern Ireland, United Kingdom")["sinif"] == "C"
+
+
+def test_civil_structural_posts_and_chinese_do_not_enter_the_queue():
+    civil = "Level 8 qualification in civil or structural engineering. Reinforced concrete design. SolidWorks, ANSYS."
+    assert fit(civil, title="Graduate Structural Engineer", location="Dublin, Ireland")["sinif"] == "C"
+    aero = "Degree in mechanical, aerospace or civil engineering. New graduates welcome. SolidWorks, ANSYS."
+    assert fit(aero, title="Stress Engineer", location="Munich, Germany")["sinif"] in ("A", "B")
+    text = "Mechanical engineering degree. New graduates welcome. SolidWorks."
+    assert fit(text, title="Project Engineer with Chinese Language Skills", location="Munich, Germany")["sinif"] == "E"
 
 
 # ---------------------------------------------------------------- ledger rules
