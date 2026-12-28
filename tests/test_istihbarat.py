@@ -188,6 +188,12 @@ def test_only_opened_countries_may_be_sent_without_a_sponsorship_line():
         assert uygunluk.permit_open(ad("SolidWorks", title="Mechanical Engineer", location=place)) is ok
 
 
+def test_lever_account_with_a_suffix_is_the_employers_and_a_look_alike_is_not():
+    from radar import sirket_linki
+    assert sirket_linki.employers_address("Hypersonica", "https://jobs.lever.co/hypersonica-prod/1", [])
+    assert not sirket_linki.employers_address("Hypersonica", "https://jobs.lever.co/hypersonica-fake/1", [])
+
+
 # ---------------------------------------------------------------- ledger rules
 def test_missing_ad_text_is_unknown_not_bad():
     j = match.analyze(Job(source="linkedin", native_id="1", title="Mechanical Engineer", company="A", location="Istanbul", url="u"))

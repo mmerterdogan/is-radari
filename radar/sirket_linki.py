@@ -109,7 +109,7 @@ def employers_address(company: str, url: str, titles: list[str]) -> bool:
     if system(TENANT_IN_HOST):
         return _is_name(labels[0], company)
     if system(TENANT_IN_PATH):
-        return any(_is_name(p, company) for p in path[:2])
+        return any(_is_name(re.sub(r"(?i)-(prod|careers|jobs)$", "", p), company) for p in path[:2])   # "hypersonica-prod"
     if system(TENANT_IN_PAGE):                   # the name must stand as a word in the page's own title
         words = set(_norm(" ".join(titles)).split())
         return defter.company_key(company) in words
@@ -127,7 +127,9 @@ def check(job: Job, url: str, fetcher: Fetcher | None = None) -> str:
     titles, text = read_page(url, fetcher or Fetcher(delay=1, retries=1))
     if not titles:
         return "sayfa okunamadı ya da ilan kapalı"
-    if not any(defter.same_title(job.title, c) for t in titles for c in _candidates(t) if c.strip()):
+    # Lever titles its pages "Company - Position": the part after the employer's own name is a candidate too
+    named = [t.split(" - ", 1)[1] for t in titles if " - " in t and _is_name(t.split(" - ", 1)[0], job.company)]
+    if not any(defter.same_title(job.title, c) for t in titles + named for c in _candidates(t) if c.strip()):
         return "sayfadaki pozisyon başlığı farklı"
     where = _norm(f"{parts.hostname} {unquote(parts.path)} {text}")
     if not employers_address(job.company, url, titles):
