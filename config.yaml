@@ -46,13 +46,13 @@ search:
       # 2026-10-28: verimi %5 ve altındaki 8 sorgu (Ar-Ge mühendisi, FEA, Smart Start, bursiyer, mühendis adayı,
       # junior engineer, araştırma görevlisi, AM @ Turkey) ve AM sorguları çıkarıldı (iş hedefi: FEA + tasarım + üretim).
       # ---- Türkiye: geniş başlıklar
-      - { keywords: "makine mühendisi", location: "Turkey", pages: 4 }
-      - { keywords: "mechanical engineer", location: "Turkey", pages: 2 }
-      - { keywords: "tasarım mühendisi", location: "Turkey", pages: 2 }
+      - { keywords: "makine mühendisi", location: "Turkey", pages: 6 }
+      - { keywords: "mechanical engineer", location: "Turkey", pages: 4 }
+      - { keywords: "tasarım mühendisi", location: "Turkey", pages: 3 }
       - { keywords: "tasarım mühendisi SolidWorks", location: "Turkey" }
-      - { keywords: "mechanical design engineer", location: "Turkey" }
+      - { keywords: "mechanical design engineer", location: "Turkey", pages: 3 }
       - { keywords: "Ar-Ge mühendisi yeni mezun", location: "Turkey" }
-      - { keywords: "R&D engineer", location: "Turkey" }
+      - { keywords: "R&D engineer", location: "Turkey", pages: 2 }
       - { keywords: "ürün geliştirme mühendisi", location: "Turkey" }
       - { keywords: "product development engineer", location: "Turkey" }
       # ---- Türkiye: analiz / simülasyon
@@ -62,28 +62,32 @@ search:
       # ---- Türkiye: üretim / test / otomotiv
       - { keywords: "üretim mühendisi", location: "Turkey" }
       - { keywords: "üretim mühendisi yeni mezun", location: "Turkey" }
-      - { keywords: "manufacturing engineer", location: "Turkey" }
+      - { keywords: "manufacturing engineer", location: "Turkey", pages: 3 }
       - { keywords: "proses mühendisi", location: "Turkey" }
       - { keywords: "test mühendisi", location: "Turkey" }
       - { keywords: "validation engineer", location: "Turkey" }
       - { keywords: "otomotiv mühendis", location: "Turkey" }
       # ---- Türkiye: yeni mezun / junior / staj / araştırma
-      - { keywords: "yeni mezun mühendis", location: "Turkey", pages: 3 }
+      - { keywords: "yeni mezun mühendis", location: "Turkey", pages: 4 }
       - { keywords: "stajyer mühendis", location: "Turkey" }
       # ---- Yurt dışı: İngilizce ilan veren ülkeler (deneyim filtresi: 1=staj, 2=giriş, 3=associate)
       #      (AB genelindeki tasarım/FEA aramaları çoğunlukla Fransızca/Almanca ilan getiriyordu)
       - { keywords: "mechanical design engineer", location: "Netherlands", experience: "1,2,3" }
-      - { keywords: "mechanical design engineer", location: "Ireland", experience: "1,2,3" }
+      - { keywords: "mechanical design engineer", location: "Ireland", experience: "1,2,3", pages: 3 }
       - { keywords: "mechanical design engineer", location: "Denmark", experience: "1,2,3" }
       - { keywords: "mechanical design engineer", location: "Sweden", experience: "1,2,3" }
-      - { keywords: "mechanical design engineer", location: "United Kingdom", experience: "1,2,3" }
+      - { keywords: "mechanical design engineer", location: "United Kingdom", experience: "1,2,3", pages: 4 }
       - { keywords: "FEA engineer", location: "Netherlands", experience: "1,2,3" }
       - { keywords: "FEA engineer", location: "United Kingdom", experience: "1,2,3" }
       - { keywords: "FEA engineer", location: "Ireland", experience: "1,2,3" }
       - { keywords: "manufacturing engineer", location: "United Kingdom", experience: "1,2,3" }
       - { keywords: "graduate design engineer", location: "United Kingdom" }
+      # ---- Almanya (2026-12-28: hiç sorgu yoktu. Kuyruk destek belirtmeyen Almanya ilanlarını da alıyor)
+      - { keywords: "mechanical design engineer", location: "Germany", experience: "1,2,3", pages: 3 }
+      - { keywords: "mechanical engineer", location: "Germany", experience: "1,2,3", pages: 3 }
+      - { keywords: "FEA engineer", location: "Germany", experience: "1,2,3", pages: 2 }
       # ---- Yurt dışı: AB geneli, verimli olanlar
-      - { keywords: "graduate mechanical engineer", location: "European Union", pages: 2 }
+      - { keywords: "graduate mechanical engineer", location: "European Union", pages: 4 }
       - { keywords: "R&D mechanical engineer", location: "European Union", experience: "1,2,3" }
       - { keywords: "PhD finite element", location: "European Union" }
 
