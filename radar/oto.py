@@ -108,7 +108,7 @@ def select(jobs: list[Job], applied: set[str], state: dict, dry: bool, limit: in
 
     def eligible(j: Job) -> bool:
         t = tried.get(j.id, {})
-        return (not j.closed and j.category in GOOD and j.permit != "gerekli" and not j.easy_apply
+        return (not j.closed and j.category in GOOD and uygunluk.permit_open(j) and not j.easy_apply
                 and politika.can_apply(j.url, approved=True)
                 and bool(j.url) and (j.first_seen or "") >= cutoff and j.id not in applied
                 and t.get("durum") not in FINAL

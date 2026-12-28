@@ -15,7 +15,7 @@ Kullanıcı şunları açıkça verdi: hesap açmak (e-posta: `cv/ozel/hazir_cev
 
 **Gönderme koşulları** (hepsi sağlanmalı, biri eksikse gönderme, formu hazır bırak ve raporla):
 1. İlanı kullanıcı onayladı, ilan kapanmamış, kategori doğrudan/uygun/stretch.
-2. Yurt dışı ilanda `permit` "gerekli" değil (vize desteği yok + çalışma izni gerekli ilanlara başvurma, listeden geldiyse rapora "izin gerekli, atlandı" yaz). Formda "çalışma izni var mı" sorusuna dürüst cevap ver: yok.
+2. Yurt dışı ilanda `permit` "gerekli" ise (vize desteğinden söz edilmiyor) başvurma, rapora "izin gerekli, atlandı" yaz. İstisna: Almanya ve İrlanda ilanları onaylıysa gönderilir (kullanıcı kararı, 2026-12-28). Formda "çalışma izni var mı" sorusuna dürüst cevap ver: yok.
 3. Zorunlu alanların hepsi `hazir_cevaplar.yaml` / CV'den dolduruldu. Boş kalan zorunlu alan varsa gönderme.
 4. Cevaplar CV ile çelişmiyor, uydurma yok.
 5. Günlük üst sınır: **20 gönderim** (kullanıcı 2026-12-17: 5 idi, arttırılsın dedi; kullanıcı tekrar değiştirmedikçe). Fazlasını hazır bırak.

@@ -164,6 +164,11 @@ def permit_note(job: Job) -> str:
     return next((note for rx, note in PERMIT if re.search(rx, place)), "")
 
 
+def permit_open(job: Job) -> bool:
+    """False for an ad abroad that is silent on sponsorship, unless its country is one the user opened."""
+    return job.permit != "gerekli" or permit_note(job).startswith(OPEN_PERMIT)
+
+
 def assess(job: Job, own: frozenset | set | None = None, speaks: frozenset = frozenset(), proof: bool = False) -> dict:
     """{"sinif", "neden": [...], "engel": [...], "risk": [...], "sartlar": [...]}
 
