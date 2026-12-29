@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-29",
   "kuyruk": [],
   "companies": [
     {
@@ -1126,6 +1126,59 @@
           "eklendi": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "analog-devices",
+      "sirket": "Analog Devices",
+      "ara": "Analog Devices",
+      "match": "^Analog Devices",
+      "neden": "Taramada 4 açık uygun ilan",
+      "sehir": "",
+      "not": "Web aramasında kişi bulunamadı; hesabınla elle ara.",
+      "kisiler": []
+    },
+    {
+      "id": "alstom",
+      "sirket": "Alstom",
+      "ara": "Alstom",
+      "match": "^Alstom",
+      "neden": "Taramada 2 açık uygun ilan",
+      "sehir": "",
+      "not": "",
+      "kisiler": [
+        {
+          "ad": "Onur Özmutaf",
+          "unvan": "Mechanical Design Engineer",
+          "rol": "Mühendis",
+          "derece": "",
+          "linkedin": "https://www.linkedin.com/in/onur-özmutaf-76397a39/",
+          "not": "",
+          "dogrulandi": false,
+          "kaynak": "web",
+          "eklendi": "2026-12-29"
+        },
+        {
+          "ad": "Hüseyin Kılıç",
+          "unvan": "Brake System Design Engineer",
+          "rol": "Mühendis",
+          "derece": "",
+          "linkedin": "https://www.linkedin.com/in/hüseyin-kılıç-8143b4a9/",
+          "not": "",
+          "dogrulandi": false,
+          "kaynak": "web",
+          "eklendi": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "getinge",
+      "sirket": "Getinge",
+      "ara": "Getinge",
+      "match": "^Getinge",
+      "neden": "Taramada 2 açık uygun ilan",
+      "sehir": "",
+      "not": "Web aramasında kişi bulunamadı; hesabınla elle ara.",
+      "kisiler": []
     }
   ],
   "mentorlar": [
@@ -1298,6 +1351,15 @@
       "link": "https://www.tudelft.nl/en/ide/about-ide/people/wu-j",
       "neden": "Eklemeli imalat için topoloji optimizasyonu ve hesaplamalı tasarım, parametrik tasarım ve ML odaklı tez fikri ile PhD hedefine uyuyor.",
       "ulke": "Yurt dışı"
+    },
+    {
+      "ad": "Bülent Yardımoğlu",
+      "unvan": "Prof. Dr.",
+      "kurum": "Hasan Kalyoncu Üniversitesi",
+      "alan": "Sonlu elemanlar yöntemi, dönen eğri eksenli çubukların titreşimi, dinamik stabilite",
+      "link": "https://mf.hku.edu.tr/wp-content/uploads/2021/07/Prof.-Dr.-Bulent-Yardimoglu-CV.pdf",
+      "neden": "Yapısal dinamik ve sonlu elemanlar alanında Türkiye'de yüksek lisans tezi ve danışmanlık için yakın bir isim.",
+      "ulke": "Türkiye"
     }
   ]
 }
