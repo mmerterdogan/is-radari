@@ -109,3 +109,14 @@ test('/temas suggests connection requests only, never a message text', async () 
   await run(next.args);
   assert.equal(next.sent.length, 1);
 });
+
+test('academic dates and eligibility', async () => {
+  const item = (baslik, extra) => ({ baslik, link: 'https://x/a', kategori: 'Burs ve program', uygunluk: 'Uygun', resmi: true, sartlar_liste: [{ tur: 'zorunlu', alan: 'ingilizce', deger: 'B2' }], ...extra });
+  const akademik = { items: [item('Geçmiş', { son_basvuru: '2026-01-01' }), item('Yakın', { son_basvuru: '2027-01-15' }),
+    item('Ortalama ister', { son_basvuru: '2027-01-10', sartlar_liste: [{ tur: 'zorunlu', alan: 'gno_lisans', deger: 3 }] })] };
+  const w = world([text('/tarihler'), text('/uygun')], { 'ozet.json': { ...digest([]), aday: { gno_lisans: 2.95, ingilizce: 'B2' } }, 'bot.json': seen });
+  await run({ ...w.args, akademik });
+  const [dates, fit] = w.sent.map(([, m]) => m.text);
+  assert.ok(dates.includes('Yakın') && dates.includes('Ortalama ister') && !dates.includes('Geçmiş'));
+  assert.ok(fit.includes('Yakın') && !fit.includes('Ortalama ister'));
+});

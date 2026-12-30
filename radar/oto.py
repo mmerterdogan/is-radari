@@ -24,6 +24,8 @@ from datetime import datetime, timedelta, timezone
 from html import escape
 from pathlib import Path
 
+import yaml
+
 from . import cevap, cvfark, cvgen, cvkontrol, defter, islem, kariyer, mod, notify, politika, sirket_linki, takvim, temas, uygunluk, uzak, tarayici
 from .http import Fetcher
 from .models import Job, _norm
@@ -488,6 +490,16 @@ def contact_list() -> list[dict]:
         return []
 
 
+def candidate_profile() -> dict | None:
+    """Grades and scores for the bot's eligibility answer. Lives in cv/ozel and the private state repo only."""
+    path = ROOT / "cv" / "ozel" / "aday.yaml"
+    try:
+        return yaml.safe_load(path.read_text(encoding="utf-8")) if path.exists() else None
+    except (OSError, yaml.YAMLError):
+        log.exception("candidate profile unreadable")
+        return None
+
+
 def digest(queue: list[Job], hand: list[tuple[Job, str]], fit: dict[str, dict], state: dict) -> dict:
     """What the bot may show. Goes to the private repo only."""
     now, content = datetime.now(), cvgen.load_private()
@@ -508,6 +520,7 @@ def digest(queue: list[Job], hand: list[tuple[Job, str]], fit: dict[str, dict], 
                                 for a in sorted(sent, key=lambda a: last(a)["tarih"], reverse=True)[:10]]},
             "adim": sorted(steps, key=lambda s: s["zaman"] or s["tarih"], reverse=True)[:10],
             "temas": contact_list(),
+            "aday": candidate_profile(),
             "rapor": {"olgun": k["olgun"], "gorusme": k["gorusme"], "bekleyen": k["bekleyen"], "ust": round(100 * k["ust"], 1)}}
 
 

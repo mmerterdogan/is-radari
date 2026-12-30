@@ -1,11 +1,16 @@
 // One round: read commands and button presses, record them, then send a new approval list if there is one.
+import { readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { openStore, telegram } from './lib.mjs';
 import { command, press, pressAll, prune, approvalMessages, waiting, COMMANDS, esc } from './commands.mjs';
 
 export const istNow = (d = new Date()) => new Date(d.getTime() + 3 * 36e5).toISOString().slice(0, 16); // same clock as radar/uzak.py
 
-export async function run({ tg, store, chatId, date = new Date() }) {
+const published = () => {
+  try { return JSON.parse(readFileSync(new URL('../site/akademik.json', import.meta.url), 'utf8')); } catch { return { items: [] }; }
+};
+
+export async function run({ tg, store, chatId, date = new Date(), akademik = published() }) {
   const now = istNow(date);
   const updates = await tg.call('getUpdates', { timeout: 0, allowed_updates: ['message', 'callback_query'] });
   const confirm = async () => { if (updates.length) await tg.call('getUpdates', { offset: updates.at(-1).update_id + 1, limit: 1, timeout: 0 }); };
@@ -17,7 +22,7 @@ export async function run({ tg, store, chatId, date = new Date() }) {
   const [digest, saved, bot] = await Promise.all([store.read('ozet.json', null), store.read('istekler.json', null), store.read('bot.json', null)]);
   const requests = { dur: null, cevaplar: {}, ...saved };
   const before = JSON.stringify(requests);
-  const ctx = { digest, requests, now };
+  const ctx = { digest, requests, now, akademik };
   const after = []; // what to show once the answers are safely stored
   let handled = 0;
 
@@ -58,12 +63,12 @@ export async function run({ tg, store, chatId, date = new Date() }) {
     }
     next.ozet = digest.zaman;
   }
-  if (!bot?.komut) {
+  if (bot?.komut !== COMMANDS.length) {   // send the menu again when a command was added
     await tg.call('setMyCommands', { commands: COMMANDS.map(([c, description]) => ({ command: c, description })) });
-    next.komut = true;
+    next.komut = COMMANDS.length;
   }
   // the heartbeat only needs to be hourly; fewer commits in the state repo
-  if (next.ozet !== bot?.ozet || !bot?.komut || Date.parse(bot.son) < date.getTime() - 36e5) await store.write('bot.json', next);
+  if (next.ozet !== bot?.ozet || next.komut !== bot?.komut || Date.parse(bot.son) < date.getTime() - 36e5) await store.write('bot.json', next);
   return { updates: updates.length, handled, notified };
 }
 

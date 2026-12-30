@@ -1,7 +1,10 @@
 // Commands and button presses -> messages and requests. No I/O here.
 // The bot only records what was pressed. radar/uzak.py checks every code again before anything is submitted.
+import { assess, nextDeadline, STATUS } from '../site/js/uygun.js';
+
 export const COMMANDS = [
   ['bugun', 'Bugünün özeti'], ['onay', 'Onayını bekleyen ilanlar'], ['basvurular', 'Son başvurular'],
+  ['tarihler', 'Akademik son tarihler'], ['uygun', 'Uygun olabileceğin burs ve programlar'],
   ['temas', 'Bağlantı isteği önerileri'], ['mulakat', 'Test, video ve görüşmeler'], ['rapor', 'Görüşme oranı'], ['dur', 'Her şeyi durdur'], ['devam', 'Durdurmayı kaldır'],
 ];
 
@@ -45,6 +48,26 @@ export function contactMessages({ digest, requests }) {
     { text: '✓ İstek attım', callback_data: `y:${t.kod}` }]]));
 }
 
+const APPLY = ['Yüksek lisans programı', 'Doktora', 'Burs ve program', 'Araştırma ve bursiyer'];
+
+/** Open things one applies to, nearest date first. */
+const dated = ({ akademik, now }) => (akademik?.items ?? []).filter((x) => APPLY.includes(x.kategori))
+  .map((x) => ({ x, next: nextDeadline(x, now.slice(0, 10)) })).filter((r) => r.next)
+  .sort((a, b) => a.next.tarih.localeCompare(b.next.tarih));
+
+const academicLine = ({ x, next }) => `• <b>${next.tarih.slice(8)}.${next.tarih.slice(5, 7)}</b>${x.tarih_tahmini ? ' (yıl teyitsiz)' : ''} <a href="${esc(x.link)}">${esc(String(x.baslik).slice(0, 80))}</a>`;
+
+function academicMessage(name, ctx) {
+  if (name === 'tarihler') {
+    const rows = dated(ctx).filter((r) => r.x.uygunluk !== 'Stretch').slice(0, 12);
+    return say(rows.length ? `<b>Akademik son tarihler</b>\n${rows.map(academicLine).join('\n')}` : 'Tarihi belli açık bir fırsat yok.');
+  }
+  const profile = ctx.digest?.aday;
+  if (!profile) return say('Profilin henüz gelmedi. Bilgisayarındaki günlük koşudan sonra çalışır.');
+  const rows = dated(ctx).map((r) => ({ ...r, a: assess(r.x, profile) })).filter((r) => r.a.durum === 'uygun' || r.a.durum === 'kosullu').slice(0, 10);
+  return say(rows.length ? `<b>Uygun olabileceklerin</b>\n${rows.map((r) => `${academicLine(r)}\n${esc(STATUS[r.a.durum])}${r.a.eksik.length ? `: ${esc(r.a.eksik.join(', ').slice(0, 160))}` : ''}`).join('\n\n')}\n\n<i>Şartları başvurmadan önce sayfadan kontrol et.</i>` : 'Tarihi belli, uygun görünen bir fırsat yok. Sitedeki listede tarihsiz olanlar da var.');
+}
+
 export function command(text, ctx) {
   const { digest, requests, now } = ctx;
   const name = text.trim().split(/\s+/)[0].toLocaleLowerCase('tr').replace(/^\//, '').split('@')[0]
@@ -60,6 +83,7 @@ export function command(text, ctx) {
   }
   if (name === 'start' || name === 'yardim' || name === 'help') return [help()];
   if (!COMMANDS.some(([c]) => c === name)) return [say('Bu komutu bilmiyorum. /yardim yazarak listeyi görebilirsin.')];
+  if (name === 'tarihler' || name === 'uygun') return [academicMessage(name, ctx)];
   if (!digest) return [say('Bilgisayarındaki günlük koşu henüz veri göndermedi.')];
 
   const asOf = `\n\n<i>Veri: ${esc(digest.zaman.replace('T', ' '))}${requests.dur ? ', sistem durdurulmuş' : ''}</i>`;
