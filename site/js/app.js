@@ -3,6 +3,7 @@
 // Your tracker (stages, notes, manual jobs, letters) lives in `S`, saved in this browser only
 // (move it between devices with the backup export / import in Settings).
 import { EMPTY, mergeState } from "./merge.js";
+import { createAcademic } from "./akademik.js";
 
 const LS_STATE = "radar-state-v2";
 const LS_FILTERS = "radar-filters-v2";   // v2: new "belirsiz" category and "closed" filter
@@ -289,7 +290,7 @@ function render() {
     list.innerHTML = queueView(pool);
   } else if (view === "akademik") {
     $("#count").textContent = "";
-    list.innerHTML = academicView();
+    list.innerHTML = academic.view($("#q").value);
   } else if (view === "isealimci") {
     $("#count").textContent = "";
     list.innerHTML = recruiterView();
@@ -328,10 +329,7 @@ function render() {
   if (REC && !REC.error) $("#mode-isealimci").textContent =
     `(${(REC.companies || []).length + (REC.mentorlar || []).length + (REC.hocalar || []).length})`;
   $("#mode-isler").textContent = `(${scan.filter((j) => ["dogrudan", "uygun"].includes(j.category)).length})`;
-  if (ACAD && !ACAD.error) {
-    const t = today();
-    $("#mode-firsatlar").textContent = `(${(ACAD.items || []).filter((o) => !o.son_basvuru || o.son_basvuru >= t).length})`;
-  }
+  if (academic.count() !== null) $("#mode-firsatlar").textContent = `(${academic.count()})`;
   $("#filters").hidden = $("#sort").hidden = view !== "jobs";   // tracker views only use the search box
   if (openCardId && dlg().open && $("#dlg-body .card2")) {
     const j = pool.find((x) => x.id === openCardId);
@@ -428,67 +426,8 @@ function claudeQueueText(jobs) {
     ...jobs.map((j, i) => `${i + 1}. ${j.title} - ${j.company} | id: ${j.id} | ${j.url}`)].join("\n");
 }
 
-// ------------------------------------------------------------------ academic opportunities
-// akademik.json is written weekly by the "Akademik fırsat takibi" cloud routine (research internships,
-// summer schools, MSc-period grants, conferences, early PhD tracking). Status lives in S.entries as "akademik:<id>".
-let ACAD = null;            // null = not loaded yet
-let acadShowPast = false;
-let acadSub = "";           // "" = all categories
-const ACAD_CATS = ["Burs ve program", "Araştırma ve bursiyer", "Eğitim ve sertifika", "Etkinlik ve yarışma", "Yayın ve bildiri"];
-const ACAD_GROUPS = ["Genel burs ve programlar", "Modelleme, simülasyon ve yapay zekâ", "Hesaplamalı mekanik, tasarım ve optimizasyon",
-  "Havacılık, uzay ve motor", "Robotik, mekatronik ve kontrol", "Üretim, malzeme, enerji ve akışkan"];
-const ACAD_STAGES = [["", "Durum…"], ["kaydedildi", "⭐ Kaydedildi"], ["basvuruldu", "📨 Başvuruldu"], ["gizli", "🙈 İlgilenmiyorum"]];
-const ACAD_FIT = { "Çok uygun": "dogrudan", "Uygun": "uygun", "Stretch": "stretch" };
-
-async function loadAcademic() {
-  try { ACAD = await (await fetch("akademik.json", { cache: "no-store" })).json(); }
-  catch { ACAD = { items: [], error: true }; }
-  render();   // also fills the opportunity count on the "Akademik fırsatlar" tab
-}
-
-function acadCard(o) {
-  const key = `akademik:${o.id}`;
-  const st = entry(key).stage || "";
-  const left = o.son_basvuru ? daysAgo(o.son_basvuru) * -1 : null;
-  const due = o.son_basvuru ? `<span class="${left !== null && left <= 14 ? "soon" : ""}">⏳ ${esc(fmtDate(o.son_basvuru))}${left !== null && left >= 0 ? ` (${left} gün)` : ""}</span>`
-    : `<span>⏳ ${esc(o.son_basvuru_metin || "Tarih belirtilmemiş")}</span>`;
-  return `<article class="qrow ${st === "gizli" ? "hidden-job" : ""}" data-acad="${esc(key)}">
-    <div class="qmain">
-      <a class="title" href="${esc(o.link)}" target="_blank" rel="noopener">${esc(o.baslik)}</a>
-      <div class="company">${esc(o.kurum || "")}${o.ulke ? " · " + esc(o.ulke) : ""} · <span class="badge ${ACAD_FIT[o.uygunluk] || ""}">${esc(o.uygunluk || "")}</span>
-        · ${esc(o.tur || "")}${o.alan ? " · " + esc(o.alan) : ""} · ${due}</div>
-      ${o.sartlar ? `<div class="hint">📋 ${esc(o.sartlar)}</div>` : ""}
-      ${o.gerekce ? `<div class="hint">💡 ${esc(o.gerekce)}</div>` : ""}
-      <div class="actions"><a class="btn primary" href="${esc(o.link)}" target="_blank" rel="noopener">Sayfayı aç</a>
-        <select data-acad-stage="${esc(key)}" aria-label="Durum">${ACAD_STAGES.map(([v, l]) => `<option value="${v}" ${v === st ? "selected" : ""}>${l}</option>`).join("")}</select>
-        ${o.son_basvuru && left >= 0 ? `<button class="btn" data-acad-ics="${esc(o.id)}">Takvime ekle</button>` : ""}</div>
-    </div></article>`;
-}
-
-function academicView() {
-  if (!ACAD) { loadAcademic(); return `<div class="empty">Yükleniyor…</div>`; }
-  if (ACAD.error) return `<div class="empty">Akademik fırsatlar yüklenemedi (akademik.json).</div>`;
-  const q = $("#q").value.trim().toLocaleLowerCase("tr");
-  const t = today();
-  const open = (ACAD.items || []).filter((o) => acadShowPast || !o.son_basvuru || o.son_basvuru >= t);
-  const items = open.filter((o) => (!acadSub || o.kategori === acadSub)
-    && (!q || [o.baslik, o.kurum, o.ulke, o.tur, o.alan, o.alan_grubu, o.sartlar].join(" ").toLocaleLowerCase("tr").includes(q)));
-  const byDeadline = (a, b) => (a.son_basvuru || "9999").localeCompare(b.son_basvuru || "9999");
-  const later = (o) => String(o.zamanlama || "").includes("2028");
-  const now = items.filter((o) => !later(o));
-  const groups = [...ACAD_GROUPS, "Diğer"]
-    .map((g) => [g, now.filter((o) => (ACAD_GROUPS.includes(o.alan_grubu) ? o.alan_grubu : "Diğer") === g)])
-    .concat([["YL sonrası (2028+) - erken takip", items.filter(later)]]);
-  const past = (ACAD.items || []).filter((o) => o.son_basvuru && o.son_basvuru < t).length;
-  const nav = `<div class="chips recsub">${["", ...ACAD_CATS].map((c) =>
-    `<button class="chip" data-acadsub="${esc(c)}" aria-pressed="${c === acadSub}">${esc(c || "Tümü")} (${c ? open.filter((o) => o.kategori === c).length : open.length})</button>`).join("")}</div>`;
-  const head = `<div class="qhead"><b>Gelişim ve akademik fırsatlar</b> <span class="hint">· burs, araştırma, eğitim, yarışma, bildiri.
-    Her perşembe güncellenir${ACAD.updated ? ` (son: ${esc(fmtDate(ACAD.updated))})` : ""}.</span>${nav}
-    ${past ? `<div class="actions"><button class="btn link" data-acad-past>${acadShowPast ? "Süresi geçenleri gizle" : `Süresi geçen ${past} fırsatı göster`}</button></div>` : ""}</div>`;
-  const body = groups.filter(([, g]) => g.length).map(([title, g]) =>
-    `<div class="group">${esc(title)} (${g.length})</div>${g.sort(byDeadline).map(acadCard).join("")}`).join("");
-  return head + (body || `<div class="empty">Bu seçimde fırsat yok.</div>`);
-}
+// ------------------------------------------------------------------ academic opportunities (js/akademik.js)
+const academic = createAcademic({ esc, entry, fmtDate, today, addDays, icsFile, icsEvent, ls, render });
 
 // ------------------------------------------------------------------ recruiters
 // isealimci.json is curated by hand in Claude sessions (LinkedIn people search with Mert's own account,
@@ -511,14 +450,27 @@ function openJobsOf(c) {   // fitting, still-open scanned jobs of this company
   return (DATA.jobs || []).filter((j) => !j.closed && ["dogrudan", "uygun", "stretch"].includes(j.category) && re.test(j.company || ""));
 }
 
+// Whether the person still works there is only known if someone looked. The user's own look wins over the file.
+const CHECK_DAYS = 180;
+function personFresh(p) {
+  const e = entry(kisiKey(p));
+  if (e.check === "yok") return { left: true, text: `ayrılmış (${fmtDate(e.checked)})` };
+  const day = [e.check === "var" ? e.checked : "", p.kontrol || ""].sort().pop();
+  return { left: false, text: day && daysAgo(day) <= CHECK_DAYS ? `güncel: ${fmtDate(day)}` : "güncelliği bilinmiyor" };
+}
+const checkButtons = (key) => `<button class="btn link" data-kisi-check="var" data-key="${esc(key)}">Hâlâ orada</button>
+    <button class="btn link" data-kisi-check="yok" data-key="${esc(key)}">Ayrılmış</button>`;
+
 function personRow(p) {
   const key = kisiKey(p);
   const st = entry(key).stage || "";
-  return `<div class="krow ${st === "gizli" ? "hidden-job" : ""}">
+  const f = personFresh(p);
+  return `<div class="krow ${st === "gizli" || f.left ? "hidden-job" : ""}">
     <a href="${esc(p.linkedin)}" target="_blank" rel="noopener">${esc(p.ad)}</a>
     <span class="badge">${esc(p.rol || "")}</span>
     ${p.dogrulandi === false ? `<span class="badge belirsiz" title="Web aramasından otomatik eklendi; unvan ve şirket eski olabilir">doğrulanmadı</span>` : ""}
-    <span class="hint">${esc(p.unvan || "")}${p.derece ? ` · ${esc(p.derece)}. derece` : ""}${p.not ? ` · ${esc(p.not)}` : ""}</span>
+    <span class="hint">${esc(p.unvan || "")}${p.derece ? ` · ${esc(p.derece)}. derece` : ""}${p.not ? ` · ${esc(p.not)}` : ""} · ${esc(f.text)}</span>
+    ${checkButtons(key)}
     <select data-kisi-stage="${esc(key)}" aria-label="İletişim durumu">${REC_STAGES.map(([v, l]) => `<option value="${v}" ${v === st ? "selected" : ""}>${l}</option>`).join("")}</select>
   </div>`;
 }
@@ -549,7 +501,7 @@ const visDone = (id) => { const d = entry(`gorunurluk:${id}`).done; return d && 
 function weeklyPeople() {
   const rank = (p) => (p.rol === "İşe alım" ? 0 : p.rol === "Yönetici" ? 1 : 2) + (p.dogrulandi === false ? 0.5 : 0);
   return (REC.companies || []).map((c) => {
-    const p = (c.kisiler || []).filter((x) => !entry(kisiKey(x)).stage).sort((a, b) => rank(a) - rank(b))[0];
+    const p = (c.kisiler || []).filter((x) => !entry(kisiKey(x)).stage && !personFresh(x).left).sort((a, b) => rank(a) - rank(b))[0];
     return p && { c, p, n: openJobsOf(c).length };
   }).filter(Boolean).sort((a, b) => Math.sign(b.n) - Math.sign(a.n) || rank(a.p) - rank(b.p) || b.n - a.n);
 }
@@ -1183,13 +1135,8 @@ document.addEventListener("click", async (ev) => {
   if (t.matches?.(".seg button")) { view = t.dataset.view; render(); return; }
   if (t.matches?.(".modes button")) { view = { firsatlar: "akademik", isealimci: "isealimci" }[t.dataset.mode] || jobView; render(); return; }
   if (t.dataset?.recsub) { recSub = t.dataset.recsub; render(); return; }
-  if (t.dataset?.acadsub !== undefined) { acadSub = t.dataset.acadsub; render(); return; }
-  if (t.dataset?.acadIcs) {
-    const o = (ACAD.items || []).find((x) => x.id === t.dataset.acadIcs);
-    icsFile(`son-basvuru-${o.id}.ics`, icsEvent({ uid: `${o.id}@is-radari`, allDay: true, start: o.son_basvuru,
-      title: `Son başvuru: ${o.baslik}`, desc: o.link }));
-    return;
-  }
+  if (academic.click(t)) return;
+  if (t.dataset?.kisiCheck) { saveEntry(t.dataset.key, { check: t.dataset.kisiCheck, checked: today() }); render(); return; }
   if (t.dataset?.go) { view = t.dataset.go; render(); window.scrollTo({ top: $(".bar").offsetTop, behavior: "smooth" }); return; }
   if (t.dataset?.catOnly) {
     const only = F.cats.length === 1 && F.cats[0] === t.dataset.catOnly;
@@ -1244,7 +1191,6 @@ document.addEventListener("click", async (ev) => {
     return generateLetter(j);
   }
   if (t.hasAttribute?.("data-queue-more")) { queueExtra += 5; render(); return; }
-  if (t.hasAttribute?.("data-acad-past")) { acadShowPast = !acadShowPast; render(); return; }
   if (t.hasAttribute?.("data-queue-claude")) {
     const jobs = todayQueue(allJobs(), queueExtra).todo.filter((j) => j.apply !== "easy" && j.url);
     try { await navigator.clipboard.writeText(claudeQueueText(jobs)); toast(`${jobs.length} ilan kopyalandı ✓ - Claude Code'a yapıştır`); }
@@ -1333,6 +1279,7 @@ document.addEventListener("click", async (ev) => {
 
 document.addEventListener("change", async (ev) => {
   const t = ev.target;
+  if (academic.change(t)) return;
   if (t.dataset?.act === "interview_at") {
     saveEntry(t.closest("[data-id]").dataset.id, { interview_at: t.value });
     render();
@@ -1465,7 +1412,7 @@ async function boot() {
   renderSkills();
   renderCompanies();
   render();
-  loadAcademic();
+  academic.load();
   loadRecruiters();
   loadMarket();
 }

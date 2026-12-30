@@ -82,7 +82,7 @@ def rank(p: dict) -> float:
 
 def step(p: dict) -> str | None:
     """"ilk" if a connection request makes sense. Not for people the user already knows or is connected to."""
-    if p.get("gecmis") or p.get("bag") or p.get("derece") == "1" or not p.get("linkedin"):
+    if p.get("gecmis") or p.get("bag") or p.get("derece") == "1" or p.get("ayrildi") or not p.get("linkedin"):
         return None
     return "ilk"
 
@@ -179,6 +179,8 @@ def import_backup(book: dict, everyone: dict[str, dict], entries: dict) -> int:
     for k, e in entries.items():
         key = unquote(k[5:]).lower() if k.startswith("kisi:") else ""
         what = {"istek": "ilk", "baglandi": "ilk", "yazistik": "cevap", "gizli": "istemedi"}.get(e.get("stage"))
+        if key in everyone and e.get("check") == "yok":
+            book["kisiler"].setdefault(key, {k: everyone[key].get(k, "") for k in ("ad", "sirket")})["ayrildi"] = True
         if key in everyone and what and not everyone[key].get("gecmis"):
             note(book, everyone, key, what, (e.get("updated") or datetime.now().isoformat())[:10])
             n += 1

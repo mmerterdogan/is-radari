@@ -834,6 +834,9 @@ def main(argv=None) -> int:
     z.add_argument("platform", nargs="?")
     z.add_argument("--al", action="store_true", help="use one page view of today's allowance (waits for the gap)")
     z.add_argument("--dur", action="store_true", help="no more page views today (login or security check appeared)")
+    ak = sub.add_parser("akademik", help="site/akademik.json: check it, or merge new records into it")
+    ak.add_argument("islem", choices=["denetle", "ekle"])
+    ak.add_argument("dosyalar", nargs="*", help='{"items": [...]} files for "ekle"')
     args = p.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s", datefmt="%H:%M:%S")
     if hasattr(sys.stdout, "reconfigure"):
@@ -857,6 +860,9 @@ def main(argv=None) -> int:
     if args.cmd == "rapor":
         from . import haftalik
         return haftalik.run_cli(args)
+    if args.cmd == "akademik":
+        from . import akademik
+        return akademik.run_cli(args)
     if args.cmd == "teklif":
         from . import teklif
         return teklif.run_cli(args)

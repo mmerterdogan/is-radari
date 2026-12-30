@@ -73,6 +73,14 @@ def test_queue_not_already_listed():
         assert k["sirket"].lower() not in listed, k["sirket"]
 
 
+
+def test_check_dates():
+    for c in load()["companies"]:
+        for p in c.get("kisiler", []):
+            day = p.get("kontrol", "")
+            assert not day or re.fullmatch(r"\d{4}-\d{2}-\d{2}", day), (p["ad"], day)
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):
