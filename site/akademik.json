@@ -3433,6 +3433,1861 @@
    "kontrol": "2026-12-30",
    "id": "580c4b767a34",
    "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "MIT Mechanical Engineering PhD",
+   "kurum": "MIT",
+   "ulke": "ABD",
+   "kategori": "Doktora",
+   "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon",
+   "tur": "Doktora programı",
+   "alan": "Makine mühendisliği",
+   "hedef": "doktora",
+   "uygunluk": "Stretch",
+   "gerekce": "Tasarım, hesaplamalı mekanik ve imalat için hedef program.",
+   "link": "https://oge.mit.edu/programs/mechanical-engineering",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "geçen döngü 1 Aralık",
+   "baslangic": "",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": ""
+   },
+   "basvuru_ucreti": "90 USD",
+   "zorunlu_hizmet": "",
+   "sartlar": "Son başvuru 1 Aralık 23:59 ET (sayfada yıl yok). GRE kabul edilmiyor. IELTS 7, TOEFL iBT 100 (yeni ölçekte 5), DET 135. Başvuru ücreti 90 USD.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "ielts",
+     "deger": 7,
+     "metin": "IELTS en az 7"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "toefl",
+     "deger": 100,
+     "metin": "TOEFL iBT en az 100"
+    },
+    {
+     "tur": "muaf",
+     "alan": "gre",
+     "deger": null,
+     "metin": "GRE kabul edilmiyor"
+    }
+   ],
+   "kaynak": "https://oge.mit.edu/programs/mechanical-engineering",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "195e1ee7303d",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "MIT Aeronautics and Astronautics PhD",
+   "kurum": "MIT",
+   "ulke": "ABD",
+   "kategori": "Doktora",
+   "alan_grubu": "Havacılık, uzay ve motor",
+   "tur": "Doktora programı",
+   "alan": "Havacılık ve uzay",
+   "hedef": "doktora",
+   "uygunluk": "Stretch",
+   "gerekce": "Havacılık yapıları ve hesaplamalı yöntemler için ikinci MIT seçeneği.",
+   "link": "https://oge.mit.edu/programs/aeronautics-and-astronautics",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "geçen döngü 1 Aralık",
+   "baslangic": "",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": ""
+   },
+   "basvuru_ucreti": "90 USD",
+   "zorunlu_hizmet": "",
+   "sartlar": "Son başvuru 1 Aralık 23:59 ET (sayfada yıl yok). GRE kabul edilmiyor. IELTS 7, TOEFL iBT 100, DET 135. Ücret 90 USD.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "ielts",
+     "deger": 7,
+     "metin": "IELTS en az 7"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "toefl",
+     "deger": 100,
+     "metin": "TOEFL iBT en az 100"
+    },
+    {
+     "tur": "muaf",
+     "alan": "gre",
+     "deger": null,
+     "metin": "GRE kabul edilmiyor"
+    }
+   ],
+   "kaynak": "https://oge.mit.edu/programs/aeronautics-and-astronautics",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "d3f01abbedf5",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Stanford Mechanical Engineering PhD",
+   "kurum": "Stanford University",
+   "ulke": "ABD",
+   "kategori": "Doktora",
+   "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon",
+   "tur": "Doktora programı",
+   "alan": "Makine mühendisliği",
+   "hedef": "doktora",
+   "uygunluk": "Stretch",
+   "gerekce": "Tasarım ve hesaplamalı mekanikte güçlü. Lisans diplomasıyla başvurulabiliyor.",
+   "link": "https://me.stanford.edu/academics-admissions/graduate-programs/doctoral-program/phd-admissions",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "geçen döngü 1 Aralık",
+   "baslangic": "",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": ""
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Güz 2027 için son tarih 1 Aralık 2026 idi. GRE Ocak 2027'ye kadar alınan başvurularda kabul edilmiyor. Mühendislik, fizik ya da benzeri lisans gerekli. Gerekiyorsa TOEFL.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans diploması ya da tamamlanmak üzere"
+    },
+    {
+     "tur": "muaf",
+     "alan": "gre",
+     "deger": null,
+     "metin": "GRE kabul edilmiyor"
+    }
+   ],
+   "kaynak": "https://me.stanford.edu/academics-admissions/graduate-programs/doctoral-program/phd-admissions",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "c4ee081371d0",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Carnegie Mellon Mechanical Engineering PhD",
+   "kurum": "Carnegie Mellon University",
+   "ulke": "ABD",
+   "kategori": "Doktora",
+   "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon",
+   "tur": "Doktora programı",
+   "alan": "Makine mühendisliği",
+   "hedef": "doktora",
+   "uygunluk": "Stretch",
+   "gerekce": "Eklemeli imalat, hesaplamalı tasarım ve robotikte güçlü.",
+   "link": "https://www.meche.engineering.cmu.edu/education/graduate-programs/admission/index.html",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "geçen döngü 1 Aralık",
+   "baslangic": "",
+   "finansman": {
+    "durum": "tam",
+    "metin": "Genellikle tam harç bursu ve aylık ödeme (SSS sayfası)"
+   },
+   "basvuru_ucreti": "75 USD",
+   "zorunlu_hizmet": "",
+   "sartlar": "Güz girişi için 1 Aralık (yıl yazmıyor). GRE kabul edilmiyor. SSS sayfasına göre TOEFL 84 (yeni ölçekte 4.0) ya da IELTS 6.5. Doktora öğrencileri genellikle tam harç bursu ve aylık ödeme alıyor. Ücret 75 USD.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "ielts",
+     "deger": 6.5,
+     "metin": "IELTS en az 6.5"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "toefl",
+     "deger": 84,
+     "metin": "TOEFL iBT en az 84"
+    },
+    {
+     "tur": "muaf",
+     "alan": "gre",
+     "deger": null,
+     "metin": "GRE kabul edilmiyor"
+    }
+   ],
+   "kaynak": "https://www.meche.engineering.cmu.edu/education/graduate-programs/admission/index.html",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "78e9813181d4",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Purdue Mechanical Engineering PhD",
+   "kurum": "Purdue University",
+   "ulke": "ABD",
+   "kategori": "Doktora",
+   "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon",
+   "tur": "Doktora programı",
+   "alan": "Makine mühendisliği",
+   "hedef": "doktora",
+   "uygunluk": "Uygun",
+   "gerekce": "Önerilen GNO 3.2. Yüksek lisans sonrası ulaşılabilir güçlü bir hedef.",
+   "link": "https://engineering.purdue.edu/ME/Graduate/Prospective/ApplicationRequirementsOnCampus",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "geçen döngü 1 Aralık",
+   "baslangic": "",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": ""
+   },
+   "basvuru_ucreti": "75 USD",
+   "zorunlu_hizmet": "",
+   "sartlar": "Güz için araştırma programlarında 1 Aralık (yıl yazmıyor). GRE isteğe bağlı. IELTS 6.5 (yazma 5.5, konuşma ve dinleme 6.0, okuma 6.5), TOEFL iBT 80 (21 Ocak 2026 öncesi sınavlar). Önerilen GNO 3.2/4.0. Ücret uluslararası 75 USD.",
+   "sartlar_liste": [
+    {
+     "tur": "tercih",
+     "alan": "gno_lisans",
+     "deger": 3.2,
+     "metin": "Önerilen en az GNO 3.2, kesin sınır değil"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "ielts",
+     "deger": 6.5,
+     "metin": "IELTS en az 6.5"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "toefl",
+     "deger": 80,
+     "metin": "TOEFL iBT en az 80"
+    },
+    {
+     "tur": "tercih",
+     "alan": "gre",
+     "deger": null,
+     "metin": "GRE isteğe bağlı"
+    }
+   ],
+   "kaynak": "https://engineering.purdue.edu/ME/Graduate/Prospective/ApplicationRequirementsOnCampus",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "36620d586e5d",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "PhD in Engineering",
+   "kurum": "University of Cambridge",
+   "ulke": "Birleşik Krallık",
+   "kategori": "Doktora",
+   "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon",
+   "tur": "Doktora programı",
+   "alan": "Mühendislik",
+   "hedef": "yl2027",
+   "uygunluk": "Stretch",
+   "gerekce": "Lisans derecesiyle doğrudan başvurulabiliyor, yüksek lisans şart değil.",
+   "link": "https://www.postgraduate.study.cam.ac.uk/courses/directory/egegpdpeg",
+   "acilis": "2026-09-09",
+   "son_basvuru": "2027-05-13",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "Burs için Gates tarihi ayrı. Ders burs tarihi (14 Ekim 2026) geçti.",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-10",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": ""
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Good II.i (2:1) lisans derecesi. IELTS 7.0 (dinleme, yazma, konuşma 7.0, okuma 6.5). Michaelmas 2027 için başvuru 13 Mayıs 2027, ders burs tarihi 14 Ekim 2026 geçti.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "2:1 düzeyinde lisans derecesi"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "ielts",
+     "deger": 7.0,
+     "metin": "IELTS 7.0, okuma 6.5"
+    }
+   ],
+   "kaynak": "https://www.postgraduate.study.cam.ac.uk/courses/directory/egegpdpeg/requirements",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "88805d569440",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Gates Cambridge Scholarship",
+   "kurum": "Gates Cambridge Trust",
+   "ulke": "Birleşik Krallık",
+   "kategori": "Burs ve program",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "Tam burs",
+   "alan": "Tüm alanlar",
+   "hedef": "yl2027",
+   "uygunluk": "Stretch",
+   "gerekce": "Cambridge doktorasını ya da bir yıllık yüksek lisansı tam fonlayan, T.C. vatandaşına açık burs.",
+   "link": "https://www.gatescambridge.org/apply/timeline/",
+   "acilis": "2026-09-11",
+   "son_basvuru": "2027-01-06",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "Derse göre 8 Aralık 2026 (geçti) ya da 6 Ocak 2027. Course Directory'den kontrol edilmeli.",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-10",
+   "finansman": {
+    "durum": "tam",
+    "metin": "Harç, yaşam ödeneği, uçuş ve vize"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "ABD dışı adaylar için son tarih derse göre 8 Aralık 2026 ya da 6 Ocak 2027. Sonuç 8 Mart 2027. Kapsam bilgisi (harç, yaşam ödeneği 23152 GBP, uçuş, vize) arama özetinden.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "uyruk",
+     "deger": "Birleşik Krallık dışı",
+     "metin": "Birleşik Krallık vatandaşı olmayanlar",
+     "tr_acik": true
+    }
+   ],
+   "kaynak": "https://www.gatescambridge.org/apply/timeline/",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "2e1c72e4c26a",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "ETH Zurich Direct Doctorate Programme",
+   "kurum": "ETH Zurich",
+   "ulke": "İsviçre",
+   "kategori": "Doktora",
+   "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon",
+   "tur": "Lisanstan doğrudan doktora",
+   "alan": "Makine ve proses mühendisliği dahil",
+   "hedef": "yl2027",
+   "uygunluk": "Stretch",
+   "gerekce": "Üstün lisans derecesiyle burslu yüksek lisans ve doktora birlikte.",
+   "link": "https://ethz.ch/content/dam/ethz/common/docs/weisungssammlung/files-en/direct-doctorate-programme.pdf",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "İlgili ETH yüksek lisans programının takvimi.",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "",
+   "finansman": {
+    "durum": "tam",
+    "metin": "Yüksek lisansta harç muafiyeti ve geçim bursu, sonrasında maaşlı doktora"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Üstün başarılı lisans derecesi. Bağlı yüksek lisans programının başvuru tarihleri geçerli. Yüksek lisans süresince harç yok ve geçim bursu (2022/23 için dönemlik CHF 12000). Bölüm doktora komitesi onayı gerekli. Yönerge sürümü 28 Haziran 2022.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Üstün başarılı lisans derecesi"
+    }
+   ],
+   "kaynak": "https://ethz.ch/content/dam/ethz/common/docs/weisungssammlung/files-en/direct-doctorate-programme.pdf",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "182174b34a4c",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Doctorate at D-MAVT",
+   "kurum": "ETH Zurich",
+   "ulke": "İsviçre",
+   "kategori": "Doktora",
+   "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon",
+   "tur": "Doktora",
+   "alan": "Makine ve proses mühendisliği",
+   "hedef": "doktora",
+   "uygunluk": "Stretch",
+   "gerekce": "Yüksek lisans sonrası doktora yolu.",
+   "link": "https://mavt.ethz.ch/doctoral-studies/admission.html",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": ""
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Mühendislik ya da doğa bilimleri yüksek lisansı ve danışman olacak profesörün onayı gerekli. Bölüm, lisans ve yüksek lisansında ilk yüzde 10'daki öğrencileri hedefliyor.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "yl_mezunu",
+     "metin": "Yüksek lisans diploması"
+    },
+    {
+     "tur": "tercih",
+     "alan": "diger",
+     "deger": null,
+     "metin": "Lisans ve yüksek lisansta ilk yüzde 10"
+    }
+   ],
+   "kaynak": "https://mavt.ethz.ch/doctoral-studies/admission.html",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "85a3f40b6367",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "PhD Admission",
+   "kurum": "TU Delft",
+   "ulke": "Hollanda",
+   "kategori": "Doktora",
+   "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon",
+   "tur": "Doktora",
+   "alan": "Tüm mühendislik alanları",
+   "hedef": "doktora",
+   "uygunluk": "Uygun",
+   "gerekce": "Yüksek lisans sonrası maaşlı doktora ilanlarına giriş şartı.",
+   "link": "https://www.tudelft.nl/en/education/programmes/phd/phd-admission",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": ""
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Yüksek lisans diploması. IELTS Academic 7.0 (bölümler 6.5), TOEFL iBT 100 (bölümler 22, 21 Ocak 2026 sonrası 5 ve 4.5), C1 Advanced 185. İngilizce eğitimli yüksek lisansta ilke olarak muafiyet. Son tarih ilana bağlı.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "yl_mezunu",
+     "metin": "Hollanda ya da eşdeğer yüksek lisans"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "ielts",
+     "deger": 7.0,
+     "metin": "IELTS 7.0, bölümler 6.5"
+    },
+    {
+     "tur": "muaf",
+     "alan": "ingilizce",
+     "deger": null,
+     "metin": "İngilizce yürütülen yüksek lisansta ilke olarak muaf"
+    }
+   ],
+   "kaynak": "https://www.tudelft.nl/en/education/programmes/phd/phd-admission",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "22855b44aeee",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "PhD programme admission",
+   "kurum": "DTU",
+   "ulke": "Danimarka",
+   "kategori": "Doktora",
+   "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon",
+   "tur": "Doktora",
+   "alan": "Mühendislik",
+   "hedef": "doktora",
+   "uygunluk": "Uygun",
+   "gerekce": "Topoloji optimizasyonu ve eklemeli imalatta güçlü, doktora maaşlı kadro.",
+   "link": "https://www.dtu.dk/english/education/phd/applicant/pre_acceptance-1-",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": ""
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "İki yıllık (120 ECTS) yüksek lisans ya da eşdeğeri. Diplomanın resmî çevirisi istenir. Başvurular ilan bazında.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "yl_mezunu",
+     "metin": "120 ECTS yüksek lisans ya da eşdeğeri"
+    }
+   ],
+   "kaynak": "https://www.dtu.dk/english/education/phd/applicant/pre_acceptance-1-",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "2db25550493a",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Doctorate at TUM",
+   "kurum": "TU Munich",
+   "ulke": "Almanya",
+   "kategori": "Doktora",
+   "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon",
+   "tur": "Doktora",
+   "alan": "Tüm alanlar",
+   "hedef": "doktora",
+   "uygunluk": "Uygun",
+   "gerekce": "Merkezî son tarih yok, danışman bulunca başvurulur.",
+   "link": "https://www.gs.tum.de/en/gs/path-to-a-doctorate/application/requirements/",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "Merkezî son tarih yok",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": ""
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Ortalamanın üstünde yüksek lisans (en az 2.5 ya da iyi). Yalnız lisansla kabul yok. Resmî dil sınavı şartı yok, pratikte çok iyi İngilizce. Yıl boyu kabul.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "yl_mezunu",
+     "metin": "Ortalama üstü yüksek lisans"
+    }
+   ],
+   "kaynak": "https://www.gs.tum.de/en/gs/path-to-a-doctorate/application/requirements/",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "4c05ba31af75",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "EPFL Doctoral Program in Advanced Manufacturing (EDAM)",
+   "kurum": "EPFL",
+   "ulke": "İsviçre",
+   "kategori": "Doktora",
+   "alan_grubu": "Üretim, malzeme ve akışkan",
+   "tur": "Doktora programı",
+   "alan": "İleri imalat",
+   "hedef": "doktora",
+   "uygunluk": "Stretch",
+   "gerekce": "İleri imalat ve mekanikte maaşlı doktora yolu.",
+   "link": "https://www.epfl.ch/education/phd/programs/edam-advanced-manufacturing/edam-how-to-apply-et-faq/",
+   "acilis": "",
+   "son_basvuru": "2027-04-15",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "Sonraki tarih 15 Nisan, ardından 15 Aralık",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": ""
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Yılda iki son tarih: 15 Nisan ve 15 Aralık (sayfada yıl yok). Kabul laboratuvar kadrosu ve fona bağlı. EDME sayfasına göre GRE ve TOEFL zorunlu değil. Derece şartı sayfada yazmıyor.",
+   "sartlar_liste": [
+    {
+     "tur": "bilinmiyor",
+     "alan": "derece",
+     "deger": null,
+     "metin": "Derece şartı bu sayfada yazmıyor"
+    }
+   ],
+   "kaynak": "https://www.epfl.ch/education/phd/programs/edam-advanced-manufacturing/edam-how-to-apply-et-faq/",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "tarih_tahmini": true,
+   "id": "c334eb76c35e",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "EPFL Doctoral Program in Mechanics (EDME)",
+   "kurum": "EPFL",
+   "ulke": "İsviçre",
+   "kategori": "Doktora",
+   "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon",
+   "tur": "Doktora programı",
+   "alan": "Mekanik",
+   "hedef": "doktora",
+   "uygunluk": "Stretch",
+   "gerekce": "İleri imalat ve mekanikte maaşlı doktora yolu.",
+   "link": "https://www.epfl.ch/education/phd/edme-mechanics/edme-how-to-apply/",
+   "acilis": "",
+   "son_basvuru": "2027-04-15",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "Sonraki tarih 15 Nisan, ardından 15 Aralık",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": ""
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Yılda iki son tarih: 15 Nisan ve 15 Aralık (sayfada yıl yok). Kabul laboratuvar kadrosu ve fona bağlı. EDME sayfasına göre GRE ve TOEFL zorunlu değil. Derece şartı sayfada yazmıyor.",
+   "sartlar_liste": [
+    {
+     "tur": "bilinmiyor",
+     "alan": "derece",
+     "deger": null,
+     "metin": "Derece şartı bu sayfada yazmıyor"
+    }
+   ],
+   "kaynak": "https://www.epfl.ch/education/phd/edme-mechanics/edme-how-to-apply/",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "tarih_tahmini": true,
+   "id": "98e6c9d6bb59",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Doctoral Programme in Engineering Science",
+   "kurum": "KU Leuven",
+   "ulke": "Belçika",
+   "kategori": "Doktora",
+   "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon",
+   "tur": "Doktora programı",
+   "alan": "Mühendislik bilimleri",
+   "hedef": "doktora",
+   "uygunluk": "Uygun",
+   "gerekce": "Makine alanında güçlü, başvuru danışman ve komite üzerinden.",
+   "link": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_50046649/toelatingsvoorwaarden",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": ""
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "İlgili yüksek lisans ve yayınla gösterilmiş üstün başarı, ya da doktora öncesi sınavı. Fakülte doktora komitesi önerisiyle kabul.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "yl_mezunu",
+     "metin": "İlgili yüksek lisans"
+    },
+    {
+     "tur": "kosullu",
+     "alan": "yayin",
+     "deger": null,
+     "metin": "Yayınla gösterilen başarı ya da doktora öncesi sınav"
+    }
+   ],
+   "kaynak": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_50046649/toelatingsvoorwaarden",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "245d834ff5ca",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Doctoral student in Material and Structural Mechanics (kırılma, FEM ve sinir ağı)",
+   "kurum": "KTH Royal Institute of Technology",
+   "ulke": "İsveç",
+   "kategori": "Doktora",
+   "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon",
+   "tur": "Maaşlı doktora ilanı",
+   "alan": "Kırılma mekaniği, FEM, yapay zekâ",
+   "hedef": "doktora",
+   "uygunluk": "Stretch",
+   "gerekce": "Açık ve maaşlı ilan, adayın analiz ilgisiyle örtüşüyor. Yüksek lisans ya da 240 kredi (60'ı ikinci düzey) şartı nedeniyle şu an erken.",
+   "link": "https://www.kth.se/lediga-jobb/991927?l=en",
+   "acilis": "",
+   "son_basvuru": "2027-01-07",
+   "son_basvuru_saat": "23:59",
+   "saat_dilimi": "CET",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-02",
+   "finansman": {
+    "durum": "maasli",
+    "metin": "KTH doktora maaş anlaşmasına göre aylık maaş"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Reaktör çeliklerinde yaşlanma ve kırılma. Deney, sonlu elemanlar ve sinir ağı kalibrasyonu. Şart: ikinci düzey derece, ya da en az 60'ı ikinci düzey 240 kredi, ya da eşdeğer bilgi. İngilizce B/6 eşdeğeri zorunlu.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "yl_ogrencisi",
+     "metin": "Yüksek lisans ya da 60'ı ikinci düzey 240 ECTS"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "diger",
+     "deger": null,
+     "metin": "İngilizce B/6 eşdeğeri"
+    }
+   ],
+   "kaynak": "https://www.kth.se/lediga-jobb/991927?l=en",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "22fb84759e71",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Doctoral student in Material and Structural Mechanics (PREDWISE, kaynak yorulması)",
+   "kurum": "KTH Royal Institute of Technology",
+   "ulke": "İsveç",
+   "kategori": "Doktora",
+   "alan_grubu": "Havacılık, uzay ve motor",
+   "tur": "Maaşlı doktora ilanı",
+   "alan": "Yorulma, havacılık yapıları",
+   "hedef": "doktora",
+   "uygunluk": "Stretch",
+   "gerekce": "Açık ve maaşlı ilan, adayın analiz ilgisiyle örtüşüyor. Yüksek lisans ya da 240 kredi (60'ı ikinci düzey) şartı nedeniyle şu an erken.",
+   "link": "https://www.kth.se/lediga-jobb/992415?l=en",
+   "acilis": "",
+   "son_basvuru": "2027-01-10",
+   "son_basvuru_saat": "23:59",
+   "saat_dilimi": "CET",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "",
+   "finansman": {
+    "durum": "maasli",
+    "metin": "KTH doktora maaş anlaşmasına göre aylık maaş"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "GKN Aerospace ile kaynak denetimi ve yorulma modelleri. Makine ya da taşıt mühendisliği yüksek lisansı isteniyor, günlük iş için İsveççe gerekli. Şart: ikinci düzey derece, ya da en az 60'ı ikinci düzey 240 kredi, ya da eşdeğer bilgi. İngilizce B/6 eşdeğeri zorunlu.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "yl_ogrencisi",
+     "metin": "Yüksek lisans ya da 60'ı ikinci düzey 240 ECTS"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "diger",
+     "deger": null,
+     "metin": "İngilizce B/6 eşdeğeri"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "diger",
+     "deger": null,
+     "metin": "Günlük iş için İsveççe yeterliliği"
+    },
+    {
+     "tur": "tercih",
+     "alan": "diger",
+     "deger": null,
+     "metin": "FEM ve yorulma analizi deneyimi"
+    }
+   ],
+   "kaynak": "https://www.kth.se/lediga-jobb/992415?l=en",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "398bc091c193",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Doctoral student (Licentiate) Physics-Informed and Data-Driven Modelling",
+   "kurum": "KTH Royal Institute of Technology",
+   "ulke": "İsveç",
+   "kategori": "Doktora",
+   "alan_grubu": "Modelleme, simülasyon ve yapay zekâ",
+   "tur": "Maaşlı doktora ilanı",
+   "alan": "Fizik bilgili ML, dijital ikiz",
+   "hedef": "doktora",
+   "uygunluk": "Stretch",
+   "gerekce": "Açık ve maaşlı ilan, adayın analiz ilgisiyle örtüşüyor. Yüksek lisans ya da 240 kredi (60'ı ikinci düzey) şartı nedeniyle şu an erken.",
+   "link": "https://www.kth.se/lediga-jobb/991500?l=en",
+   "acilis": "",
+   "son_basvuru": "2027-01-07",
+   "son_basvuru_saat": "23:59",
+   "saat_dilimi": "CET",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-02",
+   "finansman": {
+    "durum": "maasli",
+    "metin": "KTH doktora maaş anlaşmasına göre aylık maaş"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "SURPASS Horizon Europe projesi. Fizik bilgili modelleme, hasar değerlendirme ve dijital ikiz için vekil modeller. Licentiate, en fazla iki yıl tam zaman. Şart: ikinci düzey derece, ya da en az 60'ı ikinci düzey 240 kredi, ya da eşdeğer bilgi. İngilizce B/6 eşdeğeri zorunlu.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "yl_ogrencisi",
+     "metin": "Yüksek lisans ya da 60'ı ikinci düzey 240 ECTS"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "diger",
+     "deger": null,
+     "metin": "İngilizce B/6 eşdeğeri"
+    }
+   ],
+   "kaynak": "https://www.kth.se/lediga-jobb/991500?l=en",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "98749df07202",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Doctoral student in computational fluid dynamics for multiphase systems",
+   "kurum": "KTH Royal Institute of Technology",
+   "ulke": "İsveç",
+   "kategori": "Doktora",
+   "alan_grubu": "Üretim, malzeme ve akışkan",
+   "tur": "Maaşlı doktora ilanı",
+   "alan": "CFD, çok fazlı akış",
+   "hedef": "doktora",
+   "uygunluk": "Stretch",
+   "gerekce": "Açık ve maaşlı ilan, adayın analiz ilgisiyle örtüşüyor. Yüksek lisans ya da 240 kredi (60'ı ikinci düzey) şartı nedeniyle şu an erken.",
+   "link": "https://www.kth.se/lediga-jobb/992001?l=en",
+   "acilis": "",
+   "son_basvuru": "2027-01-08",
+   "son_basvuru_saat": "23:59",
+   "saat_dilimi": "CET",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-05",
+   "finansman": {
+    "durum": "maasli",
+    "metin": "KTH doktora maaş anlaşmasına göre aylık maaş"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Çok fazlı akış için model, sayısal yöntem ve HPC yazılımı (MINBUBBLE). Şart: ikinci düzey derece, ya da en az 60'ı ikinci düzey 240 kredi, ya da eşdeğer bilgi. İngilizce B/6 eşdeğeri zorunlu.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "yl_ogrencisi",
+     "metin": "Yüksek lisans ya da 60'ı ikinci düzey 240 ECTS"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "diger",
+     "deger": null,
+     "metin": "İngilizce B/6 eşdeğeri"
+    }
+   ],
+   "kaynak": "https://www.kth.se/lediga-jobb/992001?l=en",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "7833307f3294",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "PhD position in bioinspired micropatterned hydrogels and mechanical metamaterials (HTRIC-NEXTGEN)",
+   "kurum": "University of Groningen",
+   "ulke": "Hollanda",
+   "kategori": "Doktora",
+   "alan_grubu": "Üretim, malzeme ve akışkan",
+   "tur": "MSCA maaşlı doktora ilanı",
+   "alan": "Mekanik metamalzeme, yapısal mekanik",
+   "hedef": "doktora",
+   "uygunluk": "Stretch",
+   "gerekce": "Metamalzeme ve hesaplamalı mekanik içeriyor, ancak yüksek lisans ve hidrojel deneyimi istiyor.",
+   "link": "https://werkenbij.rug.nl/vacature/phd-position-in-bioinspired-micropatterned-hydrogels-for-mechanical-anchoring-of-endovascular-stent-grafts-2668/?lang=en",
+   "acilis": "",
+   "son_basvuru": "2027-01-12",
+   "son_basvuru_saat": "23:59",
+   "saat_dilimi": "CET",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "",
+   "finansman": {
+    "durum": "maasli",
+    "metin": "Brüt aylık 3204-4051 EUR, yıl sonu ve tatil ödeneği"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "İlgili alanda MSc, laboratuvar deneyimi, hesaplamalı modelleme ya da yapısal mekanik altyapısı. IELTS 6.5 (her bölüm 6.0) ya da TOEFL 92. Son 36 ayda Hollanda'da 12 aydan fazla kalmamış olmak. Aynı sayfada aynı tarihli iki ilgili ilan daha var.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "yl_mezunu",
+     "metin": "MSc"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "ielts",
+     "deger": 6.5,
+     "metin": "IELTS 6.5, her bölüm 6.0"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "toefl",
+     "deger": 92,
+     "metin": "TOEFL iBT 92"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "diger",
+     "deger": null,
+     "metin": "MSCA hareketlilik kuralı"
+    }
+   ],
+   "kaynak": "https://werkenbij.rug.nl/vacature/phd-position-in-bioinspired-micropatterned-hydrogels-for-mechanical-anchoring-of-endovascular-stent-grafts-2668/?lang=en",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "b397e09f5974",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "MultiMAM DC1-DC3: çok malzemeli eklemeli imalat (DTU)",
+   "kurum": "DTU",
+   "ulke": "Danimarka",
+   "kategori": "Doktora",
+   "alan_grubu": "Üretim, malzeme ve akışkan",
+   "tur": "MSCA doktora ağı",
+   "alan": "Eklemeli imalat",
+   "hedef": "doktora",
+   "uygunluk": "Stretch",
+   "gerekce": "Eklemeli imalat ilgisine doğrudan uyuyor. 2027 güzde yüksek lisansı bitmemiş olacağı için zamanlama uymayabilir.",
+   "link": "https://euraxess.ec.europa.eu/jobs/489164",
+   "acilis": "",
+   "son_basvuru": "2027-02-05",
+   "son_basvuru_saat": "23:59",
+   "saat_dilimi": "Europe/Copenhagen",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "",
+   "finansman": {
+    "durum": "maasli",
+    "metin": "MSCA yaşam, hareketlilik ve gerekiyorsa aile ödeneği, 36 ay"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Volumetrik çok malzemeli baskı ve iki metalli parçalarda dayanım, mikroyapı, ısı transferi. İngilizce yeterlilik belgesi başvuruya eklenir. Euraxess sayfasında durum EXPIRED görünüyor, proje sayfasındaki DTU ilanından teyit edilmeli. MSCA 36 ay, doktora derecesi olmayanlar.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "yl_mezunu",
+     "metin": "Yüksek lisans (başvuru sırasında bitmemiş olabilir, başlamadan önce gerekli)"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "diger",
+     "deger": null,
+     "metin": "Ev sahibi ülkede son 36 ayda 12 aydan fazla bulunmamış olmak"
+    }
+   ],
+   "kaynak": "https://euraxess.ec.europa.eu/jobs/489164",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "f26c5444dd1a",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "MultiMAM DC10: Directed Energy Deposition for complex multimaterial structures",
+   "kurum": "FTMC",
+   "ulke": "Litvanya",
+   "kategori": "Doktora",
+   "alan_grubu": "Üretim, malzeme ve akışkan",
+   "tur": "MSCA doktora ağı",
+   "alan": "Eklemeli imalat",
+   "hedef": "doktora",
+   "uygunluk": "Stretch",
+   "gerekce": "Eklemeli imalat ilgisine doğrudan uyuyor. 2027 güzde yüksek lisansı bitmemiş olacağı için zamanlama uymayabilir.",
+   "link": "https://www.ftmc.lt/calls-for-applications-to-the-marie-sklodowska-curie-doctoral-programme-multimam-project-phd-scholarship-in-development-and-optimisation-of-directed-energy-deposition-processes-for-complex-multimaterial-structures-multimam-101309938-dc10/",
+   "acilis": "",
+   "son_basvuru": "2027-02-05",
+   "son_basvuru_saat": "23:59",
+   "saat_dilimi": "EET",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "",
+   "finansman": {
+    "durum": "maasli",
+    "metin": "MSCA yaşam, hareketlilik ve gerekiyorsa aile ödeneği, 36 ay"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "120 ECTS yüksek lisans. İngilizce belgesi gerekli. En fazla iki MultiMAM pozisyonuna başvurulabilir. Başlangıç 1 Ekim 2027. Başvuru e-posta ile. MSCA 36 ay, doktora derecesi olmayanlar.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "yl_mezunu",
+     "metin": "Yüksek lisans (başvuru sırasında bitmemiş olabilir, başlamadan önce gerekli)"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "diger",
+     "deger": null,
+     "metin": "Ev sahibi ülkede son 36 ayda 12 aydan fazla bulunmamış olmak"
+    }
+   ],
+   "kaynak": "https://www.ftmc.lt/calls-for-applications-to-the-marie-sklodowska-curie-doctoral-programme-multimam-project-phd-scholarship-in-development-and-optimisation-of-directed-energy-deposition-processes-for-complex-multimaterial-structures-multimam-101309938-dc10/",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "ec448dfbf7f4",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "MultiMAM DC13: DED-Arc (WAAM) süreç izleme ve kontrol",
+   "kurum": "University of Ljubljana",
+   "ulke": "Slovenya",
+   "kategori": "Doktora",
+   "alan_grubu": "Üretim, malzeme ve akışkan",
+   "tur": "MSCA doktora ağı",
+   "alan": "Eklemeli imalat",
+   "hedef": "doktora",
+   "uygunluk": "Stretch",
+   "gerekce": "Eklemeli imalat ilgisine doğrudan uyuyor. 2027 güzde yüksek lisansı bitmemiş olacağı için zamanlama uymayabilir.",
+   "link": "https://euraxess.ec.europa.eu/jobs/483547",
+   "acilis": "",
+   "son_basvuru": "2027-02-05",
+   "son_basvuru_saat": "23:59",
+   "saat_dilimi": "CET",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "",
+   "finansman": {
+    "durum": "maasli",
+    "metin": "MSCA yaşam, hareketlilik ve gerekiyorsa aile ödeneği, 36 ay"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Görüntü tabanlı WAAM izleme ve kontrol. Her uyruğa açık, iyi düzey İngilizce ve motivasyon videosu. DTU ve sanayi secondment. Euraxess sayfasında durum EXPIRED görünüyor, teyit edilmeli. MSCA 36 ay, doktora derecesi olmayanlar.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "yl_mezunu",
+     "metin": "Yüksek lisans (başvuru sırasında bitmemiş olabilir, başlamadan önce gerekli)"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "diger",
+     "deger": null,
+     "metin": "Ev sahibi ülkede son 36 ayda 12 aydan fazla bulunmamış olmak"
+    }
+   ],
+   "kaynak": "https://euraxess.ec.europa.eu/jobs/483547",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "ddf863defb1b",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "MultiMAM DC12: biyo bazlı çok malzemeli 3B baskı formülasyonları",
+   "kurum": "Politecnico di Torino",
+   "ulke": "İtalya",
+   "kategori": "Doktora",
+   "alan_grubu": "Üretim, malzeme ve akışkan",
+   "tur": "MSCA doktora ağı",
+   "alan": "Eklemeli imalat, malzeme",
+   "hedef": "doktora",
+   "uygunluk": "Stretch",
+   "gerekce": "Eklemeli imalat ağının malzeme ağırlıklı pozisyonu.",
+   "link": "https://www.polito.it/en/education/phd-programmes/news-and-calls/news?idn=31178",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "Sayfada tarih yok, ağın diğer ilanlarında 5 Şubat 2027",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "",
+   "finansman": {
+    "durum": "maasli",
+    "metin": "MSCA kurallarına göre, 36 ay"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Yaklaşık 120 ECTS düzeyinde yüksek lisans, iyi İngilizce, MSCA hareketlilik kuralı. Son tarih sayfada yazmıyor, resmî ilana bağlı.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "yl_mezunu",
+     "metin": "Yüksek lisans (başvuru sırasında bitmemiş olabilir, başlamadan önce gerekli)"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "diger",
+     "deger": null,
+     "metin": "Ev sahibi ülkede son 36 ayda 12 aydan fazla bulunmamış olmak"
+    }
+   ],
+   "kaynak": "https://www.polito.it/en/education/phd-programmes/news-and-calls/news?idn=31178",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "000bdb7c19d4",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "ISTA PhD Program",
+   "kurum": "Institute of Science and Technology Austria",
+   "ulke": "Avusturya",
+   "kategori": "Doktora",
+   "alan_grubu": "Modelleme, simülasyon ve yapay zekâ",
+   "tur": "Lisanstan doğrudan doktora",
+   "alan": "Bilgisayar, veri bilimi, fizik, malzeme",
+   "hedef": "yl2027",
+   "uygunluk": "Stretch",
+   "gerekce": "Lisansla başvurulabilen doktora. Makine mühendisliği ayrı alan değil, hesaplama yönü gerekir.",
+   "link": "https://phd.pages.ista.ac.at/phd-application-admission/",
+   "acilis": "",
+   "son_basvuru": "2027-01-08",
+   "son_basvuru_saat": "15:00",
+   "saat_dilimi": "CET",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": ""
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Lisans ya da yüksek lisans. Belgeler İngilizce. Referans mektupları 12 Ocak 2027'ye kadar.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans ya da yüksek lisans"
+    }
+   ],
+   "kaynak": "https://phd.pages.ista.ac.at/phd-application-admission/",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "dbbf2d81c146",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "ISTA Scientific Internship",
+   "kurum": "Institute of Science and Technology Austria",
+   "ulke": "Avusturya",
+   "kategori": "Araştırma ve bursiyer",
+   "alan_grubu": "Modelleme, simülasyon ve yapay zekâ",
+   "tur": "Maaşlı araştırma stajı",
+   "alan": "Doğa bilimleri, bilgisayar, matematik",
+   "hedef": "simdi",
+   "uygunluk": "Uygun",
+   "gerekce": "Yıl boyu açık, maaşlı. Laboratuvara doğrudan yazılarak başvurulur.",
+   "link": "https://phd.ista.ac.at/scientific-internships/",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "Yıl boyu",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "",
+   "finansman": {
+    "durum": "maasli",
+    "metin": "En az brüt aylık 1643 EUR"
+   },
+   "basvuru_ucreti": "yok",
+   "zorunlu_hizmet": "",
+   "sartlar": "Lisans ya da yüksek lisans öğrencisi veya yeni mezunu (doğa bilimleri, bilgisayar, matematik ya da ilgili alan). En az 2 ay. Başlangıç başvurudan en az üç ay sonra. İyi İngilizce.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_ogrencisi",
+     "metin": "Öğrenci ya da yeni mezun"
+    }
+   ],
+   "kaynak": "https://phd.ista.ac.at/scientific-internships/",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "0cd17cca500e",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "KAUST Visiting Student Research Program (VSRP)",
+   "kurum": "KAUST",
+   "ulke": "Suudi Arabistan",
+   "kategori": "Araştırma ve bursiyer",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "Fonlu araştırma stajı",
+   "alan": "STEM",
+   "hedef": "simdi",
+   "uygunluk": "Stretch",
+   "gerekce": "Tam fonlu ve yıl boyu açık, ancak GNO 3.5 şartı adayın ortalamasının üstünde.",
+   "link": "https://admissions.kaust.edu.sa/study/internships",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "Yıl boyu",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "",
+   "finansman": {
+    "durum": "tam",
+    "metin": "Aylık 1000 USD, konaklama, harç ve gidiş dönüş uçuş"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "3. sınıf ve üstü lisans ile yüksek lisans öğrencileri. GNO en az 3.5/4.0. IELTS 6.5 (bölümler 6.0), TOEFL 4.5 yeni ölçek, Duolingo 110. 2-6 ay.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "gno_lisans",
+     "deger": 3.5,
+     "metin": "GNO en az 3.5/4"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "ielts",
+     "deger": 6.5,
+     "metin": "IELTS 6.5, bölümler 6.0"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_ogrencisi",
+     "metin": "Lisans 3. sınıf ve üstü ya da yüksek lisans"
+    }
+   ],
+   "kaynak": "https://admissions.kaust.edu.sa/study/internships",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "5f65f23a6a54",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "OIST Research Internship (Fall 2027)",
+   "kurum": "Okinawa Institute of Science and Technology",
+   "ulke": "Japonya",
+   "kategori": "Araştırma ve bursiyer",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "Araştırma stajı",
+   "alan": "Fen ve mühendislik",
+   "hedef": "simdi",
+   "uygunluk": "Uygun",
+   "gerekce": "Yüksek lisans öğrencisine açık, İngilizce sınav puanı zorunlu değil.",
+   "link": "https://www.oist.jp/admissions/research-internship/apply-research-internship",
+   "acilis": "",
+   "son_basvuru": "2027-04-15",
+   "son_basvuru_saat": "23:59",
+   "saat_dilimi": "JST",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-10",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": ""
+   },
+   "basvuru_ucreti": "5000 JPY",
+   "zorunlu_hizmet": "",
+   "sartlar": "Lisans son iki yıl, yüksek lisans öğrencisi ya da mezunu. Doktora öğrencisi olamaz. Kurum onayı gerekli. IELTS/TOEFL isteğe bağlı. Başvuru ücreti 5000 JPY, muafiyet yok. 1 Ekim 2027 - 31 Mart 2028 arasında 4-6 ay. Ödenek bilgisi bu sayfada yok.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_ogrencisi",
+     "metin": "Lisans son iki yıl ya da yüksek lisans"
+    },
+    {
+     "tur": "tercih",
+     "alan": "ielts",
+     "deger": null,
+     "metin": "Sınav puanı isteğe bağlı"
+    }
+   ],
+   "kaynak": "https://www.oist.jp/admissions/research-internship/apply-research-internship",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "9442b0ce24b3",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "ETH Student Summer Research Fellowship",
+   "kurum": "ETH Zurich Computer Science",
+   "ulke": "İsviçre",
+   "kategori": "Araştırma ve bursiyer",
+   "alan_grubu": "Modelleme, simülasyon ve yapay zekâ",
+   "tur": "Yaz araştırma bursu",
+   "alan": "Bilgisayar bilimi ve yakın alanlar",
+   "hedef": "simdi",
+   "uygunluk": "Stretch",
+   "gerekce": "Gelecek döngü için takip. Makine mühendisliğinin yakın alan sayılıp sayılmayacağı belirsiz.",
+   "link": "https://inf.ethz.ch/studies/summer-research-fellowship/how-to-apply.html",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "geçen döngü 1 Kasım - 16 Aralık",
+   "baslangic": "",
+   "finansman": {
+    "durum": "tam",
+    "metin": "CHF 4000, seyahat ve vize"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "2027 başvurusu 16 Aralık 2026'da kapandı. Bilgisayar ya da yakın alanda lisans veya yüksek lisans öğrencisi. Temmuz-Ağustos tam katılım. Resmî dil belgesi istenmiyor.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_ogrencisi",
+     "metin": "En az iki yıl tamamlamış öğrenci"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "diger",
+     "deger": null,
+     "metin": "Bilgisayar ya da yakın alan"
+    }
+   ],
+   "kaynak": "https://inf.ethz.ch/studies/summer-research-fellowship/how-to-apply.html",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "276b092fcdef",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "EPFL Excellence in Engineering (E3) Summer Research",
+   "kurum": "EPFL",
+   "ulke": "İsviçre",
+   "kategori": "Araştırma ve bursiyer",
+   "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon",
+   "tur": "Yaz araştırma programı",
+   "alan": "Mühendislik",
+   "hedef": "simdi",
+   "uygunluk": "Uygun",
+   "gerekce": "MSc öğrencisine açık. 2027 kapandı, 2028 için takip.",
+   "link": "https://eee.epfl.ch/",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "geçen döngü 1 Kasım",
+   "baslangic": "",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": ""
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Uluslararası BSc ve MSc öğrencileri. 2027 portalı kapalı, sonuçlar Mart 2027 ortasında. Arama özetine göre son tarih 1 Kasım 2026 idi.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_ogrencisi",
+     "metin": "BSc ya da MSc öğrencisi"
+    }
+   ],
+   "kaynak": "https://eee.epfl.ch/",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "913738d81eaa",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "EPFL Excellence Research Internship Program (ERIP)",
+   "kurum": "EPFL",
+   "ulke": "İsviçre",
+   "kategori": "Araştırma ve bursiyer",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "Araştırma stajı",
+   "alan": "Tüm laboratuvarlar",
+   "hedef": "simdi",
+   "uygunluk": "Stretch",
+   "gerekce": "Yalnız ortak üniversitelerden aday kabul ediyor, aday için E3 daha uygun.",
+   "link": "https://www.epfl.ch/education/international/en/coming-to-epfl/research-internships/eligibility-and-application",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "başvurular güzde açılıyor",
+   "baslangic": "",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": ""
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "İlk yüzde 10, ortak üniversite (Kanada, Singapur, ABD listesi) adaylığı gerekli.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "diger",
+     "deger": null,
+     "metin": "Ortak üniversite öğrencisi olmak"
+    }
+   ],
+   "kaynak": "https://www.epfl.ch/education/international/en/coming-to-epfl/research-internships/eligibility-and-application",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "d27c03b0388d",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "TÜBİTAK 1001 126M331 yüksek lisans bursiyeri: makine öğrenmesi ile metamalzeme, topoloji optimizasyonu ve eklemeli imalat",
+   "kurum": "İstanbul Teknik Üniversitesi",
+   "ulke": "Türkiye",
+   "kategori": "Araştırma ve bursiyer",
+   "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon",
+   "tur": "Proje bursiyeri",
+   "alan": "Topoloji optimizasyonu, eklemeli imalat, ML",
+   "hedef": "simdi",
+   "uygunluk": "Çok uygun",
+   "gerekce": "İlgi alanlarıyla birebir örtüşen yüksek lisans bursiyer ilanı (Ekim 2026). Kontenjanın açık olup olmadığı teyit edilmeli.",
+   "link": "https://mkn.itu.edu.tr/haberdetay/2026/10/23/t%C3%BCbi-tak-1001-projesi-bursiyer-i-lan%C4%B1",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "İlanda son tarih yok",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": ""
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Yüksek lisans öğrencisi. Tasarım, sayısal analiz, makine öğrenmesi ve eklemeli imalat ilgisi. 30 ay, TUSAŞ iş birliği. Burs tutarı ve son tarih ilanda yok. Proje numarası afiş dosya adından.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "yl_ogrencisi",
+     "metin": "Yüksek lisans öğrencisi"
+    },
+    {
+     "tur": "bilinmiyor",
+     "alan": "diger",
+     "deger": null,
+     "metin": "İTÜ kaydı şartı ilanda belirtilmemiş"
+    }
+   ],
+   "kaynak": "https://mkn.itu.edu.tr/haberdetay/2026/10/23/t%C3%BCbi-tak-1001-projesi-bursiyer-i-lan%C4%B1",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "e96b4bdf5add",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "UCL EPSRC studentship: aperiodic architected materials",
+   "kurum": "UCL",
+   "ulke": "Birleşik Krallık",
+   "kategori": "Doktora",
+   "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon",
+   "tur": "Fonlu doktora ilanı",
+   "alan": "Topoloji optimizasyonu, hesaplamalı mekanik, eklemeli imalat",
+   "hedef": "doktora",
+   "uygunluk": "Stretch",
+   "gerekce": "Konu çok uyumlu. Uluslararası kontenjan sınırlı.",
+   "link": "https://imechanica.org/phd-studentship-ucl-design-and-optimisation-aperiodic-architected-materials",
+   "acilis": "",
+   "son_basvuru": "2027-01-08",
+   "son_basvuru_saat": "12:00",
+   "saat_dilimi": "Europe/London",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-10",
+   "finansman": {
+    "durum": "tam",
+    "metin": "Harç ve yıllık yaklaşık 26022 GBP"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Son tarih 8 Ocak 2027 12:00, başlangıç 1 Ekim 2027. Tahmini maaş yılda 26022 GBP. Uluslararası en fazla yüzde 30. Kaynak imechanica ilanı ve UCL arama özeti (UCL sayfası 403). Derece ve dil şartı okunamadı.",
+   "sartlar_liste": [
+    {
+     "tur": "bilinmiyor",
+     "alan": "derece",
+     "deger": null,
+     "metin": "Derece şartı okunamadı"
+    }
+   ],
+   "kaynak": "https://imechanica.org/phd-studentship-ucl-design-and-optimisation-aperiodic-architected-materials",
+   "resmi": false,
+   "kontrol": "2026-12-30",
+   "id": "d45fa72e13ed",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "PhD Studentship: CFD of particle-based long-duration energy storage",
+   "kurum": "University of Manchester",
+   "ulke": "Birleşik Krallık",
+   "kategori": "Doktora",
+   "alan_grubu": "Üretim, malzeme ve akışkan",
+   "tur": "Fonlu doktora ilanı",
+   "alan": "CFD, PINN, indirgenmiş model",
+   "hedef": "doktora",
+   "uygunluk": "Stretch",
+   "gerekce": "CFD ve ML içeriyor, konu enerji depolama.",
+   "link": "https://www.jobs.ac.uk/job/DTJ736/phd-studentship-cfd-of-particle-based-long-duration-energy-storage-systems",
+   "acilis": "",
+   "son_basvuru": "2027-01-23",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-10",
+   "finansman": {
+    "durum": "tam",
+    "metin": "Harç ve UKRI düzeyi maaş"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Uluslararası adaylara açık, harç ve UKRI düzeyinde maaş. Resmî sayfa açılamadı ya da açılmadı, bilgi arama özetinden.",
+   "sartlar_liste": [],
+   "kaynak": "https://www.jobs.ac.uk/job/DTJ736/phd-studentship-cfd-of-particle-based-long-duration-energy-storage-systems",
+   "resmi": false,
+   "kontrol": "2026-12-30",
+   "id": "19719c74943b",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Machine-learning-accelerated atomistic-to-continuum fracture mechanics (HetSys CDT)",
+   "kurum": "University of Warwick",
+   "ulke": "Birleşik Krallık",
+   "kategori": "Doktora",
+   "alan_grubu": "Modelleme, simülasyon ve yapay zekâ",
+   "tur": "Fonlu doktora ilanı",
+   "alan": "Kırılma mekaniği, ML",
+   "hedef": "doktora",
+   "uygunluk": "Stretch",
+   "gerekce": "ML ve kırılma mekaniği. Uluslararası harç farkı kontrol edilmeli.",
+   "link": "https://www.jobs.ac.uk/job/DTU016/machine-learning-accelerated-atomistic-to-continuum-fracture-mechanics",
+   "acilis": "",
+   "son_basvuru": "2027-01-29",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-10",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": ""
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Birleşik Krallık, AB ve uluslararası adaylara açık. Resmî sayfa açılamadı ya da açılmadı, bilgi arama özetinden.",
+   "sartlar_liste": [],
+   "kaynak": "https://www.jobs.ac.uk/job/DTU016/machine-learning-accelerated-atomistic-to-continuum-fracture-mechanics",
+   "resmi": false,
+   "kontrol": "2026-12-30",
+   "id": "ee9846ed9cbb",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "PhD on manufacturing-aware topology optimisation of snap-fit joints",
+   "kurum": "KU Leuven",
+   "ulke": "Belçika",
+   "kategori": "Doktora",
+   "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon",
+   "tur": "Doktora ilanı",
+   "alan": "Topoloji optimizasyonu, FEM temas",
+   "hedef": "doktora",
+   "uygunluk": "Stretch",
+   "gerekce": "Topoloji optimizasyonu ve FEM. Başlangıç Mart 2027, yüksek lisans istemesi muhtemel.",
+   "link": "https://phdfinder.com/2026/12/09/belgium-phd-position-in-snap-fit-topology-optimization-at-ku-leuven/",
+   "acilis": "",
+   "son_basvuru": "2027-01-15",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-03",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": ""
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Flanders Make projesi, son tarih 15 Ocak 2027. Yalnız ilan toplayıcı sitede görüldü, KU Leuven ilanı bulunamadı ve toplayıcılar kurum adında çelişiyor. Resmî sayfa açılamadı ya da açılmadı, bilgi arama özetinden.",
+   "sartlar_liste": [],
+   "kaynak": "https://phdfinder.com/2026/12/09/belgium-phd-position-in-snap-fit-topology-optimization-at-ku-leuven/",
+   "resmi": false,
+   "kontrol": "2026-12-30",
+   "id": "c2deb1a89cda",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Imperial President's PhD Scholarships",
+   "kurum": "Imperial College London",
+   "ulke": "Birleşik Krallık",
+   "kategori": "Burs ve program",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "Doktora bursu",
+   "alan": "Tüm alanlar",
+   "hedef": "doktora",
+   "uygunluk": "Stretch",
+   "gerekce": "Makine mühendisliği bölümü katılıyor. Çok rekabetçi.",
+   "link": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php",
+   "acilis": "",
+   "son_basvuru": "2027-03-01",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "",
+   "finansman": {
+    "durum": "tam",
+    "metin": "Harç ve maaş, 3.5 yıl"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "2027/28 için 1 Mart 2027. Ayrı form yok, doktora başvurusunda seçilir. Bölüm genelde lisans 2:1 ve yüksek lisans ister. Sayfa 403 verdi. Resmî sayfa açılamadı ya da açılmadı, bilgi arama özetinden.",
+   "sartlar_liste": [
+    {
+     "tur": "tercih",
+     "alan": "derece",
+     "deger": "yl_mezunu",
+     "metin": "Bölüm genelde yüksek lisans ister"
+    }
+   ],
+   "kaynak": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php",
+   "resmi": false,
+   "kontrol": "2026-12-30",
+   "id": "311f5bc7732a",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Knight-Hennessy Scholars",
+   "kurum": "Stanford University",
+   "ulke": "ABD",
+   "kategori": "Burs ve program",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "Tam burs",
+   "alan": "Tüm lisansüstü programlar",
+   "hedef": "doktora",
+   "uygunluk": "Stretch",
+   "gerekce": "Stanford doktorasını fonlayabilen burs. Lisans mezuniyet yılı koşulu var.",
+   "link": "https://knight-hennessy.stanford.edu/admission/preparing-your-applications/application-deadlines",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "geçen döngü Ekim başı",
+   "baslangic": "",
+   "finansman": {
+    "durum": "tam",
+    "metin": "Üç yıla kadar fon"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "2027 kohortu 6 Ekim 2026'da kapandı. 2028 başvurusu Haziran 2027'de açılır. Stanford programına da ayrıca başvurulur. Resmî sayfa açılamadı ya da açılmadı, bilgi arama özetinden.",
+   "sartlar_liste": [],
+   "kaynak": "https://knight-hennessy.stanford.edu/admission/preparing-your-applications/application-deadlines",
+   "resmi": false,
+   "kontrol": "2026-12-30",
+   "id": "c38e09eb8d79",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "University of Michigan Mechanical Engineering PhD",
+   "kurum": "University of Michigan",
+   "ulke": "ABD",
+   "kategori": "Doktora",
+   "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon",
+   "tur": "Doktora programı",
+   "alan": "Makine mühendisliği",
+   "hedef": "doktora",
+   "uygunluk": "Stretch",
+   "gerekce": "Güçlü program, erken takip.",
+   "link": "https://me.engin.umich.edu/admissions/graduate/application-requirements",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": ""
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Arama özetine göre TOEFL iBT en az 84. Sayfa 403 verdi, son tarih okunamadı. Resmî sayfa açılamadı ya da açılmadı, bilgi arama özetinden.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "toefl",
+     "deger": 84,
+     "metin": "TOEFL iBT 84"
+    }
+   ],
+   "kaynak": "https://me.engin.umich.edu/admissions/graduate/application-requirements",
+   "resmi": false,
+   "kontrol": "2026-12-30",
+   "id": "8668ce775427",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Aalto Science Institute International Summer Research Programme 2027",
+   "kurum": "Aalto University",
+   "ulke": "Finlandiya",
+   "kategori": "Araştırma ve bursiyer",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "Maaşlı yaz stajı",
+   "alan": "Fen ve mühendislik",
+   "hedef": "simdi",
+   "uygunluk": "Uygun",
+   "gerekce": "Yüksek lisans öğrencisine açık, başvuru 7 Ocak 2027'de açılıyor.",
+   "link": "https://www.aalto.fi/en/aalto-university-science-institute-asci/how-to-apply-for-the-asci-international-summer-research-programme",
+   "acilis": "2027-01-07",
+   "son_basvuru": "2027-01-31",
+   "son_basvuru_saat": "23:59",
+   "saat_dilimi": "Europe/Helsinki",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "",
+   "finansman": {
+    "durum": "maasli",
+    "metin": "Maaşlı staj, tutar resmî sayfadan teyit edilmeli"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "7-31 Ocak 2027, 12 hafta Haziran-Ağustos. Lisans ve yüksek lisans öğrencileri. 2027 proje listesinde makine konusu olup olmadığı kontrol edilmeli. Aalto adresi arama sonucundan, sayfa açılmadı.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_ogrencisi",
+     "metin": "Lisans ya da yüksek lisans öğrencisi"
+    }
+   ],
+   "kaynak": "https://www.aalto.fi/en/aalto-university-science-institute-asci/how-to-apply-for-the-asci-international-summer-research-programme",
+   "resmi": false,
+   "kontrol": "2026-12-30",
+   "id": "febc5e42d65c",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "ESA Student Internship Programme",
+   "kurum": "European Space Agency",
+   "ulke": "Avrupa",
+   "kategori": "Araştırma ve bursiyer",
+   "alan_grubu": "Havacılık, uzay ve motor",
+   "tur": "Staj",
+   "alan": "Uzay mühendisliği",
+   "hedef": "simdi",
+   "uygunluk": "Stretch",
+   "gerekce": "Yalnız ESA üye ve iş birliği ülkeleri ile Kanada vatandaşları. T.C. vatandaşlığı listede görünmüyor.",
+   "link": "https://www.esa.int/About_Us/Careers_at_ESA/Internships_at_ESA",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "geçen döngü Kasım",
+   "baslangic": "",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": ""
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Uygunluk vatandaşlığa göre. Yüksek lisansın son iki yılı tercih ediliyor. Resmî sayfa açılamadı ya da açılmadı, bilgi arama özetinden.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "uyruk",
+     "deger": "ESA üye, ortak üye, iş birliği ülkeleri ve Kanada",
+     "metin": "Vatandaşlık şartı",
+     "tr_acik": false
+    }
+   ],
+   "kaynak": "https://www.esa.int/About_Us/Careers_at_ESA/Internships_at_ESA",
+   "resmi": false,
+   "kontrol": "2026-12-30",
+   "id": "69d23ed47c20",
+   "eklendi": "2026-12-30"
   }
  ]
 }
