@@ -155,6 +155,18 @@ def upcoming(items: list[dict], today: date, days: int = 21, limit: int = 8) -> 
 
 def run_cli(args) -> int:
     today = date.today().isoformat()
+    if args.islem == "paket":
+        items = json.loads(PATH.read_text(encoding="utf-8"))["items"]
+        text = " ".join(args.dosyalar)
+        hits = [x for x in items if x["id"] == text] or [x for x in items if text and _fold(text) in _fold(x.get("baslik"))]
+        if len(hits) != 1:
+            print("Kayıt bulunamadı." if not hits else "Birden çok kayıt: " + " | ".join(f"{x['id']} {x['baslik'][:50]}" for x in hits[:10]))
+            return 1
+        folder = PATH.parents[1] / "cv" / "ozel" / "akademik" / hits[0]["id"]
+        folder.mkdir(parents=True, exist_ok=True)
+        (folder / "kontrol_listesi.md").write_text(checklist(hits[0]), encoding="utf-8")
+        print(folder / "kontrol_listesi.md")
+        return 0
     if args.islem == "ekle":
         added, total, rejected = add_files(args.dosyalar, today)
         print(f"{added} yeni, toplam {total}, {len(rejected)} reddedildi")
@@ -168,3 +180,26 @@ def run_cli(args) -> int:
     official = sum(x.get("resmi") is True for x in items)
     print(f"{len(items)} kayıt, {official} resmî sayfadan doğrulanmış, {len(bad)} sorunlu")
     return 1 if bad else 0
+
+
+def checklist(item: dict) -> str:
+    """What to prepare for one application, from the record only. Nothing is sent and no text is written for the user."""
+    lines = [f"# {item.get('baslik')}", "", f"- Kurum: {item.get('kurum', '')} ({item.get('ulke', '')})", f"- Sayfa: {item.get('link')}"]
+    for label, key in (("Son başvuru", "son_basvuru"), ("Saat", "son_basvuru_saat"), ("Saat dilimi", "saat_dilimi"), ("Burs son başvuru", "burs_son_basvuru"),
+                       ("Tarih notu", "son_basvuru_metin"), ("Başvuru ücreti", "basvuru_ucreti"), ("Mecburi hizmet / geri ödeme", "zorunlu_hizmet")):
+        if item.get(key):
+            lines.append(f"- {label}: {item[key]}")
+    funding = (item.get("finansman") or {}).get("metin")
+    if funding:
+        lines.append(f"- Finansman: {funding}")
+    if item.get("tarih_tahmini"):
+        lines.append("- DİKKAT: tarihin yılı sayfada yazmıyor, teyit et")
+    if item.get("resmi") is not True:
+        lines.append("- DİKKAT: resmî sayfadan doğrulanmadı")
+    lines += ["", "## Şartlar"] + [f"- [ ] {r.get('metin') or r.get('alan')} ({r.get('tur')})" for r in item.get("sartlar_liste") or []]
+    if item.get("sartlar"):
+        lines += ["", item["sartlar"]]
+    lines += ["", "## Belgeler (sayfadaki listeyle karşılaştır)", "- [ ] Akademik CV", "- [ ] Niyet mektubu (kendi sözlerinle)", "- [ ] Transkript ve diploma (gerekiyorsa tercümeli)",
+              "- [ ] Dil belgesi", "- [ ] Referans mektupları (hocaların kendisi yazar ve gönderir)", "- [ ] Pasaport", "",
+              "## Göndermeden önce", "- [ ] Kurumun yapay zekâ kullanım kuralını oku", "- [ ] Beyan ve onay kutularını kendin doldur", "- [ ] Aynı programa daha önce başvurmadığını kontrol et"]
+    return "\n".join(lines) + "\n"
