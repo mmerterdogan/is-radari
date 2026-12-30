@@ -38,7 +38,7 @@ export function createAcademic({ esc, entry, fmtDate, today, addDays, icsFile, i
     if (next) {
       const left = daysLeft(next.tarih);
       const at = next.tarih === o.son_basvuru && o.son_basvuru_saat ? ` ${o.son_basvuru_saat} ${o.saat_dilimi || ""}` : "";
-      return `<span class="${left <= 14 ? "soon" : ""}">⏳ ${next.tur === "Burs" ? "Burs: " : ""}${esc(fmtDate(next.tarih))}${esc(at)} (${left} gün)</span>`;
+      return `<span class="${left <= 14 ? "soon" : ""}">⏳ ${next.tur === "Burs" ? "Burs: " : ""}${esc(fmtDate(next.tarih))}${esc(at)} (${left} gün)${o.tarih_tahmini ? " · yıl teyitsiz" : ""}</span>`;
     }
     if (isPast(o, today())) return "<span>⏳ Kapandı</span>";
     return `<span>⏳ ${esc(o.son_basvuru_metin || (o.tahmini_donem ? `Tahmini dönem: ${o.tahmini_donem}` : "Tarih belirtilmemiş"))}</span>`;
@@ -113,7 +113,7 @@ export function createAcademic({ esc, entry, fmtDate, today, addDays, icsFile, i
       const due = nextDeadline(o, today()).tarih, a = verdict(o) || { eksik: [] };
       return STEPS.filter(([, , when]) => !when || when(a)).map(([days, text]) => ({ gun: addDays(due, -days), text, o }));
     }).sort((a, b) => a.gun.localeCompare(b.gun));
-    const line = (o) => { const n = nextDeadline(o, today()); return `<li><b>${esc(fmtDate(n.tarih))}</b> (${daysLeft(n.tarih)} gün) <a href="${esc(o.link)}" target="_blank" rel="noopener">${esc(o.baslik)}</a>${n.tur === "Burs" ? " · burs tarihi" : ""}</li>`; };
+    const line = (o) => { const n = nextDeadline(o, today()); return `<li><b>${esc(fmtDate(n.tarih))}</b> (${daysLeft(n.tarih)} gün) <a href="${esc(o.link)}" target="_blank" rel="noopener">${esc(o.baslik)}</a>${n.tur === "Burs" ? " · burs tarihi" : ""}${o.tarih_tahmini ? " · yıl teyitsiz" : ""}</li>`; };
     return `<div class="actions"><button class="btn" data-acad-ics="*">${mine.length ? "Kaydettiklerimin" : "Tüm"} son tarihlerini takvime ekle</button></div>
       <div class="group">Hazırlık sırası (kaydettiklerin)</div>
       ${tasks.length ? `<ul>${tasks.map((t) => `<li>${t.gun < today() ? "⚠️ " : ""}<b>${esc(fmtDate(t.gun))}</b> ${esc(t.text)} · ${esc(t.o.baslik)}</li>`).join("")}</ul>`

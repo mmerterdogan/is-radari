@@ -1080,6 +1080,2359 @@
    "kaynak": "https://www.teknofest.org/tr/yarismalar/insansiz-deniz-araci-yarismasi-2/",
    "resmi": true,
    "kontrol": "2026-12-30"
+  },
+  {
+   "baslik": "STRAINS - European Master in Advanced Solid Mechanics",
+   "kurum": "Université de Lille koordinasyonunda konsorsiyum",
+   "ulke": "Fransa",
+   "kategori": "Yüksek lisans programı",
+   "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon",
+   "tur": "Erasmus Mundus ortak yüksek lisans",
+   "alan": "ileri katı mekaniği, sonlu elemanlar",
+   "hedef": "yl2027",
+   "uygunluk": "Çok uygun",
+   "gerekce": "Katı mekaniği ve FEA ilgisine doğrudan karşılık veriyor. GNO eşiği yok, B2 belgesi yetiyor.",
+   "link": "https://www.master-strains.eu/how-to-apply/application-procedure",
+   "acilis": "2026-11-03",
+   "son_basvuru": "2027-02-03",
+   "son_basvuru_saat": "23:59",
+   "saat_dilimi": "Europe/Brussels",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": "Bu çağrıda başvuran EMJM bursuna da aday olur. Tutar başvuru sayfasında yazmıyor"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Makine, inşaat veya mekanik lisansı, en az B2 İngilizce (TOEFL, IELTS, Cambridge, EF SET ya da İngilizce eğitim yazısı). Asgari GNO yok. Sayfa çağrıyı 2026-2027 diye adlandırıyor.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "ingilizce",
+     "deger": "B2",
+     "metin": "En az B2, belge ya da İngilizce eğitim yazısı"
+    }
+   ],
+   "kaynak": "https://www.master-strains.eu/how-to-apply/application-procedure",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "ed86a32e82c4",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "FRP++ - European Master in Advanced Structural Analysis and Design using Composite Materials",
+   "kurum": "University of Minho, Girona, Napoli, Toulouse konsorsiyumu",
+   "ulke": "Portekiz",
+   "kategori": "Yüksek lisans programı",
+   "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon",
+   "tur": "Erasmus Mundus ortak yüksek lisans",
+   "alan": "kompozit yapılar, yapısal analiz",
+   "hedef": "yl2027",
+   "uygunluk": "Çok uygun",
+   "gerekce": "Yapısal analiz ve ileri malzeme ilgisiyle örtüşüyor. EMJM bursları yalnız ilk çağrıda.",
+   "link": "https://msc-frp.org/applications/",
+   "acilis": "",
+   "son_basvuru": "2027-01-31",
+   "son_basvuru_saat": "23:59",
+   "saat_dilimi": "UTC",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-10",
+   "finansman": {
+    "durum": "tam",
+    "metin": "Burs 25.800 euroya kadar: 9.000 euro ücret ve aylık 1.400 euro geçim. Kontenjan sınırlı"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Makine, inşaat, malzeme, havacılık vb. lisans (240 ECTS). IELTS 6.5 veya TOEFL iBT 72. Belgesiz başvuru mümkün ama puan düşebilir. UNINA hattı 300 ECTS ister. Kayıt için depozito (en az 250 euro).",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans 240 ECTS, 31 Temmuz 2027 öncesi mezuniyet"
+    },
+    {
+     "tur": "tercih",
+     "alan": "ielts",
+     "deger": 6.5,
+     "metin": "IELTS Academic 6.5, belgesiz başvuru daha düşük puan alabilir"
+    },
+    {
+     "tur": "tercih",
+     "alan": "toefl",
+     "deger": 72,
+     "metin": "TOEFL iBT 72"
+    }
+   ],
+   "kaynak": "https://msc-frp.org/applications/",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "4ddf6ee5ba85",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Erasmus Mundus Master in Mathematical Modelling, Simulation and Data Science (MathMods - mathsdisc)",
+   "kurum": "mathsdisc konsorsiyumu",
+   "ulke": "İtalya",
+   "kategori": "Yüksek lisans programı",
+   "alan_grubu": "Modelleme, simülasyon ve yapay zekâ",
+   "tur": "Erasmus Mundus ortak yüksek lisans",
+   "alan": "matematiksel modelleme, simülasyon, veri bilimi",
+   "hedef": "yl2027",
+   "uygunluk": "Stretch",
+   "gerekce": "Simülasyon ve yapay zekâ ilgisine uyuyor ancak GNO yüzde 75 üstü ve güçlü matematik isteniyor.",
+   "link": "https://www.mathsdisc.eu/admission/how-to-apply/",
+   "acilis": "2026-12-16",
+   "son_basvuru": "2027-02-26",
+   "son_basvuru_saat": "17:00",
+   "saat_dilimi": "CET",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": "EMJM, bölge hedefli ve konsorsiyum bursu seçenekleri var. Tutar sayfada okunmadı"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Matematik ya da mühendislik lisansı (180 ECTS), CGPA yüzde 75 üstü, IELTS 6.5 veya TOEFL iBT 80 (İngilizce eğitim alana muafiyet).",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "gno_lisans",
+     "deger": null,
+     "metin": "CGPA yüzde 75 üstü (4'lük karşılığı kurumca değerlendirilir)"
+    },
+    {
+     "tur": "muaf",
+     "alan": "ielts",
+     "deger": 6.5,
+     "metin": "Lisans tamamen İngilizce ise resmî yazıyla muaf"
+    },
+    {
+     "tur": "muaf",
+     "alan": "toefl",
+     "deger": 80,
+     "metin": "TOEFL iBT 80, aynı muafiyet"
+    }
+   ],
+   "kaynak": "https://www.mathsdisc.eu/admission/how-to-apply/",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "0f62ee0d48a6",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "EU4M - Erasmus Mundus Joint Master in Mechatronic Engineering",
+   "kurum": "Universidad de Oviedo koordinasyonunda konsorsiyum",
+   "ulke": "İspanya",
+   "kategori": "Yüksek lisans programı",
+   "alan_grubu": "Robotik, mekatronik ve kontrol",
+   "tur": "Erasmus Mundus ortak yüksek lisans",
+   "alan": "mekatronik",
+   "hedef": "yl2027",
+   "uygunluk": "Uygun",
+   "gerekce": "Mekatronik ve robotik ilgisine uygun. Ders dili ülkeye göre değiştiği için ikinci dil şartı engel olabilir.",
+   "link": "https://www.eu4m.eu/students/admission-criteria",
+   "acilis": "",
+   "son_basvuru": "2027-01-15",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "Ana sayfa 2027-2029 kaydı için 15 Ocak diyor, yıl ayrıca yazılmıyor. Kendi ödeyenler için 15 Mayıs",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": "EMJM bursu başvurusu açık. Tutar sayfada okunmadı"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Makine, elektrik, mekatronik vb. 180 ECTS lisans. Almanca, İspanyolca, Fransızca, İngilizce arasından en az ikisinde yeterlik: ilk ülke dilinde B1, ikincide A2. İngilizce yalnız İsveç ayağında öğretim dili. GNO eşiği yok.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "diger",
+     "deger": null,
+     "metin": "İki dilde yeterlik (ilk ülke B1, ikinci ülke A2)"
+    }
+   ],
+   "kaynak": "https://www.eu4m.eu",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "tarih_tahmini": true,
+   "id": "4a4704b4f345",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "DEAI - Erasmus Mundus Data Engineering and Artificial Intelligence",
+   "kurum": "Université libre de Bruxelles koordinasyonunda konsorsiyum",
+   "ulke": "Belçika",
+   "kategori": "Yüksek lisans programı",
+   "alan_grubu": "Modelleme, simülasyon ve yapay zekâ",
+   "tur": "Erasmus Mundus ortak yüksek lisans",
+   "alan": "veri mühendisliği, yapay zekâ",
+   "hedef": "yl2027",
+   "uygunluk": "Stretch",
+   "gerekce": "Yapay zekâ ilgisine uyuyor ama bilgisayar bilimi ağırlıklı lisans isteniyor.",
+   "link": "https://deai.ulb.be/home/students/admission/",
+   "acilis": "2026-10-20",
+   "son_basvuru": "2027-01-18",
+   "son_basvuru_saat": "11:00",
+   "saat_dilimi": "UTC",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": "Burslu dönem var. Tutar sayfada okunmadı"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Bilgisayar bilimi ağırlıklı 180 ECTS lisans, B2 İngilizce sınav belgesi (IELTS 5.5 örnek). Referanslar 25 Ocak 2027.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Bilgisayar bilimi ağırlıklı 180 ECTS lisans"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "ielts",
+     "deger": 5.5,
+     "metin": "IELTS Academic 5.5 ya da eşdeğer B2 sınavı"
+    }
+   ],
+   "kaynak": "https://deai.ulb.be/home/students/admission/",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "8144f2d79cd0",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "EMSSE - European Master in Sustainable Systems Engineering",
+   "kurum": "EMSSE konsorsiyumu",
+   "ulke": "Fransa",
+   "kategori": "Yüksek lisans programı",
+   "alan_grubu": "Robotik, mekatronik ve kontrol",
+   "tur": "Erasmus Mundus ortak yüksek lisans",
+   "alan": "sistem mühendisliği, kontrol",
+   "hedef": "yl2027",
+   "uygunluk": "Uygun",
+   "gerekce": "Kontrol ve mühendislik otomasyonu ilgisine yakın. Makine lisansı ön değerlendirmeyle kabul ediliyor.",
+   "link": "https://emsse.eu/admission-and-scholarships/admission/",
+   "acilis": "2026-11-15",
+   "son_basvuru": "2027-02-15",
+   "son_basvuru_saat": "23:59",
+   "saat_dilimi": "Europe/Paris",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": "Burs sayfası ayrı, tutar okunmadı"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "180 ECTS ilgili lisans, IELTS 6.5 veya TOEFL iBT 87 (İngilizce eğitim alan beyan verebilir). İngilizce belgesi 10 Haziran'a kadar. GNO eşiği yok.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    },
+    {
+     "tur": "muaf",
+     "alan": "ielts",
+     "deger": 6.5,
+     "metin": "Tamamen İngilizce eğitim alan beyanla muaf"
+    },
+    {
+     "tur": "muaf",
+     "alan": "toefl",
+     "deger": 87,
+     "metin": "TOEFL iBT 87"
+    }
+   ],
+   "kaynak": "https://emsse.eu/admission-and-scholarships/admission/",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "23b13f7488a5",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Erasmus Mundus Joint Master in Multiphase Systems for Sustainable Engineering",
+   "kurum": "Mines Saint-Étienne koordinasyonunda konsorsiyum",
+   "ulke": "Fransa",
+   "kategori": "Yüksek lisans programı",
+   "alan_grubu": "Üretim, malzeme ve akışkan",
+   "tur": "Erasmus Mundus ortak yüksek lisans",
+   "alan": "çok fazlı akışlar, proses",
+   "hedef": "yl2027",
+   "uygunluk": "Uygun",
+   "gerekce": "CFD ve çoklu fizik ilgisine yakın. GNO eşiği yüzde 65.",
+   "link": "https://multiphase-master.eu/a-programme-for-me/entry-requirements",
+   "acilis": "2026-11-16",
+   "son_basvuru": "2027-01-31",
+   "son_basvuru_saat": "23:59",
+   "saat_dilimi": "Europe/Paris",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": "EMJM bursu başvurusu açık. Tutar okunmadı"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Lisans (diploma en erken 31 Ocak 2024 tarihli), GNO ölçeğin en az yüzde 65'i, IELTS 6.5 veya TOEFL iBT 88. Test sonucu 11 Nisan'a kadar yüklenebilir.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "gno_lisans",
+     "deger": 2.6,
+     "metin": "Ölçek üst sınırının en az yüzde 65'i"
+    },
+    {
+     "tur": "kosullu",
+     "alan": "ielts",
+     "deger": 6.5,
+     "metin": "Sonuç 11 Nisan'a kadar verilebilir"
+    },
+    {
+     "tur": "kosullu",
+     "alan": "toefl",
+     "deger": 88,
+     "metin": "TOEFL iBT 88"
+    }
+   ],
+   "kaynak": "https://www.multiphase-master.eu/",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "34e21533258d",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "EPICO+ - Erasmus Mundus Electric Vehicle Propulsion and Control",
+   "kurum": "École Centrale de Nantes koordinasyonunda konsorsiyum",
+   "ulke": "Fransa",
+   "kategori": "Yüksek lisans programı",
+   "alan_grubu": "Robotik, mekatronik ve kontrol",
+   "tur": "Erasmus Mundus ortak yüksek lisans",
+   "alan": "elektrikli araç tahrik ve kontrol",
+   "hedef": "yl2027",
+   "uygunluk": "Stretch",
+   "gerekce": "Otomotiv ilgisine uyuyor ama elektrik ya da kontrol ağırlıklı lisans isteniyor.",
+   "link": "https://master-epico.ec-nantes.fr/english-version/admission/deadlines",
+   "acilis": "2026-11-01",
+   "son_basvuru": "2027-01-31",
+   "son_basvuru_saat": "23:59",
+   "saat_dilimi": "CET",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": "EMJM ve konsorsiyum bursları. Tutar okunmadı"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Elektrik, kontrol ya da kontrol bağlantılı mekatronik alanında 180 ECTS. IELTS 6.5 veya TOEFL iBT 80 (İngilizce eğitim alana muafiyet). Burssuz son tarih 30 Nisan 2027.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Elektrik ya da kontrol alanında lisans"
+    },
+    {
+     "tur": "muaf",
+     "alan": "ielts",
+     "deger": 6.5,
+     "metin": "İngilizce eğitim yazısıyla muaf"
+    },
+    {
+     "tur": "muaf",
+     "alan": "toefl",
+     "deger": 80,
+     "metin": "TOEFL iBT 80"
+    }
+   ],
+   "kaynak": "https://master-epico.ec-nantes.fr/english-version/admission/deadlines",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "e689da2a1026",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "AMASE - Joint European Master in Advanced Materials Science and Engineering",
+   "kurum": "EUSMAT (Saarland, UPC, Lorraine, LTU, Leoben, Padova)",
+   "ulke": "Almanya",
+   "kategori": "Yüksek lisans programı",
+   "alan_grubu": "Üretim, malzeme ve akışkan",
+   "tur": "Erasmus Mundus ortak yüksek lisans",
+   "alan": "ileri malzeme bilimi",
+   "hedef": "yl2027",
+   "uygunluk": "Uygun",
+   "gerekce": "Malzeme ve ileri imalat ilgisine uygun. Burslu başvuruda giriş üniversitesine göre tarih değişiyor.",
+   "link": "https://www.eusmat.net/international-studies/master/amase/application/deadlines/",
+   "acilis": "",
+   "son_basvuru": "2027-02-15",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "LTU girişlileri için 15 Ocak 2027",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "kismi",
+    "metin": "Tam ve kısmi EMJM bursları var. AB dışı katılım ücreti dönem başı 4.500 euro"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Giriş üniversitesi LTU ise burslu son tarih 15 Ocak 2027, UPC, UdS, UL, MUL, UNIPD için 15 Şubat 2027. Kendi ödeyen üçüncü ülke adayı 31 Mart 2027. Dil ve not şartı ayrı sayfada, okunmadı.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    }
+   ],
+   "kaynak": "https://www.eusmat.net/international-studies/master/amase/application/deadlines/",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "b2e41bc2338e",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "EMShip+ - Advanced Design of Sustainable Ships and Offshore Structures",
+   "kurum": "Université de Liège koordinasyonunda konsorsiyum",
+   "ulke": "Belçika",
+   "kategori": "Yüksek lisans programı",
+   "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon",
+   "tur": "Erasmus Mundus ortak yüksek lisans",
+   "alan": "gemi ve açık deniz yapıları",
+   "hedef": "yl2027",
+   "uygunluk": "Uygun",
+   "gerekce": "Yapısal analiz ve CFD uygulaması olan makine mezununa açık.",
+   "link": "https://www.emship.eu/how-to-apply",
+   "acilis": "2026-10-01",
+   "son_basvuru": "2027-01-31",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "31 Ocak yalnız burs başvurusu için",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": "Burs var, ücret uyruğa göre değişiyor. Tutar okunmadı"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Makine ya da gemi mühendisliği lisansı, IELTS 6.5 (her bölüm 6.0) veya TOEFL iBT 92. İngilizce lisans otomatik muafiyet vermiyor. GNO eşiği yok.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "ielts",
+     "deger": 6.5,
+     "metin": "Her bölüm en az 6.0"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "toefl",
+     "deger": 92,
+     "metin": "Her bölüm en az 20"
+    }
+   ],
+   "kaynak": "https://www.emship.eu/how-to-apply",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "9e2cf9a8534f",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "AMIR - Advanced Materials Innovative Recycling",
+   "kurum": "Université de Bordeaux koordinasyonunda konsorsiyum",
+   "ulke": "Fransa",
+   "kategori": "Yüksek lisans programı",
+   "alan_grubu": "Üretim, malzeme ve akışkan",
+   "tur": "Ortak yüksek lisans (EIT)",
+   "alan": "malzeme geri dönüşümü",
+   "hedef": "yl2027",
+   "uygunluk": "Uygun",
+   "gerekce": "Malzeme ilgisine yakın. Bu dönemde Erasmus Mundus değil EIT bursu veriliyor.",
+   "link": "https://www.amir-em-master.com/admission/application-guidelines/",
+   "acilis": "",
+   "son_basvuru": "2027-01-29",
+   "son_basvuru_saat": "12:00",
+   "saat_dilimi": "Europe/Paris",
+   "son_basvuru_metin": "Sayfada 29 Ocak yazıyor, yıl 2027-2029 çağrısından çıkarıldı",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": "EIT bursu (Erasmus Mundus değil). Tutar okunmadı"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Belgeler İngilizce olmalı. Derece ve dil eşiği okunan sayfada yok.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    }
+   ],
+   "kaynak": "https://www.amir-em-master.com/admission/application-guidelines/",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "tarih_tahmini": true,
+   "id": "f70e029e0f2b",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "KTH Scholarship",
+   "kurum": "KTH Royal Institute of Technology",
+   "ulke": "İsveç",
+   "kategori": "Burs ve program",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "Üniversite bursu",
+   "alan": "mühendislik yüksek lisansı",
+   "hedef": "yl2027",
+   "uygunluk": "Uygun",
+   "gerekce": "Makine alanındaki programlar için tam ücret muafiyeti. Geçim karşılanmadığı için tek başına yetmez.",
+   "link": "https://www.kth.se/en/studies/master/kth-scholarship-1.72827",
+   "acilis": "2026-12-01",
+   "son_basvuru": "2027-01-15",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "kismi",
+    "metin": "İki yıl okul ücretinin tamamı. Geçim gideri yok"
+   },
+   "basvuru_ucreti": "var (tutar okunmadı)",
+   "zorunlu_hizmet": "",
+   "sartlar": "Ücretli öğrenci olmak, KTH programını birinci tercih yazmak, başvuru ücretini ödemek. Program belgeleri 1 Şubat.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "uyruk",
+     "deger": "AB/AEA dışı",
+     "metin": "Ücret ödeyen öğrenciler",
+     "tr_acik": true
+    }
+   ],
+   "kaynak": "https://www.kth.se/en/studies/master/kth-scholarship-1.72827",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "7aa476f5f400",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Aalto University Master's Programmes + Excellence Scholarship",
+   "kurum": "Aalto University",
+   "ulke": "Finlandiya",
+   "kategori": "Burs ve program",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "Program ve üniversite bursu",
+   "alan": "teknoloji yüksek lisansı",
+   "hedef": "yl2027",
+   "uygunluk": "Uygun",
+   "gerekce": "Makine programları İngilizce, burs ücretin tamamını karşılayabiliyor. Son tarih çok yakın.",
+   "link": "https://www.aalto.fi/en/admission-services/apply-to-masters-programmes",
+   "acilis": "2026-12-07",
+   "son_basvuru": "2027-01-05",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "Europe/Helsinki",
+   "son_basvuru_metin": "Kapanış saati sürümlere göre 15:00 ya da 23:59",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "kismi",
+    "metin": "Ücret 17.000 euro/yıl, Excellence bursu ücretin yüzde 100'ü. Geçim karşılanmaz (aylık en az 800 euro)"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Burs başvuru formunda seçilir, sonradan istenemez. Belgeler 12 Ocak 2027. Tarihler aalto.fi arama özetinden, başvuru sayfası açılamadı. Ücret ve burs koşulu aalto.fi burs sayfasından okundu.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    }
+   ],
+   "kaynak": "https://www.aalto.fi/en/admission-services/apply-to-masters-programmes",
+   "resmi": false,
+   "kontrol": "2026-12-30",
+   "id": "a1c5eca9aec7",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Chalmers Master's Scholarships (Avancez, IPOET, Adlerbert)",
+   "kurum": "Chalmers University of Technology",
+   "ulke": "İsveç",
+   "kategori": "Burs ve program",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "Üniversite bursu",
+   "alan": "mühendislik yüksek lisansı",
+   "hedef": "yl2027",
+   "uygunluk": "Uygun",
+   "gerekce": "Mekanik, imalat ve hesaplamalı programları güçlü. Ücret ödeyen adaylara açık.",
+   "link": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+   "acilis": "",
+   "son_basvuru": "2027-02-01",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "Sayfa 'Aralık ortasından 1 Şubat'a' diyor, yıl yazmıyor",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": "Burslar iki yıl geçerli. Kapsam oranı okunan sayfada yok"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Önce universityadmissions.se program başvurusu yapılmalı, başvuru numarasıyla burs istenir.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    }
+   ],
+   "kaynak": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "tarih_tahmini": true,
+   "id": "b9a035e374b9",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "DTU Tuition Fee Waiver (MSc)",
+   "kurum": "Technical University of Denmark",
+   "ulke": "Danimarka",
+   "kategori": "Burs ve program",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "Ücret muafiyeti",
+   "alan": "mühendislik yüksek lisansı",
+   "hedef": "yl2027",
+   "uygunluk": "Stretch",
+   "gerekce": "Topoloji optimizasyonunda güçlü okul. Muafiyet sayısı çok az ve rekabet yüksek.",
+   "link": "https://www.dtu.dk/english/education/graduate/fees-and-funding/tuition_fee_waivers",
+   "acilis": "",
+   "son_basvuru": "2027-01-15",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "Yinelenen takvim 15 Ocak, sayfada yıl yazmıyor",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "kismi",
+    "metin": "İki yıllık okul ücreti muafiyeti. Geçim yok"
+   },
+   "basvuru_ucreti": "var (tutar okunmadı)",
+   "zorunlu_hizmet": "",
+   "sartlar": "Güz girişi. Ayrı kişisel beyan şart. Başvuru ücreti ödenmeli, dil şartı son tarihte sağlanmalı.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    }
+   ],
+   "kaynak": "https://www.dtu.dk/english/education/graduate/fees-and-funding/tuition_fee_waivers",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "tarih_tahmini": true,
+   "id": "67302d895312",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Eiffel Excellence Scholarship Program 2027",
+   "kurum": "Campus France (Fransa hükümeti)",
+   "ulke": "Fransa",
+   "kategori": "Burs ve program",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "Hükümet bursu",
+   "alan": "yüksek lisans ve doktora",
+   "hedef": "yl2027",
+   "uygunluk": "Stretch",
+   "gerekce": "Fransız kurumu aday gösterirse güçlü bir hükümet bursu. Adayın kendisi başvuramıyor.",
+   "link": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+   "acilis": "2026-10-01",
+   "son_basvuru": "2027-01-06",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "Kurumların Campus France'a son teslimi",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "kismi",
+    "metin": "Tutar 2027 yönetmeliğinde, okunmadı"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Yalnız Fransız yükseköğretim kurumları başvurur, kurumun iç son tarihi daha erkendir. Yüksek lisansta yaş en çok 29.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "yas",
+     "deger": 29,
+     "metin": "Yüksek lisansta en çok 29 yaş"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "diger",
+     "deger": null,
+     "metin": "Fransız kurumunun adaylığı"
+    }
+   ],
+   "kaynak": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "05882a420a0f",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Scholarship for Excellence (non-EU Master's) - TU/e",
+   "kurum": "Eindhoven University of Technology",
+   "ulke": "Hollanda",
+   "kategori": "Burs ve program",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "Üniversite bursu",
+   "alan": "makine mühendisliği (mikroçip teknolojisi odaklı)",
+   "hedef": "yl2027",
+   "uygunluk": "Stretch",
+   "gerekce": "Makine mühendisliği seçili programlar arasında ama odak mikroçip ve rekabet yüksek.",
+   "link": "https://www.tue.nl/en/education/become-a-tue-student/scholarships-and-grants",
+   "acilis": "",
+   "son_basvuru": "2027-01-01",
+   "son_basvuru_saat": "23:59",
+   "saat_dilimi": "CET",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "kismi",
+    "metin": "Tutar sayfada yok. Kalan ücret öğrenci tarafından ödenir"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "AB dışı, çok başarılı yüksek lisans adayları. Applied Physics, Electrical, Mechanical, Math and CS programları.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    }
+   ],
+   "kaynak": "https://www.tue.nl/en/education/become-a-tue-student/scholarships-and-grants",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "60efb4f2a58a",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "TEV-Fransa Büyükelçiliği Fransa Yüksek Lisans Bursu 2027",
+   "kurum": "Türk Eğitim Vakfı",
+   "ulke": "Fransa",
+   "kategori": "Burs ve program",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "Vakıf bursu",
+   "alan": "tıp ve sahne sanatları dışı tüm alanlar",
+   "hedef": "yl2027",
+   "uygunluk": "Stretch",
+   "gerekce": "Fransa devlet üniversiteleri için. TEV GNO şartı büyük olasılıkla geçerli, ayrıntı sayfası okunamadı.",
+   "link": "https://www.tev.org.tr/burs/tr/29/fransa-buyukelciligi-fransa-burslari",
+   "acilis": "2026-11-09",
+   "son_basvuru": "2027-02-08",
+   "son_basvuru_saat": "17:00",
+   "saat_dilimi": "Europe/Istanbul",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "kismi",
+    "metin": "İlk 10 ay burs, iki yıllık programda 10 ay uzatılabilir"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Tarih ve kapsam TEV genel bilgi sayfasından. GNO, dil ve geri ödeme ayrıntısı okunamadı.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    }
+   ],
+   "kaynak": "https://www.tev.org.tr/burs-yurt-disi-burslar-genel-bilgiler/tr/15",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "9d0246361e86",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "TEV-ŞÖLEN Almanya-İtalya Yüksek Lisans Bursu 2027",
+   "kurum": "Türk Eğitim Vakfı ve ŞÖLEN",
+   "ulke": "İtalya",
+   "kategori": "Burs ve program",
+   "alan_grubu": "Robotik, mekatronik ve kontrol",
+   "tur": "Vakıf bursu",
+   "alan": "makine, robotik ve otomasyon, yazılım",
+   "hedef": "yl2027",
+   "uygunluk": "Stretch",
+   "gerekce": "Makine ve robotik alanları kapsamda. TEV not şartı olabilir, ayrıntı sayfası okunamadı.",
+   "link": "https://www.tev.org.tr/burs-yurt-disi-burslar-genel-bilgiler/tr/15",
+   "acilis": "2026-10-12",
+   "son_basvuru": "2027-03-01",
+   "son_basvuru_saat": "17:00",
+   "saat_dilimi": "Europe/Istanbul",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "kismi",
+    "metin": "Tutar okunmadı, en fazla 2 yıl"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "Mezuniyet sonrası 3 yıl ŞÖLEN'de çalışma",
+   "sartlar": "İtalya ve Almanya programları. Not ve dil ayrıntısı okunamadı.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    }
+   ],
+   "kaynak": "https://www.tev.org.tr/burs-yurt-disi-burslar-genel-bilgiler/tr/15",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "87617e315c5f",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "TEV-TEV UK Imperial College London Yüksek Lisans Bursu 2027",
+   "kurum": "Türk Eğitim Vakfı, TEV UK, Imperial College London",
+   "ulke": "İngiltere",
+   "kategori": "Burs ve program",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "Vakıf bursu",
+   "alan": "mühendislik ve doğa bilimleri (1 yıl)",
+   "hedef": "yl2027",
+   "uygunluk": "Stretch",
+   "gerekce": "Tam kapsamlı ama GNO 3.0 ya da UK 2:2 kabulü ve Imperial kabulü gerekiyor.",
+   "link": "https://www.tev.org.tr/burs/tr/35/tev-tev-uk-eczacibasi-imperial-college-ingiltere-yuksek-lisans-bursu",
+   "acilis": "2026-11-09",
+   "son_basvuru": "2027-03-15",
+   "son_basvuru_saat": "17:00",
+   "saat_dilimi": "Europe/Istanbul",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "tam",
+    "metin": "Okul ücreti ve yaşam gideri (yaklaşık 23.800 GBP/yıl), en çok 3 bursiyer"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "GNO 3.0/4 (UK second-class derece de kabul edilir), 35 yaş altı, İngilizce şartı 30 Haziran 2027'ye kadar.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "gno_lisans",
+     "deger": 3.0,
+     "metin": "3.0/4 ya da second-class honours"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "yas",
+     "deger": 35,
+     "metin": "35 yaş altı"
+    },
+    {
+     "tur": "kosullu",
+     "alan": "ingilizce",
+     "deger": "C1",
+     "metin": "Okulun İngilizce şartı 30 Haziran 2027'ye kadar"
+    }
+   ],
+   "kaynak": "https://www.tev.org.tr/burs/tr/35/tev-tev-uk-eczacibasi-imperial-college-ingiltere-yuksek-lisans-bursu",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "ba0cf2952ce4",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Master Mind Scholarship - KU Leuven 2027-2028",
+   "kurum": "KU Leuven / Flaman hükümeti",
+   "ulke": "Belçika",
+   "kategori": "Burs ve program",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "Üniversite bursu",
+   "alan": "mühendislik yüksek lisansı",
+   "hedef": "yl2027",
+   "uygunluk": "Stretch",
+   "gerekce": "Güçlü makine programları. Yalnız 3 burs ve çok yüksek not beklentisi.",
+   "link": "https://www.kuleuven.be/scholarships/year/2027-2028/master-mind-scholarship",
+   "acilis": "2026-10-15",
+   "son_basvuru": "2027-01-15",
+   "son_basvuru_saat": "23:59",
+   "saat_dilimi": "CET",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "kismi",
+    "metin": "Program boyunca 10.750 euro, ücret yaklaşık 1.200 euro/yıl"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Yüksek GNO, İngilizce sınavı 15 Ocak'tan önce girilmiş olmalı (sonuç sonra eklenebilir). Aynı tarihte program başvurusu da tamamlanmalı. Bilgiler ön duyuru.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "gno_lisans",
+     "deger": null,
+     "metin": "Yüksek not ortalaması, sayısal eşik yok"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "ingilizce",
+     "deger": "B2",
+     "metin": "Sınav 15 Ocak öncesi, eşik programa göre"
+    }
+   ],
+   "kaynak": "https://www.kuleuven.be/scholarships/year/2027-2028/master-mind-scholarship",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "7f68935afd25",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "COMMAS - Computational Mechanics of Materials and Structures M.Sc.",
+   "kurum": "Universität Stuttgart",
+   "ulke": "Almanya",
+   "kategori": "Yüksek lisans programı",
+   "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon",
+   "tur": "İngilizce yüksek lisans (Almanya)",
+   "alan": "hesaplamalı mekanik",
+   "hedef": "yl2027",
+   "uygunluk": "Çok uygun",
+   "gerekce": "Hesaplamalı mekanik ve FEA ilgisinin tam karşılığı. Ücret düşük ama sıfır değil.",
+   "link": "https://www.commas.uni-stuttgart.de/admission",
+   "acilis": "2026-11-15",
+   "son_basvuru": "2027-02-15",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-10",
+   "finansman": {
+    "durum": "ucretli",
+    "metin": "AB dışı dönem başı 1.500 euro. Hilti bursu ve vakıf bursları anılıyor"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Mühendislik lisansı, IELTS 6.5 veya TOEFL iBT 86. PTE ve eğitim dili yazısı kabul edilmiyor. GNO eşiği yok.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "ielts",
+     "deger": 6.5,
+     "metin": "IELTS Online kabul edilmez"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "toefl",
+     "deger": 86,
+     "metin": "Home Edition kabul edilmez"
+    }
+   ],
+   "kaynak": "https://www.commas.uni-stuttgart.de/admission",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "45186fcdcd8e",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Mechatronics M.Sc. (International Study Program)",
+   "kurum": "TU Hamburg",
+   "ulke": "Almanya",
+   "kategori": "Yüksek lisans programı",
+   "alan_grubu": "Robotik, mekatronik ve kontrol",
+   "tur": "Harçsız İngilizce yüksek lisans (Almanya)",
+   "alan": "mekatronik",
+   "hedef": "yl2027",
+   "uygunluk": "Uygun",
+   "gerekce": "Harçsız İngilizce mekatronik programı. Çok iyi not beklentisi var.",
+   "link": "https://www.tuhh.de/tuhh/en/education/degree-courses/international-study-programs/mechatronics.html",
+   "acilis": "2026-12-01",
+   "son_basvuru": "2027-02-01",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "Yıllık pencere 1 Aralık - 1 Şubat, sayfada yıl yazmıyor",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-10",
+   "finansman": {
+    "durum": "ucretsiz",
+    "metin": "Harç yok, dönemlik katkı yaklaşık 300 euro"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Mekatronik ya da makine lisansı, çok iyi akademik başarı, IELTS 6.5 veya TOEFL iBT 90, matematik ve kontrol ön koşulları.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "ielts",
+     "deger": 6.5,
+     "metin": "IELTS 6.5"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "toefl",
+     "deger": 90,
+     "metin": "TOEFL iBT 90, ITP kabul edilmez"
+    }
+   ],
+   "kaynak": "https://www.tuhh.de/tuhh/en/education/degree-courses/international-study-programs/mechatronics.html",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "tarih_tahmini": true,
+   "id": "a32c1082c57a",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Computational Materials Science M.Sc.",
+   "kurum": "TU Bergakademie Freiberg",
+   "ulke": "Almanya",
+   "kategori": "Yüksek lisans programı",
+   "alan_grubu": "Üretim, malzeme ve akışkan",
+   "tur": "İngilizce yüksek lisans (Almanya)",
+   "alan": "hesaplamalı malzeme bilimi",
+   "hedef": "yl2027",
+   "uygunluk": "Uygun",
+   "gerekce": "Malzeme ve simülasyon ilgisine uygun İngilizce program.",
+   "link": "https://tu-freiberg.de/en/master-computational-materials-science",
+   "acilis": "",
+   "son_basvuru": "2027-04-15",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "Yıllık pencere 1 Ocak - 15 Nisan, sayfada yıl yazmıyor",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-10",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": "Ücret sayfada yazmıyor"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Makine, malzeme, fizik vb. lisans, yeterlik değerlendirmesi, IELTS 6.5 veya TOEFL iBT 90.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "ielts",
+     "deger": 6.5,
+     "metin": "IELTS 6.5"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "toefl",
+     "deger": 90,
+     "metin": "TOEFL iBT 90"
+    }
+   ],
+   "kaynak": "https://tu-freiberg.de/en/master-computational-materials-science",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "tarih_tahmini": true,
+   "id": "c0520991c575",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Computational Mechanics M.Sc.",
+   "kurum": "Technical University of Munich",
+   "ulke": "Almanya",
+   "kategori": "Yüksek lisans programı",
+   "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon",
+   "tur": "İngilizce yüksek lisans (Almanya)",
+   "alan": "hesaplamalı mekanik",
+   "hedef": "yl2027",
+   "uygunluk": "Stretch",
+   "gerekce": "Alanın en güçlü programlarından ama AB dışı ücret yüksek ve seçim nota dayalı.",
+   "link": "https://www.tum.de/en/studies/degree-programs/detail/computational-mechanics-master-of-science-msc",
+   "acilis": "",
+   "son_basvuru": "2027-05-31",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "Yıllık pencere 1 Ocak - 31 Mayıs, sayfada yıl yazmıyor",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-10",
+   "finansman": {
+    "durum": "ucretli",
+    "metin": "AB dışı dönem başı 6.800 euro, muafiyet ve burs olanakları var"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Lisans, puanlı yeterlik değerlendirmesi, İngilizce belgesi son tarihte hazır olmalı, referans, essay, VPD.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "ingilizce",
+     "deger": "B2",
+     "metin": "Yeterli İngilizce belgesi"
+    }
+   ],
+   "kaynak": "https://www.tum.de/en/studies/degree-programs/detail/computational-mechanics-master-of-science-msc",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "tarih_tahmini": true,
+   "id": "1582eb4d5b65",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "University of Twente Scholarship 2027",
+   "kurum": "University of Twente",
+   "ulke": "Hollanda",
+   "kategori": "Burs ve program",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "Üniversite bursu",
+   "alan": "yüksek lisans",
+   "hedef": "yl2027",
+   "uygunluk": "Stretch",
+   "gerekce": "Sınıfın ilk yüzde 5-10'u şartı zorlayıcı.",
+   "link": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
+   "acilis": "2026-10-15",
+   "son_basvuru": "2027-04-01",
+   "son_basvuru_saat": "16:00",
+   "saat_dilimi": "CET",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "kismi",
+    "metin": "Yıllık 3.000-22.000 euro, tam burs değil"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "AB dışı, Eylül 2027 için kabul almış, mezun sınıfının ilk yüzde 5-10'unda.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "diger",
+     "deger": null,
+     "metin": "Sınıfın ilk yüzde 5-10'u"
+    }
+   ],
+   "kaynak": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "5bdb31e1398c",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "UC3M Tuition Scholarships for University Master's 2027-2028",
+   "kurum": "Universidad Carlos III de Madrid",
+   "ulke": "İspanya",
+   "kategori": "Burs ve program",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "Ücret bursu",
+   "alan": "yüksek lisans (makine ve ulaşım dahil programlar)",
+   "hedef": "yl2027",
+   "uygunluk": "Uygun",
+   "gerekce": "Geç son tarihli yedek seçenek. Kapsam kısmi.",
+   "link": "https://www.uc3m.es/postgraduate/scholarships/main/2027",
+   "acilis": "2026-12-02",
+   "son_basvuru": "2027-04-19",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "kismi",
+    "metin": "Okul ücretinin bir kısmı, oran sayfada yok"
+   },
+   "basvuru_ucreti": "var (tutar okunmadı)",
+   "zorunlu_hizmet": "",
+   "sartlar": "19 Nisan 2027'ye kadar program başvurusu ve başvuru ücreti, motivasyon mektubu.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    }
+   ],
+   "kaynak": "https://www.uc3m.es/postgraduate/scholarships/main/2027",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "2ecbf2bf24fd",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "TFMASA - Erasmus Mundus Transfers, Fluids and Materials in Aeronautical and Sustainable Applications",
+   "kurum": "TFMASA konsorsiyumu",
+   "ulke": "Fransa",
+   "kategori": "Yüksek lisans programı",
+   "alan_grubu": "Havacılık, uzay ve motor",
+   "tur": "Erasmus Mundus ortak yüksek lisans",
+   "alan": "havacılık akışkanları ve malzemeleri",
+   "hedef": "yl2027",
+   "uygunluk": "Uygun",
+   "gerekce": "CFD ve havacılık ilgisine uygun. 2027 çağrısı kapandı, sonraki döngü için takip.",
+   "link": "https://tfmasa.com/key-dates-admission/",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "2027-2029 çağrısı 1 Aralık 2026'da kapandı, sonraki büyük olasılıkla Eylül-Aralık 2027",
+   "baslangic": "2028-09",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": "EMJM bursu ve kendi ödeme seçenekleri"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "180 ECTS mekanik ya da fizik, IELTS 6.5 veya TOEFL iBT 93 (İngilizce eğitim alana muafiyet olabilir).",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    },
+    {
+     "tur": "muaf",
+     "alan": "ielts",
+     "deger": 6.5,
+     "metin": "Her bölüm 6, İngilizce eğitimde muafiyet olabilir"
+    }
+   ],
+   "kaynak": "https://tfmasa.com/key-dates-admission/",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "5214ebbced0d",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "JEMARO - Japan-Europe Master on Advanced Robotics",
+   "kurum": "École Centrale de Nantes konsorsiyumu",
+   "ulke": "Fransa",
+   "kategori": "Yüksek lisans programı",
+   "alan_grubu": "Robotik, mekatronik ve kontrol",
+   "tur": "Erasmus Mundus ortak yüksek lisans",
+   "alan": "ileri robotik",
+   "hedef": "yl2027",
+   "uygunluk": "Uygun",
+   "gerekce": "Robotik ilgisine uygun. Okunan tarih yalnız kendi ödeyenler için, konsorsiyum indirimi kısmi.",
+   "link": "https://jemaro.ec-nantes.fr/english-version/admission/deadlines",
+   "acilis": "",
+   "son_basvuru": "2027-03-10",
+   "son_basvuru_saat": "23:59",
+   "saat_dilimi": "CET",
+   "son_basvuru_metin": "Kendi ödeyen başvurusu",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "ucretli",
+    "metin": "AB dışı 12.000 euro/yıl. Konsorsiyum bursu kısmi ücret indirimi"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Koşul sayfası açılamadı.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    }
+   ],
+   "kaynak": "https://jemaro.ec-nantes.fr/english-version/admission/deadlines",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "537776747bcf",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "MS2 - Mechanics of Sustainable Materials and Structures",
+   "kurum": "MS2 Erasmus Mundus konsorsiyumu",
+   "ulke": "İtalya",
+   "kategori": "Yüksek lisans programı",
+   "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon",
+   "tur": "Erasmus Mundus ortak yüksek lisans",
+   "alan": "yapı ve malzeme mekaniği",
+   "hedef": "yl2027",
+   "uygunluk": "Stretch",
+   "gerekce": "Mekanik ilgisine uyuyor ama inşaat lisansı ağırlıklı ve not eşiği yüksek.",
+   "link": "https://www.ms2master.com/how-to-apply",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "burs için 15 Mart (sayfada yıl yerine 20XY yazıyor)",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "kismi",
+    "metin": "EMJM ve konsorsiyum bursları, AB dışı toplam ücret 13.600 euro, muafiyetli 7.600 euro"
+   },
+   "basvuru_ucreti": "yok",
+   "zorunlu_hizmet": "",
+   "sartlar": "İnşaat ya da eşdeğeri lisans, Alman ölçeğinde 2.8 ve üstü, B2 İngilizce. Başvuru ücretsiz.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "gno_lisans",
+     "deger": null,
+     "metin": "Alman ölçeğinde 2.8 (yaklaşık ilk yüzde 35)"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "ingilizce",
+     "deger": "B2",
+     "metin": "B2 ya da İngilizce lisans, Duolingo geçmez"
+    }
+   ],
+   "kaynak": "https://www.ms2master.com/how-to-apply",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "ed24c45fd4a2",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "FAMEAIS - Functional Advanced Materials Engineering with AI for Sustainability",
+   "kurum": "Grenoble INP koordinasyonunda konsorsiyum",
+   "ulke": "Fransa",
+   "kategori": "Yüksek lisans programı",
+   "alan_grubu": "Üretim, malzeme ve akışkan",
+   "tur": "Erasmus Mundus ortak yüksek lisans",
+   "alan": "ileri malzeme ve yapay zekâ",
+   "hedef": "yl2027",
+   "uygunluk": "Uygun",
+   "gerekce": "Malzeme ile yapay zekâ kesişimi. Açık tur yalnız kendi ödeyenlere.",
+   "link": "https://www.fame-master.eu/admissions/admission-criteria/",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "burslu tur tarihi yayımlı değil, kendi ödeyen turu 26 Mart 2027'de kapanıyor",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": "Burs var, açık turun kendi ödeyenlere olduğu yazıyor"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Fen ya da mühendislik lisansı, IELTS 6.5 (yazma 5.5) veya TOEFL iBT 92, iki referans.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    },
+    {
+     "tur": "muaf",
+     "alan": "ielts",
+     "deger": 6.5,
+     "metin": "AB/AEA üniversitesinde İngilizce eğitim belgesiyle muaf olabilir"
+    },
+    {
+     "tur": "muaf",
+     "alan": "toefl",
+     "deger": 92,
+     "metin": "TOEFL iBT 92"
+    }
+   ],
+   "kaynak": "https://www.fame-master.eu/admissions/admission-criteria/",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "b44e02858250",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "WAVES_Plus - Waves, Acoustics, Vibrations, Engineering and Sound",
+   "kurum": "WAVES Plus konsorsiyumu",
+   "ulke": "Fransa",
+   "kategori": "Yüksek lisans programı",
+   "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon",
+   "tur": "Erasmus Mundus ortak yüksek lisans",
+   "alan": "titreşim ve akustik",
+   "hedef": "yl2027",
+   "uygunluk": "Uygun",
+   "gerekce": "Titreşim ve yapısal dinamik ilgisine uygun yeni dönem.",
+   "link": "https://master-waves.eu/",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "başvurular 2026 sonunda açılacak diye yazıyor, kapanış yok",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": "İlk sıralardaki adaylara EMJM bursu"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Koşul eşiği yayımlı değil.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    }
+   ],
+   "kaynak": "https://master-waves.eu/",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "9e33bd91eae5",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "EMAI - European Master in Artificial Intelligence",
+   "kurum": "Universitat Pompeu Fabra koordinasyonunda konsorsiyum",
+   "ulke": "İspanya",
+   "kategori": "Yüksek lisans programı",
+   "alan_grubu": "Modelleme, simülasyon ve yapay zekâ",
+   "tur": "Erasmus Mundus ortak yüksek lisans",
+   "alan": "yapay zekâ",
+   "hedef": "yl2027",
+   "uygunluk": "Stretch",
+   "gerekce": "Yapay zekâ hedefine yakın, bilgisayar temeli gerekebilir.",
+   "link": "https://www.upf.edu/web/emai/",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "2027-2029 tarihleri doğrulanamadı, toplayıcı site 12 Ocak 2027 diyor",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": "EMJM bursu ve ücret muafiyetleri olduğu arama özetinde geçiyor"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Resmî sayfa 403 verdi, bilgi arama özetinden.",
+   "sartlar_liste": [],
+   "kaynak": "https://www.upf.edu/web/emai/",
+   "resmi": false,
+   "kontrol": "2026-12-30",
+   "id": "ea4cbf9bb59d",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "META 4.0 - Manufacturing 4.0 by Intelligent and Sustainable Technologies",
+   "kurum": "META 4.0 konsorsiyumu",
+   "ulke": "Fransa",
+   "kategori": "Yüksek lisans programı",
+   "alan_grubu": "Üretim, malzeme ve akışkan",
+   "tur": "Erasmus Mundus ortak yüksek lisans",
+   "alan": "akıllı imalat",
+   "hedef": "yl2027",
+   "uygunluk": "Çok uygun",
+   "gerekce": "İleri imalat ve dijital ikiz ilgisinin tam karşılığı. Tarih resmî siteden teyit edilmeli.",
+   "link": "https://www.master-meta4-0.eu",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "toplayıcı sitelere göre 15 Şubat 2027",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": "Burs türü konusunda kaynaklar çelişiyor"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Resmî site bağlantıyı kesti (ECONNRESET). Toplayıcılara göre makine, malzeme ya da mekatronik lisansı.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    }
+   ],
+   "kaynak": "https://www.master-meta4-0.eu",
+   "resmi": false,
+   "kontrol": "2026-12-30",
+   "id": "289290344112",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Master of Science in Engineering Programmes + Merit-Based International Scholarships",
+   "kurum": "Politecnico di Milano",
+   "ulke": "İtalya",
+   "kategori": "Burs ve program",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "Üniversite bursu",
+   "alan": "mühendislik yüksek lisansı",
+   "hedef": "yl2027",
+   "uygunluk": "Stretch",
+   "gerekce": "2027 burs tarihi 15 Aralık 2026'da kapandı, sonraki yıl için not edilmeli.",
+   "link": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "2027 çağrısı 15 Aralık 2026'da kapandı, gelecek yıl benzer",
+   "baslangic": "2028-09",
+   "finansman": {
+    "durum": "kismi",
+    "metin": "Platinum 10.000, Gold 8.000 euro ve ücret muafiyeti"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Burs için 1 Ekim - 1 Aralık arasında program başvurusu ve ücreti, form 15 Aralık'a kadar.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    }
+   ],
+   "kaynak": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "710e78f43468",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "ETH Zurich Excellence Scholarship and Opportunity Programme (ESOP)",
+   "kurum": "ETH Zürich",
+   "ulke": "İsviçre",
+   "kategori": "Burs ve program",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "Üniversite bursu",
+   "alan": "yüksek lisans",
+   "hedef": "yl2027",
+   "uygunluk": "Stretch",
+   "gerekce": "Sınıfın ilk yüzde 10'u isteniyor, ayrıca halen yüksek lisans öğrencisi olanlar uygun değil.",
+   "link": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "1-30 Kasım penceresi (2027 için kapandı)",
+   "baslangic": "2028-09",
+   "finansman": {
+    "durum": "tam",
+    "metin": "Dönem başı 13.500 CHF ve ücret muafiyeti"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Lisansta yaklaşık ilk yüzde 10, halen bir yüksek lisansa kayıtlı olmamak, tez ön önerisi.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "diger",
+     "deger": null,
+     "metin": "Halen yüksek lisans öğrencisi olmamak ve ilk yüzde 10"
+    }
+   ],
+   "kaynak": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "99f5f4dc21d7",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "EPFL Master's Excellence Fellowships",
+   "kurum": "EPFL",
+   "ulke": "İsviçre",
+   "kategori": "Burs ve program",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "Üniversite bursu",
+   "alan": "yüksek lisans",
+   "hedef": "yl2027",
+   "uygunluk": "Stretch",
+   "gerekce": "Güçlü mekanik araştırması, çok seçici.",
+   "link": "https://www.epfl.ch/education/master/master-excellence-fellowships/how-to-apply/",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "her yıl 15 Aralık (2027 girişi için geçti)",
+   "baslangic": "2028-09",
+   "finansman": {
+    "durum": "kismi",
+    "metin": "Dönem başı 10.000 CHF, en çok 4 dönem, yurt odası"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Dış adaylar için 15 Aralık. Yüksek lisans derecesi olmayanlar.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    }
+   ],
+   "kaynak": "https://www.epfl.ch/education/master/master-excellence-fellowships/how-to-apply/",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "9c749292c0ba",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Justus & Louise van Effen Excellence Scholarships",
+   "kurum": "TU Delft",
+   "ulke": "Hollanda",
+   "kategori": "Burs ve program",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "Üniversite bursu",
+   "alan": "MSc programları",
+   "hedef": "yl2027",
+   "uygunluk": "Stretch",
+   "gerekce": "Tam burs, çok yüksek not bekler.",
+   "link": "https://www.tudelft.nl/en/education/practical-matters/scholarships/justus-louise-van-effen-excellence-scholarships",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "1 Aralık (2027 girişi için büyük olasılıkla geçti)",
+   "baslangic": "2028-09",
+   "finansman": {
+    "durum": "tam",
+    "metin": "Okul ücreti ve geçime katkı"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "TU Delft sayfası 403 verdi, bilgi arama özetinden.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    }
+   ],
+   "kaynak": "https://www.tudelft.nl/en/education/practical-matters/scholarships/justus-louise-van-effen-excellence-scholarships",
+   "resmi": false,
+   "kontrol": "2026-12-30",
+   "id": "95647abaf251",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Chevening Türkiye Awards",
+   "kurum": "UK Hükümeti",
+   "ulke": "İngiltere",
+   "kategori": "Burs ve program",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "Hükümet bursu",
+   "alan": "1 yıllık yüksek lisans",
+   "hedef": "yl2027",
+   "uygunluk": "Stretch",
+   "gerekce": "İki yıl iş deneyimi şartı nedeniyle ancak ileride.",
+   "link": "https://www.gov.uk/government/news/applications-for-20272028-chevening-turkiye-awards-are-now-open",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "2027/28 turu 6 Ekim 2026'da kapandı, sonraki Ağustos-Ekim 2027",
+   "baslangic": "2028-09",
+   "finansman": {
+    "durum": "tam",
+    "metin": "Tam finanse bir yıllık yüksek lisans"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "Burs sonrası en az 2 yıl ülkeye dönüş",
+   "sartlar": "Lisans sonrası en az 2.800 saat iş deneyimi, üç program başvurusu.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "deneyim_yil",
+     "deger": 2,
+     "metin": "2.800 saat iş deneyimi"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "uyruk",
+     "deger": "Türkiye",
+     "metin": "Türkiye vatandaşı ya da mukimi",
+     "tr_acik": true
+    }
+   ],
+   "kaynak": "https://www.gov.uk/government/news/applications-for-20272028-chevening-turkiye-awards-are-now-open",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "7b8eff924aeb",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "GREAT Scholarships - Türkiye 2027-28",
+   "kurum": "British Council ve UK üniversiteleri",
+   "ulke": "İngiltere",
+   "kategori": "Burs ve program",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "Kısmi burs",
+   "alan": "1 yıllık yüksek lisans",
+   "hedef": "yl2027",
+   "uygunluk": "Uygun",
+   "gerekce": "Türkiye'ye özel kısmi burs. Cranfield'de havacılık imalatı gibi programlar var.",
+   "link": "https://study-uk.britishcouncil.org/scholarships-funding/great-scholarships/turkey",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "üniversiteye göre Mayıs 2027 (Cranfield 17 Mayıs)",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "kismi",
+    "metin": "Burs başına 10.000 GBP, geçim yok"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "British Council sayfası 403 verdi, bilgi arama özetinden.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "uyruk",
+     "deger": "Türkiye",
+     "metin": "T.C. vatandaşı",
+     "tr_acik": true
+    }
+   ],
+   "kaynak": "https://study-uk.britishcouncil.org/scholarships-funding/great-scholarships/turkey",
+   "resmi": false,
+   "kontrol": "2026-12-30",
+   "id": "4b76347601b0",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Fulbright Yüksek Lisans Bursu",
+   "kurum": "Türkiye Fulbright Eğitim Komisyonu",
+   "ulke": "ABD",
+   "kategori": "Burs ve program",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "Hükümet bursu",
+   "alan": "ABD yüksek lisans",
+   "hedef": "yl2027",
+   "uygunluk": "Stretch",
+   "gerekce": "ABD yolu için ana burs. Arama özetine göre 3.0 GNO isteniyor.",
+   "link": "https://www.fulbright.org.tr/",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "geçen döngü son başvuru 10 Nisan 2026",
+   "baslangic": "2028-09",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": ""
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Koşul bilgisi üniversite sunumundan (arama özeti), resmî koşul sayfası okunmadı.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "gno_lisans",
+     "deger": 3.0,
+     "metin": "3.00/4.00 (ikincil kaynak)"
+    }
+   ],
+   "kaynak": "https://www.fulbright.org.tr/",
+   "resmi": false,
+   "kontrol": "2026-12-30",
+   "id": "4207058cdd3a",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Jean Monnet Burs Programı",
+   "kurum": "Avrupa Birliği Başkanlığı",
+   "ulke": "Türkiye",
+   "kategori": "Burs ve program",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "AB hükümet bursu",
+   "alan": "AB müktesebatı politika çalışmaları",
+   "hedef": "yl2027",
+   "uygunluk": "Stretch",
+   "gerekce": "Mühendislik alanındaki çalışmalar desteklenmiyor, yalnız AB politikası konulu programla mümkün.",
+   "link": "https://www.eeas.europa.eu/sites/default/files/2026/documents/Duyuru-Metni-2027-2028-Akademik-Yili_Turkce.pdf",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "2027-2028 çağrısı 27 Ekim 2026'da kapandı, sonraki Ağustos-Ekim 2027",
+   "baslangic": "2028-09",
+   "finansman": {
+    "durum": "tam",
+    "metin": "22.000 euroya kadar ücret, aylık geçim, 3.500 euro sabit ödenek. En çok 12 ay"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Lisans GNO 2.70, geçerli dil belgesi, Türkiye'de lisansüstü öğrencisi ya da çalışan.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "gno_lisans",
+     "deger": 2.7,
+     "metin": "4'lükte 2.70"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "ingilizce",
+     "deger": "B2",
+     "metin": "Geçerli dil belgesi"
+    }
+   ],
+   "kaynak": "https://www.eeas.europa.eu/sites/default/files/2026/documents/Duyuru-Metni-2027-2028-Akademik-Yili_Turkce.pdf",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "2ad1efb01f3d",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "MEXT Japon Hükümeti Araştırma Öğrencisi Bursu",
+   "kurum": "Japonya MEXT / Ankara Büyükelçiliği",
+   "ulke": "Japonya",
+   "kategori": "Burs ve program",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "Hükümet bursu",
+   "alan": "lisansüstü araştırma",
+   "hedef": "yl2027",
+   "uygunluk": "Uygun",
+   "gerekce": "Robotik ve mekanik için güçlü hükümet bursu.",
+   "link": "https://www.tr.emb-japan.go.jp/",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "büyükelçilik yolu genelde Nisan-Mayıs (2027 bursu başvuruları Mayıs 2026'da kapandı)",
+   "baslangic": "2028-04",
+   "finansman": {
+    "durum": "tam",
+    "metin": ""
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Resmî Türkiye duyurusu okunmadı.",
+   "sartlar_liste": [],
+   "kaynak": "https://www.tr.emb-japan.go.jp/",
+   "resmi": false,
+   "kontrol": "2026-12-30",
+   "id": "e5c2f080a4e2",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Global Korea Scholarship (Graduate)",
+   "kurum": "NIIED, Güney Kore",
+   "ulke": "Güney Kore",
+   "kategori": "Burs ve program",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "Hükümet bursu",
+   "alan": "yüksek lisans ve doktora",
+   "hedef": "yl2027",
+   "uygunluk": "Uygun",
+   "gerekce": "Tam hükümet bursu, 2027 lisansüstü çağrısı Şubat'ta beklenir.",
+   "link": "https://www.studyinkorea.go.kr/",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "geçen döngü Şubat-Nisan 2026",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "tam",
+    "metin": ""
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "2027 kılavuzu henüz okunmadı.",
+   "sartlar_liste": [],
+   "kaynak": "https://www.studyinkorea.go.kr/",
+   "resmi": false,
+   "kontrol": "2026-12-30",
+   "id": "859480c65f76",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "Government of Ireland International Education Scholarships 2027",
+   "kurum": "Higher Education Authority",
+   "ulke": "İrlanda",
+   "kategori": "Burs ve program",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "Hükümet bursu",
+   "alan": "1 yıllık yüksek lisans",
+   "hedef": "yl2027",
+   "uygunluk": "Stretch",
+   "gerekce": "Çok rekabetçi tek yıllık burs.",
+   "link": "https://hea.ie/policy/internationalisation/goi-ies/",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "geçen yıl Mart ortası",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "kismi",
+    "metin": "Geçen döngü 10.000 euro harçlık ve ücret muafiyeti (TCD)"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "AB dışı, İrlanda kurumundan kabul teklifi gerekir. 2027 çağrısı henüz yayımlanmadı.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    }
+   ],
+   "kaynak": "https://hea.ie/policy/internationalisation/goi-ies/",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "166cb537a117",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "LUT University - Master's in Mechanical Engineering",
+   "kurum": "LUT University",
+   "ulke": "Finlandiya",
+   "kategori": "Yüksek lisans programı",
+   "alan_grubu": "Hesaplamalı mekanik, tasarım ve optimizasyon",
+   "tur": "İngilizce yüksek lisans",
+   "alan": "makine mühendisliği",
+   "hedef": "yl2027",
+   "uygunluk": "Uygun",
+   "gerekce": "Geç son tarihli İngilizce makine programı, indirimle bile ücretli.",
+   "link": "https://www.lut.fi/en/studies/technology/masters-programmes-technology/masters-programme-mechanical-engineering",
+   "acilis": "2026-10-01",
+   "son_basvuru": "2027-03-31",
+   "son_basvuru_saat": "23:59",
+   "saat_dilimi": "Europe/Helsinki",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "ucretli",
+    "metin": "15.000 euro/yıl, erken kayıt indirimi ve ikinci yıl bursu 5.000 euro"
+   },
+   "basvuru_ucreti": "100 euro",
+   "zorunlu_hizmet": "",
+   "sartlar": "Arama özetinden, program sayfası açılamadı. Kontenjan dolarsa erken kapanabilir.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "Lisans derecesi (başlamadan önce mezuniyet yeterli olabilir)"
+    }
+   ],
+   "kaynak": "https://www.lut.fi/en/studies/technology/masters-programmes-technology/masters-programme-mechanical-engineering",
+   "resmi": false,
+   "kontrol": "2026-12-30",
+   "id": "dedcc81260a2",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "TEV-DAAD Almanya Yüksek Lisans Bursu 2027",
+   "kurum": "Türk Eğitim Vakfı ve DAAD",
+   "ulke": "Almanya",
+   "kategori": "Burs ve program",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "Vakıf bursu",
+   "alan": "tıp ve sahne sanatları dışı tüm alanlar",
+   "hedef": "yl2027",
+   "uygunluk": "Stretch",
+   "gerekce": "Ücretsiz Alman programlarıyla birlikte geçimi karşılar. Lisans ortalaması şartı 3,0.",
+   "link": "https://www.tev.org.tr/burs/tr/28/daad-almanya-burslari",
+   "acilis": "2026-10-12",
+   "son_basvuru": "2027-02-08",
+   "son_basvuru_saat": "17:00",
+   "saat_dilimi": "Europe/Istanbul",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "kismi",
+    "metin": "İki yılda ortalama 25.000 euro (geçim, yol, sigorta). Ücretli programlar kapsanmaz"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "Geri ödeme şartı: 2 yıl içinde Türkiye'ye dönüp yüksek lisans süresinin iki katı kalınmazsa geri ödeme (yalnız TEV payı)",
+   "sartlar": "GNO 3.0, IELTS 6.5 ya da eşdeğeri (İngilizce lisans muafiyeti olabilir), 35 yaş altı, 2027 kış döneminde başlama.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "YÖK'e bağlı Türk üniversitesinden lisans"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "gno_lisans",
+     "deger": 3.0,
+     "metin": "4'lükte 3.0 ya da 100'lükte 76.5"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "yas",
+     "deger": 35,
+     "metin": "1 Ocak itibarıyla 35 yaş altı"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "uyruk",
+     "deger": "T.C.",
+     "metin": "T.C. vatandaşı",
+     "tr_acik": true
+    },
+    {
+     "tur": "muaf",
+     "alan": "ielts",
+     "deger": 6.5,
+     "metin": "İngilizce lisans ve program için üniversite kabul ederse muaf"
+    }
+   ],
+   "kaynak": "https://www.tev.org.tr/burs/tr/28/daad-almanya-burslari",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "b71155b1952a",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "TEV-FIAT TOFAŞ İtalya Yüksek Lisans Bursu 2027",
+   "kurum": "Türk Eğitim Vakfı ve TOFAŞ",
+   "ulke": "İtalya",
+   "kategori": "Burs ve program",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "Vakıf bursu",
+   "alan": "Politecnico'larda makine, otomotiv, uçak vb.",
+   "hedef": "yl2027",
+   "uygunluk": "Stretch",
+   "gerekce": "Makine ve otomotiv hedefine uyuyor. Lisans ortalaması şartı 3,0.",
+   "link": "https://www.tev.org.tr/burs/tr/27/fiat-tofas-italya-burslari",
+   "acilis": "2026-10-12",
+   "son_basvuru": "2027-03-01",
+   "son_basvuru_saat": "17:00",
+   "saat_dilimi": "Europe/Istanbul",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "kismi",
+    "metin": "İki yıllık programa 26.335 euro"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "Program süresi kadar TOFAŞ, Koç Grubu ya da FIAT'ta zorunlu çalışma, aksi halde faiziyle geri ödeme",
+   "sartlar": "GNO 3.0, IELTS 6.5 (İngilizce lisans muafiyeti olabilir), 35 yaş altı, yılda 2 yeni bursiyer.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "YÖK'e bağlı Türk üniversitesinden lisans"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "gno_lisans",
+     "deger": 3.0,
+     "metin": "4'lükte 3.0 ya da 100'lükte 76.5"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "yas",
+     "deger": 35,
+     "metin": "1 Ocak itibarıyla 35 yaş altı"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "uyruk",
+     "deger": "T.C.",
+     "metin": "T.C. vatandaşı",
+     "tr_acik": true
+    },
+    {
+     "tur": "muaf",
+     "alan": "ielts",
+     "deger": 6.5,
+     "metin": "İngilizce lisansta muaf olabilir"
+    }
+   ],
+   "kaynak": "https://www.tev.org.tr/burs/tr/27/fiat-tofas-italya-burslari",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "1e91fe27c163",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "TEV Avrupa Ülkeleri Yüksek Lisans Bursu 2027-2028",
+   "kurum": "Türk Eğitim Vakfı",
+   "ulke": "Türkiye",
+   "kategori": "Burs ve program",
+   "alan_grubu": "Genel burs ve programlar",
+   "tur": "Vakıf bursu",
+   "alan": "Avrupa'da yüksek lisans",
+   "hedef": "yl2027",
+   "uygunluk": "Stretch",
+   "gerekce": "Başka burslar çıkmazsa geçime destek. Lisans ortalaması şartı 3,0.",
+   "link": "https://www.tev.org.tr/burs/tr/26/abd-ve-bati-avrupa-burslari",
+   "acilis": "2026-11-23",
+   "son_basvuru": "2027-05-31",
+   "son_basvuru_saat": "17:00",
+   "saat_dilimi": "Europe/Istanbul",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "kismi",
+    "metin": "Tutar yıllık kurulca belirlenir, ücret karşılanmaz. En çok 10 kişi"
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "Geri ödeme şartı: 2 yıl içinde Türkiye'ye dönüp yüksek lisans süresinin iki katı kalınmazsa geri ödeme",
+   "sartlar": "GNO 3.0, IELTS 6.5, 35 yaş altı, kabul mektubu. Kontenjan dolarsa erken kapanabilir.",
+   "sartlar_liste": [
+    {
+     "tur": "zorunlu",
+     "alan": "derece",
+     "deger": "lisans_mezunu",
+     "metin": "YÖK'e bağlı Türk üniversitesinden lisans"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "gno_lisans",
+     "deger": 3.0,
+     "metin": "4'lükte 3.0 ya da 100'lükte 76.5"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "yas",
+     "deger": 35,
+     "metin": "1 Ocak itibarıyla 35 yaş altı"
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "uyruk",
+     "deger": "T.C.",
+     "metin": "T.C. vatandaşı",
+     "tr_acik": true
+    },
+    {
+     "tur": "zorunlu",
+     "alan": "ielts",
+     "deger": 6.5,
+     "metin": "IELTS Academic 6.5 ya da eşdeğeri"
+    }
+   ],
+   "kaynak": "https://www.tev.org.tr/burs/tr/26/abd-ve-bati-avrupa-burslari",
+   "resmi": true,
+   "kontrol": "2026-12-30",
+   "id": "d6584d143c4a",
+   "eklendi": "2026-12-30"
+  },
+  {
+   "baslik": "IPCVai - Image Processing and Computer Vision with AI",
+   "kurum": "Bordeaux, PPKE, UAM konsorsiyumu",
+   "ulke": "Fransa",
+   "kategori": "Yüksek lisans programı",
+   "alan_grubu": "Modelleme, simülasyon ve yapay zekâ",
+   "tur": "Erasmus Mundus ortak yüksek lisans",
+   "alan": "görüntü işleme ve yapay zekâ",
+   "hedef": "yl2027",
+   "uygunluk": "Stretch",
+   "gerekce": "Yapay zekâ ve robotik görüye yakın, sinyal ve programlama temeli ister.",
+   "link": "https://ipcv.eu/",
+   "acilis": "",
+   "son_basvuru": "",
+   "son_basvuru_saat": "",
+   "saat_dilimi": "",
+   "son_basvuru_metin": "",
+   "burs_son_basvuru": "",
+   "tahmini_donem": "geçen yıl 2 Şubat 2026",
+   "baslangic": "2027-09",
+   "finansman": {
+    "durum": "bilinmiyor",
+    "metin": ""
+   },
+   "basvuru_ucreti": "",
+   "zorunlu_hizmet": "",
+   "sartlar": "Arama özetinden, resmî sayfa okunmadı.",
+   "sartlar_liste": [],
+   "kaynak": "http://ipcv.eu/",
+   "resmi": false,
+   "kontrol": "2026-12-30",
+   "id": "580c4b767a34",
+   "eklendi": "2026-12-30"
   }
  ]
 }
