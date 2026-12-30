@@ -17,7 +17,7 @@ import yaml
 
 TABLE = Path(__file__).resolve().parents[1] / "platformlar.yaml"
 STATUSES = {"ALLOWED", "OFFICIAL_API_ONLY", "REQUIRES_APPROVAL", "MANUAL_ONLY", "PROHIBITED", "UNKNOWN"}
-OFFICIAL_API = {"greenhouse", "lever", "ashby", "smartrecruiters"}     # modules that read a documented public API
+OFFICIAL_API = {"greenhouse", "lever", "ashby", "smartrecruiters", "nsf"}     # modules that read a documented public API
 DEFAULT = "sirket_sitesi"
 
 

@@ -34,6 +34,11 @@ sirket_sitesi:                              # aşağıda adı geçmeyen her site
   islem:
     basvuru: REQUIRES_APPROVAL
 
+nsf:                                        # araştırma fonu radarı (kullanıcı onayı, dördüncü aşama planı)
+  tarih: 2026-12-30
+  kaynak: https://www.nsf.gov/digital/developer
+  islem: { ilan_okuma: OFFICIAL_API_ONLY }
+
 greenhouse:
   tarih: 2026-12-27
   kaynak: https://boards-api.greenhouse.io

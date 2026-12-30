@@ -2,7 +2,7 @@
 // Saved status lives in the tracker state as "akademik:<id>", like before.
 import { assess, isPast, nextDeadline, unlock, STATUS, DEGREES } from "./uygun.js";
 
-const SECTIONS = [["basvur", "Başvur"], ["takvim", "Takvim"], ["hazirlik", "Hazırlık"], ["ogrenme", "Öğrenme ve avantajlar"]];
+const SECTIONS = [["basvur", "Başvur"], ["takvim", "Takvim"], ["hazirlik", "Hazırlık"], ["ogrenme", "Öğrenme ve avantajlar"], ["fon", "Fonlar"]];
 const APPLY = ["Yüksek lisans programı", "Doktora", "Burs ve program", "Araştırma ve bursiyer"];
 const LEARN = ["Eğitim ve sertifika", "Etkinlik ve yarışma", "Yayın ve bildiri", "Öğrenci avantajı"];
 const GOALS = [["", "Tümü"], ["yl2027", "2027 güz yüksek lisans"], ["simdi", "Yüksek lisans sırasında"], ["doktora", "Doktora"]];
@@ -18,6 +18,7 @@ const ALARMS = [30, 14, 7, 3, 1];
 
 export function createAcademic({ esc, entry, fmtDate, today, addDays, icsFile, icsEvent, ls, render }) {
   let data = null;
+  let funds = null;
   const ui = { sec: "basvur", hedef: "", durum: "", kat: "", tablo: false, gecmis: false, ...ls.get("akademik-ui", {}) };
   const set = (patch) => { Object.assign(ui, patch); ls.set("akademik-ui", ui); };
   const profile = () => ls.get("aday", null);
@@ -138,13 +139,28 @@ export function createAcademic({ esc, entry, fmtDate, today, addDays, icsFile, i
         : `<div class="hint">${profile() ? "Bu listede şartı değişecek kayıt yok." : "Profilini girince burada sayılar çıkar."}</div>`}`;
   }
 
+  async function loadFunds() {
+    try { funds = await (await fetch("fonlar.json", { cache: "no-store" })).json(); }
+    catch { funds = { items: [] }; }
+    render();
+  }
+
+  function fundSection(q) {
+    if (!funds) { loadFunds(); return `<div class="empty">Yükleniyor…</div>`; }
+    const rows = (funds.items || []).filter((f) => !q || [f.baslik, f.yurutucu, f.kurum, f.konu].join(" ").toLocaleLowerCase("tr").includes(q));
+    return `<div class="hint">Yeni fonlanan ABD (NSF) projeleri. Fon, o grubun öğrenci alabileceğine işarettir, açık pozisyon değildir${funds.updated ? ` · ${esc(fmtDate(funds.updated))}` : ""}.</div>${
+      rows.map((f) => `<article class="qrow"><div class="qmain"><a class="title" href="${esc(f.link)}" target="_blank" rel="noopener">${esc(f.baslik)}</a>
+        <div class="company">${esc([f.yurutucu, f.kurum].filter(Boolean).join(" · "))}</div>
+        <div class="hint">${esc(f.konu)}${f.bitis ? ` · bitiş ${esc(f.bitis.slice(0, 7))}` : ""}</div></div></article>`).join("") || `<div class="empty">Kayıt yok.</div>`}`;
+  }
+
   function view(search) {
     if (!data) { load(); return `<div class="empty">Yükleniyor…</div>`; }
     if (data.error) return `<div class="empty">Akademik fırsatlar yüklenemedi (akademik.json).</div>`;
     const q = search.trim().toLocaleLowerCase("tr");
     const head = `<div class="qhead"><b>Gelişim ve akademik fırsatlar</b> <span class="hint">· son güncelleme ${esc(fmtDate(data.updated))}</span>
       ${chips("sec", SECTIONS.map(([v, l]) => [v, l]), ui.sec)}</div>`;
-    const body = ui.sec === "takvim" ? calendarSection() : ui.sec === "hazirlik" ? prepSection() : listSection(ui.sec === "ogrenme" ? LEARN : APPLY, q);
+    const body = ui.sec === "fon" ? fundSection(q) : ui.sec === "takvim" ? calendarSection() : ui.sec === "hazirlik" ? prepSection() : listSection(ui.sec === "ogrenme" ? LEARN : APPLY, q);
     return head + body;
   }
 

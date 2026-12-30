@@ -47,11 +47,16 @@ jobs:
           SITE_URL: ${{ vars.SITE_URL || 'https://mmerterdogan.github.io/is-radari/' }}
         run: python -m radar run --hours "${{ github.event.inputs.hours || 24 }}"
 
+      - name: Fon radarı (haftada bir)
+        continue-on-error: true      # yan bilgi, taramayı durdurmaz
+        run: python -m radar fon
+
       - name: Sonuçları kaydet
         run: |
           git config user.name "is-radari-bot"
           git config user.email "is-radari-bot@users.noreply.github.com"
           git add data site/data.json site/profile.json
+          [ -f site/fonlar.json ] && git add site/fonlar.json
           git diff --cached --quiet || git commit -m "tarama $(date -u +%F)"
           git push
 

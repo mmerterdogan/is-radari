@@ -1,0 +1,115 @@
+{
+ "updated": "2026-12-30",
+ "items": [
+  {
+   "id": "2700797",
+   "baslik": "ERI: Defect-Tolerant Topology Design for Additive Manufacturing: A Novel Approach to Enhancing Structural Robustness",
+   "yurutucu": "Sangjin Jung",
+   "kurum": "University of North Florida",
+   "konu": "topology optimization",
+   "baslangic": "2026-12-01",
+   "bitis": "2027-11-30",
+   "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2700797"
+  },
+  {
+   "id": "2605686",
+   "baslik": "Targeted Infusion Project: Infuse Data Science into the Mechanical Engineering Undergraduate Curriculum in Materials, Manufacturing, and Engineering Design",
+   "yurutucu": "Wenhua Yang",
+   "kurum": "Prairie View A & M University",
+   "konu": "generative design",
+   "baslangic": "2026-09-15",
+   "bitis": "2029-08-31",
+   "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2605686"
+  },
+  {
+   "id": "2602940",
+   "baslik": "Excellence In Research: Nature-Encoded Engineering: AI/ML For Computational Reverse Design For Intelligent Biomimetic Structures",
+   "yurutucu": "Jaejong Park",
+   "kurum": "Prairie View A & M University",
+   "konu": "topology optimization",
+   "baslangic": "2026-09-01",
+   "bitis": "2029-08-31",
+   "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2602940"
+  },
+  {
+   "id": "2552596",
+   "baslik": "CDS&E: Collaborative Research: Unlocking the Power of Quantum Computing for Topology Optimization",
+   "yurutucu": "Wenxiao Pan",
+   "kurum": "University of Wisconsin-Madison",
+   "konu": "topology optimization",
+   "baslangic": "2026-09-01",
+   "bitis": "2029-08-31",
+   "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552596"
+  },
+  {
+   "id": "2552598",
+   "baslik": "CDS&E: Collaborative Research: Unlocking the Power of Quantum Computing for Topology Optimization",
+   "yurutucu": "Zhiyan Ding",
+   "kurum": "Regents of the University of Michigan - Ann Arbor",
+   "konu": "topology optimization",
+   "baslangic": "2026-09-01",
+   "bitis": "2029-08-31",
+   "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552598"
+  },
+  {
+   "id": "2552597",
+   "baslik": "CDS&E: Collaborative Research: Unlocking the Power of Quantum Computing for Topology Optimization",
+   "yurutucu": "Xiaozhe Hu",
+   "kurum": "Tufts University",
+   "konu": "topology optimization",
+   "baslangic": "2026-09-01",
+   "bitis": "2029-08-31",
+   "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2552597"
+  },
+  {
+   "id": "2618623",
+   "baslik": "Optimality-Informed Operator Learning for Generalizable Topology Optimization",
+   "yurutucu": "Xiaoping Qian",
+   "kurum": "University of Wisconsin-Madison",
+   "konu": "topology optimization",
+   "baslangic": "2026-09-01",
+   "bitis": "2029-08-31",
+   "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2618623"
+  },
+  {
+   "id": "2612533",
+   "baslik": "Collaborative Research: CyberTraining: Implementation: Small: Upskilling Future Workforce for Agentic Cyberinfrastructure-Enabled Manufacturing Ecosystem",
+   "yurutucu": "Wenyao Xu",
+   "kurum": "SUNY at Buffalo",
+   "konu": "generative design",
+   "baslangic": "2026-09-01",
+   "bitis": "2029-08-31",
+   "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2612533"
+  },
+  {
+   "id": "2627619",
+   "baslik": "Collaborative Research: Autonomous Design of Complex Systems through Contextualized Generative Design Policies and Learned Coordination",
+   "yurutucu": "Daniel Selva Valero",
+   "kurum": "Texas A&M Engineering Experiment Station",
+   "konu": "generative design",
+   "baslangic": "2026-09-01",
+   "bitis": "2029-08-31",
+   "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2627619"
+  },
+  {
+   "id": "2627620",
+   "baslik": "Collaborative Research: Autonomous Design of Complex Systems through Contextualized Generative Design Policies and Learned Coordination",
+   "yurutucu": "David Brooks",
+   "kurum": "Harvard University",
+   "konu": "generative design",
+   "baslangic": "2026-09-01",
+   "bitis": "2029-08-31",
+   "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2627620"
+  },
+  {
+   "id": "2551623",
+   "baslik": "CPS-FR: AI-Enabled CPS: Perception Contracts, Generative Design Domains, and Codesign of Certificates",
+   "yurutucu": "Sayan Mitra",
+   "kurum": "University of Illinois at Urbana-Champaign",
+   "konu": "generative design",
+   "baslangic": "2026-07-15",
+   "bitis": "2029-06-30",
+   "link": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2551623"
+  }
+ ]
+}

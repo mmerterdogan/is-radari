@@ -51,3 +51,14 @@ def test_upcoming_lists_only_near_application_dates():
              {**GOOD, "uygunluk": "Uygun", "son_basvuru": "2026-12-01"}]
     got = akademik.upcoming(items, date(2026, 12, 30))
     assert [(d, x["baslik"]) for d, x in got] == [("2027-01-04", "Burs tarihi"), ("2027-01-10", "Örnek Program")]
+
+
+def test_fund_radar_keeps_running_awards_on_topic():
+    from datetime import date
+    from radar import fon
+    award = {"id": "1", "title": "Topology Optimization of Parts", "abstractText": "", "expDate": "08/31/2029", "startDate": "09/01/2026",
+             "piFirstName": "A", "piLastName": "B", "awardeeName": "U"}
+    payload = {"response": {"award": [award, {**award, "id": "2", "expDate": "01/01/2026"}, {**award, "id": "3", "title": "Soil"}]}}
+    rows = fon.parse("topology optimization", payload, date(2026, 12, 30))
+    assert [(r["id"], r["baslangic"], r["link"].endswith("AWD_ID=1")) for r in rows] == [("1", "2026-09-01", True)]
+    assert fon.parse("topology optimization", {}, date(2026, 12, 30)) == []

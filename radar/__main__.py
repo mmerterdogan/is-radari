@@ -837,6 +837,8 @@ def main(argv=None) -> int:
     ak = sub.add_parser("akademik", help="site/akademik.json: check it, or merge new records into it")
     ak.add_argument("islem", choices=["denetle", "ekle"])
     ak.add_argument("dosyalar", nargs="*", help='{"items": [...]} files for "ekle"')
+    fo = sub.add_parser("fon", help="newly funded research projects (NSF) into site/fonlar.json, weekly")
+    fo.add_argument("--zorla", action="store_true", help="even if the list is less than a week old")
     args = p.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s", datefmt="%H:%M:%S")
     if hasattr(sys.stdout, "reconfigure"):
@@ -863,6 +865,9 @@ def main(argv=None) -> int:
     if args.cmd == "akademik":
         from . import akademik
         return akademik.run_cli(args)
+    if args.cmd == "fon":
+        from . import fon
+        return fon.run_cli(args)
     if args.cmd == "teklif":
         from . import teklif
         return teklif.run_cli(args)
