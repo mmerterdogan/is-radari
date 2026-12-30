@@ -40,3 +40,14 @@ def test_merge_deduplicates_and_keeps_official_data():
     assert items[0]["sartlar"] == "a, b - c"
     _, rejected = akademik.merge(items, [{**GOOD, "baslik": "Bozuk", "link": "ftp://x"}], "2027-01-05")
     assert rejected == [("Bozuk", ["link https değil"])]
+
+
+def test_upcoming_lists_only_near_application_dates():
+    from datetime import date
+    items = [{**GOOD, "uygunluk": "Uygun", "son_basvuru": "2027-01-10"},
+             {**GOOD, "uygunluk": "Uygun", "son_basvuru": "2027-05-01", "burs_son_basvuru": "2027-01-04", "baslik": "Burs tarihi"},
+             {**GOOD, "uygunluk": "Stretch", "son_basvuru": "2027-01-05"},
+             {**GOOD, "uygunluk": "Uygun", "son_basvuru": "2027-01-05", "kategori": "Etkinlik ve yarışma"},
+             {**GOOD, "uygunluk": "Uygun", "son_basvuru": "2026-12-01"}]
+    got = akademik.upcoming(items, date(2026, 12, 30))
+    assert [(d, x["baslik"]) for d, x in got] == [("2027-01-04", "Burs tarihi"), ("2027-01-10", "Örnek Program")]

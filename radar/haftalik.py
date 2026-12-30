@@ -13,7 +13,7 @@ from datetime import date, timedelta
 from html import escape
 from pathlib import Path
 
-from . import defter, politika, takvim, uygunluk
+from . import akademik, defter, politika, takvim, uygunluk
 from .models import Job
 
 SALARIES = Path(__file__).resolve().parents[1] / "site" / "maaslar.json"
@@ -95,6 +95,9 @@ def report(events: list[dict], state: dict, jobs: list[Job], today: date) -> str
         out += ["", "<b>Kanallar</b>"] + [f"• {escape(c)}: {x['olgun']} başvuruda {x['gorusme']} görüşme" for c, x in rows[:4]] + [verdict]
     found = sources(jobs, since)
     out += ["", "<b>Yeni A/B ilanlar</b>", ", ".join(f"{escape(s)} {n}" for s, n in found.most_common()) or "Bu hafta yok."]
+    soon = akademik.upcoming(json.loads(akademik.PATH.read_text(encoding="utf-8"))["items"], today)
+    if soon:
+        out += ["", "<b>Akademik son tarihler (3 hafta)</b>"] + [f"• {d[8:]}.{d[5:7]} {escape(x['baslik'][:70])}" for d, x in soon]
     check = old_rules(today)
     return "\n".join(out + (["", "<b>Yenilenmesi gereken</b>"] + [f"• {c}" for c in check] if check else []))
 

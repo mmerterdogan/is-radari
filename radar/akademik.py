@@ -7,7 +7,7 @@ from __future__ import annotations
 import hashlib
 import json
 import re
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 from typing import Any
 
@@ -137,6 +137,20 @@ def add_files(paths: list[Path], today: str, target: Path = PATH) -> tuple[int, 
     added = len(items) - len(data["items"])
     target.write_text(json.dumps({"updated": today, "items": items}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return added, len(items), rejected
+
+
+def upcoming(items: list[dict], today: date, days: int = 21, limit: int = 8) -> list[tuple[str, dict]]:
+    """Application and scholarship dates that fall due soon, only for things one applies to."""
+    until, start = (today + timedelta(days=days)).isoformat(), today.isoformat()
+    apply = ("Yüksek lisans programı", "Doktora", "Burs ve program", "Araştırma ve bursiyer")
+    out = []
+    for x in items:
+        dates = sorted(d for d in (x.get("son_basvuru"), x.get("burs_son_basvuru")) if d and start <= d <= until)
+        if dates and x.get("kategori") in apply and x.get("uygunluk") in ("Çok uygun", "Uygun"):
+            out.append((dates[0], x))
+    # best field fit first when there is no room for all, then by date
+    out.sort(key=lambda r: (r[1]["uygunluk"] != "Çok uygun", r[0]))
+    return sorted(out[:limit], key=lambda r: r[0])
 
 
 def run_cli(args) -> int:
