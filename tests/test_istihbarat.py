@@ -129,6 +129,7 @@ def test_11_daily_run_opens_no_form_without_approval(monkeypatch, tmp_path):
     monkeypatch.setattr(oto, "all_jobs", lambda: [ad("SolidWorks. New graduates welcome. Bachelor's degree in mechanical engineering.")])
     monkeypatch.setattr(oto, "applied_ids", set)
     monkeypatch.setattr(oto, "still_open", lambda jobs, limit: jobs)
+    monkeypatch.setattr(oto, "drop_closed", lambda rows, limit: rows)
     monkeypatch.setattr(oto, "prepare_cvs", lambda jobs, day: {})
     monkeypatch.setattr(oto.defter, "load", lambda *a: [])
     monkeypatch.setattr(oto.cvgen, "load_private", dict)

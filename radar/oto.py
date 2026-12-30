@@ -139,6 +139,20 @@ def applied_ids() -> set[str]:
     return set(read_json(ROOT / "cv" / "ozel" / "basvuru_kaydi.json", {}).get("entries", {}))
 
 
+def drop_closed(rows: list[tuple[Job, str]], limit: int) -> list[tuple[Job, str]]:
+    """The hand list is what the user clicks through: re-read each LinkedIn ad first, closed ones waste a click."""
+    fetcher = Fetcher(delay=4, retries=1)
+    out: list[tuple[Job, str]] = []
+    for j, why in rows:
+        if j.source == "linkedin" and fetcher.rate_limited_streak < 3:
+            linkedin.enrich(j, fetcher)
+        if not j.closed:
+            out.append((j, why))
+        if len(out) >= limit:
+            break
+    return out
+
+
 def queue_lines(jobs: list[Job]) -> list[str]:
     clean = lambda s: re.sub(r"[\s<>|]+", " ", s).strip()[:120]      # noqa: E731  one line, no tags: this goes into a prompt
     return [f"{n}. {clean(j.title)} - {clean(j.company)} | id: {j.id} | {j.url}" for n, j in enumerate(jobs, 1)]
@@ -531,7 +545,7 @@ def run_prepare(jobs: list[Job], limit: int, day: str, state: dict) -> int:
     except Exception:
         log.exception("company page search failed")
     queue = still_open(queue, limit)
-    hand = [(j, why) for j, why in by_hand(jobs, fit, state, 5) if fit[j.id]["sinif"] == "A"]
+    hand = drop_closed([(j, why) for j, why in by_hand(jobs, fit, state, 10) if fit[j.id]["sinif"] == "A"], 5)
     if not queue and not hand:
         notify.send(f"İş Radarı {day}: başvurmaya değer yeni ilan yok.")
         return 0

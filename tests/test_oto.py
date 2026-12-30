@@ -65,6 +65,7 @@ def fake_run(monkeypatch, tmp_path, approved, mod):
     monkeypatch.setattr(oto, "all_jobs", lambda: [job(1), job(2)])
     monkeypatch.setattr(oto, "applied_ids", set)
     monkeypatch.setattr(oto, "still_open", lambda jobs, limit: jobs)
+    monkeypatch.setattr(oto, "drop_closed", lambda rows, limit: rows)
     monkeypatch.setattr(oto.subprocess, "run", lambda *a, **k: None)
     monkeypatch.setattr(oto.notify, "send", lambda *a, **k: None)
     monkeypatch.setattr(oto.cvgen, "load_private", dict)
@@ -95,3 +96,11 @@ def test_missing_answer_is_retried_only_after_answers_change():
     state = {"ilanlar": {"linkedin:1": {"durum": "eksik", "cevap": 100.0}}}
     assert oto.select([job(1)], set(), state, False, 5, NOW, 100.0) == []
     assert len(oto.select([job(1)], set(), state, False, 5, NOW, 200.0)) == 1
+
+
+def test_hand_list_skips_closed_ads(monkeypatch):
+    def enrich(job, fetcher):
+        job.closed = job.native_id == "1"
+    monkeypatch.setattr(oto.linkedin, "enrich", enrich)
+    rows = [(oto.Job(source="linkedin", native_id=n, title="t", company="c", location="l", url="u"), "Kolay Başvuru") for n in ("1", "2", "3")]
+    assert [j.native_id for j, _ in oto.drop_closed(rows, 1)] == ["2"]
