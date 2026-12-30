@@ -49,7 +49,7 @@ def test_people():
             seen.add(slug)
             assert p.get("dogrulandi", True) in (True, False)
             # public repo: names, titles and public profile URLs only
-            text = json.dumps({k: v for k, v in p.items() if k not in ("linkedin", "eklendi")}, ensure_ascii=False)
+            text = json.dumps({k: v for k, v in p.items() if k not in ("linkedin", "eklendi", "kontrol", "teyit")}, ensure_ascii=False)
             assert not re.search(r"@|\+?\d[\d ()-]{9,}", text), p["ad"]
 
 
@@ -79,6 +79,7 @@ def test_check_dates():
         for p in c.get("kisiler", []):
             day = p.get("kontrol", "")
             assert not day or re.fullmatch(r"\d{4}-\d{2}-\d{2}", day), (p["ad"], day)
+            assert p.get("teyit", "https://").startswith("https://") and "linkedin.com" not in p.get("teyit", ""), p["ad"]
 
 
 if __name__ == "__main__":
