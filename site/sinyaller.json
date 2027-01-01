@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2027-01-01",
   "sinyaller": [
     {
       "id": "volta-motor-magnezyum-duzce",
@@ -48,6 +48,30 @@
       ],
       "kariyer": "",
       "eklendi": "2026-12-27"
+    },
+    {
+      "id": "assemblean-paderborn-seri-a",
+      "sirket": "assemblean",
+      "match": "assemblean",
+      "yer": "Paderborn, Almanya",
+      "tur": "yatırım",
+      "ozet": "Üretim hizmeti platformu 17,5 milyon euroluk Seri A aldı. Paderborn'daki yaklaşık 4.000 m² tesisi güçlendirecek, ekibi 35 kişiden 100'ün üzerine çıkarmayı hedefliyor.",
+      "tarih": "2026-12-15",
+      "kaynak": "Vestbee",
+      "link": "https://vestbee.com/insights/articles/assemblean-lands-17-5-m",
+      "roller": [
+        "Üretim mühendisi",
+        "Ürün geliştirme mühendisi",
+        "İmalat uygunluk mühendisi"
+      ],
+      "neden": "CAD verisinden üretime uzanan hizmet, üretim mühendisliği ve imalata uygun tasarım ile örtüşür.",
+      "guven": "orta",
+      "gruplar": [
+        "Yurt dışı",
+        "Büyüyen küçük şirket"
+      ],
+      "kariyer": "",
+      "eklendi": "2027-01-01"
     }
   ]
 }
